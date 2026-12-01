@@ -1,0 +1,2624 @@
+{
+ "generated": "2026-11-30T17:18",
+ "event": {
+  "title": "Jornada de Formación y Superación Docente",
+  "startDate": "2026-12-21",
+  "endDate": "2027-01-15",
+  "venue": "Complejo Teocalli · Universidad del Valle de Puebla",
+  "totalSeats": 2390,
+  "minCourses": 3,
+  "registrationClose": "2026-12-11T23:59:00-06:00",
+  "certificateDownload": "2027-01-25",
+  "contactEmail": "coord.formaciondocente@uvp.mx",
+  "phone": "(222) 266 94 88",
+  "extension": "777"
+ },
+ "options": {
+  "campuses": [
+   "Puebla",
+   "Tehuacán",
+   "Tlaxcala"
+  ],
+  "divisions": [
+   "Preparatoria",
+   "Artes y Humanidades",
+   "Ciencias de la Salud",
+   "Ciencias de la Vida",
+   "Ingenierías",
+   "Negocios, Hospitalidad y Ciencias Sociales",
+   "Fundación",
+   "Extensión Universitaria",
+   "Posgrados y desarrollo profesional multimodal",
+   "Vinculación",
+   "Educación y desarrollo estudiantil",
+   "Capital humano",
+   "Investigación e innovación",
+   "Planeación y efectividad institucional",
+   "Jurídico",
+   "Otro"
+  ],
+  "personTypes": [
+   "Personal docente hora-clase",
+   "Personal académico o administrativo"
+  ],
+  "academicLevels": [
+   "Licenciatura",
+   "Posgrado",
+   "Preparatoria",
+   "No imparto clase"
+  ],
+  "undergraduatePrograms": [
+   "Actuaría",
+   "Administración e Innovación Estratégica",
+   "Arquitectura",
+   "Ciencia de Datos",
+   "Ciencias Políticas y Administración Pública",
+   "Cirujano Dentista",
+   "Comunicación y Medios Digitales",
+   "Contaduría Pública y Auditoría",
+   "Cosmetología e Imagen",
+   "Criminología y Criminalística",
+   "Derecho",
+   "Diseño de Modas",
+   "Diseño y Comunicación Visual",
+   "Economía y Finanzas",
+   "Enfermería",
+   "Fisioterapia",
+   "Gastronomía e Innovación Culinaria",
+   "Ingeniería en Agronomía",
+   "Ingeniería Biomédica",
+   "Ingeniería Civil",
+   "Ingeniería Industrial",
+   "Ingeniería Mecánica y Diseño Automotriz",
+   "Ingeniería en Mecatrónica",
+   "Ingeniería en Producción Musical",
+   "Ingeniería en Sistemas y Tecnologías de la Información",
+   "Lenguas Extranjeras Aplicadas a la Diplomacia y Negociación Internacional",
+   "Medicina",
+   "Medicina Veterinaria y Zootecnia",
+   "Mercadotecnia Estratégica, Analítica e Innovación",
+   "Negocios Internacionales y Estrategia Global",
+   "Nutrición",
+   "Pedagogía",
+   "Producción Musical",
+   "Psicología",
+   "Químico Farmacobiólogo",
+   "Turismo Sostenibilidad e Innovación"
+  ],
+  "postgraduateLevels": [
+   "Maestría",
+   "Doctorado",
+   "Maestría y doctorado"
+  ],
+  "masters": [
+   "Administración de Instituciones Educativas",
+   "Administración de Instituciones de Salud",
+   "Administración de Tecnologías de la Información",
+   "Amparo y Derechos Humanos",
+   "Arquitectura",
+   "Ciencia Política y Administración Pública",
+   "Cocina Mexicana",
+   "Competencias Docentes",
+   "Derecho Corporativo Internacional",
+   "Derecho Fiscal",
+   "Dirección de Empresas",
+   "Enseñanza del Inglés como Lengua Extranjera",
+   "Gestión de la Industria de la Hospitalidad",
+   "Innovación Docente",
+   "Mercadotecnia Digital",
+   "Psicopedagogía",
+   "Tecnología Educativa"
+  ],
+  "doctorates": [
+   "Alta Dirección",
+   "Educación"
+  ],
+  "experience": [
+   "0 a 3 años",
+   "4 a 6 años",
+   "7 a 10 años",
+   "Más de 10 años"
+  ]
+ },
+ "courses": [
+  {
+   "id": "D3V",
+   "title": "Diseño de instrumentos de evaluación en la era digital, innovación y eficiencia con IA",
+   "axis": "IA",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Diseñar instrumentos de evaluación (rúbricas, reactivos y listas de cotejo) con apoyo de IA, mediante la revisión crítica de lo generado y su alineación con los resultados de aprendizaje, para ganar eficiencia sin perder validez.",
+   "content": [
+    "Alineación entre resultados de aprendizaje, evidencias e instrumentos",
+    "Generación y depuración de rúbricas y reactivos con IA",
+    "Retroalimentación automatizada: alcances y riesgos",
+    "Validación humana: sesgos, errores y confiabilidad"
+   ],
+   "pitch": "¿Diseñar rúbricas, reactivos y listas de cotejo te consume demasiado tiempo? Utiliza IA para crear instrumentos más ágilmente y aprende a revisar su calidad, pertinencia y validez.",
+   "facilitator": "Mtra. Flor Hdz",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-21",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "B4V",
+   "title": "Estrategias de ciberseguridad y protección de la información en entornos educativos",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Fortalecer los conocimientos y habilidades de los docentes\npara identificar riesgos digitales y aplicar medidas básicas de\nciberseguridad, mediante el reconocimiento de amenazas, la protección\nde datos y el uso seguro de herramientas y plataformas digitales en los\nentornos educativos.",
+   "content": [
+    "Principales amenazas digitales: phishing, suplantación de",
+    "Identidad, malware y fraudes electrónicos.",
+    "Protección de información personal, académica e institucional.",
+    "Gestión segura de contraseñas y autenticación de cuentas.",
+    "Privacidad y seguridad en el uso de plataformas educativas,",
+    "Aplicaciones y herramientas de inteligencia artificial.",
+    "Buenas prácticas para prevenir riesgos digitales y responder",
+    "Ante posibles incidentes de seguridad."
+   ],
+   "pitch": "¿Sabes reconocer correos engañosos, riesgos digitales o posibles vulneraciones de datos? Aprende medidas básicas de ciberseguridad para proteger tu información y utilizar plataformas con mayor seguridad.",
+   "facilitator": "Mtro. Juan Carlos Olmos Luna",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": true,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-21",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6004",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS9P",
+   "title": "¿Cómo ayudar a que el estudiante gestione sus emociones durante la clase desde una perspectiva académica?",
+   "axis": "Psicológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Integrar estrategias pedagógicas de regulación emocional en la secuencia didáctica, mediante el diseño de ambientes seguros, el uso de andamiajes instruccionales y pausas de autorregulación, para favorecer la memoria de trabajo, la atención y el rendimiento académico durante la clase.",
+   "content": [
+    "Neurociencia y cognición: el impacto de la emoción en la memoria de trabajo y la atención",
+    "Ambientes psicológicamente seguros: reducción de la amenaza y normalización del error",
+    "Integración de la autorregulación en la secuencia didáctica: inicio, desarrollo y cierre de clase",
+    "Andamiaje instruccional y dosificación de tareas para prevenir la frustración y la carga cognitiva",
+    "El docente como agente de co-regulación y estrategias ante bloqueos académicos",
+    "Medición del clima emocional y diseño de micro-intervenciones en la planeación didáctica"
+   ],
+   "pitch": "¿Tus estudiantes tienen dificultades para gestionar sus emociones durante la clase? Integra ambientes seguros, pausas y apoyos pedagógicos que favorezcan la autorregulación",
+   "facilitator": "Mtra. Merci Benitez",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-21",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "D1V",
+   "title": "Momentos Clave: Estructurando la evaluación en el aula y estrategias de retroalimentación efectiva",
+   "axis": "Didáctico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Fortalecer las competencias docentes para seleccionar y diseñar instrumentos de evaluación alineados con los objetivos de aprendizaje, que permitan valorar integralmente el desempeño de los estudiantes y ofrecer retroalimentación clara, pertinente y oportuna.",
+   "content": [
+    "Taxonomía y momentos de la evaluación",
+    "Tipos de evaluación (diagnóstica, formativa y sumativa)",
+    "Redacción de descriptores de desempeño claros",
+    "Feedback"
+   ],
+   "pitch": "¿Te cuesta evaluar de manera integral y dar retroalimentación clara? Aprende a elegir y diseñar instrumentos alineados con lo que enseñas para valorar mejor el desempeño de tus estudiantes.",
+   "facilitator": "Mtra. Michelle Yescas",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-22",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "P1V",
+   "title": "Diseño y estructuración de secuencias didacticas",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar secuencias didácticas completas (apertura, desarrollo y cierre), mediante la dosificación del contenido y la alineación de actividades, recursos y evidencias con los resultados de aprendizaje, para planear sesiones coherentes, flexibles y evaluables.",
+   "content": [
+    "Del resultado de aprendizaje a la sesión: planeación hacia atrás",
+    "Dosificación del contenido y gestión del tiempo",
+    "Fases de la secuencia: apertura, desarrollo y cierre; actividades por fase",
+    "Alineación con recursos, evidencias e instrumentos de evaluación",
+    "Secuencias flexibles: plan B, ritmos distintos y modalidad híbrida",
+    "Diseño de una secuencia propia y revisión entre pares"
+   ],
+   "pitch": "¿Tus sesiones se sienten desarticuladas o el tiempo no alcanza para cubrir lo planeado? Organiza secuencias didácticas con apertura, desarrollo y cierre, alineando actividades, recursos y evidencias.",
+   "facilitator": "Mtra. Merci Benitez",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-23",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "P11P",
+   "title": "Empoderamiento y autoridad asertiva en el aula",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Fortalecer las habilidades docentes de comunicación asertiva, liderazgo y gestión del aula mediante estrategias para establecer límites, acuerdos de convivencia y relaciones respetuosas con los estudiantes, favoreciendo un ambiente de aprendizaje basado en la confianza, la responsabilidad y la participación.",
+   "content": [
+    "El rol y la identidad del docente universitario como líder del aprendizaje.",
+    "Diferencias entre autoridad pedagógica, autoritarismo y permisividad.",
+    "Comunicación asertiva y escucha activa en el aula.",
+    "Establecimiento de límites, normas y acuerdos de convivencia.",
+    "Manejo de conflictos y situaciones desafiantes con estudiantes.",
+    "Estrategias para abordar conductas disruptivas sin recurrir a prácticas punitivas.",
+    "Toma de decisiones y manejo de situaciones difíciles en el ejercicio docente.",
+    "Construcción de relaciones pedagógicas basadas en el respeto mutuo y la responsabilidad."
+   ],
+   "pitch": "¿Se te dificulta establecer límites o atender conductas que afectan el ambiente del aula? Desarrolla comunicación asertiva y estrategias de liderazgo para construir acuerdos y relaciones respetuosas.",
+   "facilitator": "Dr. Alberto Aguilar",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-28",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "D2P",
+   "title": "Pausas activas y técnicas de mindfulness o atención plena en el aula",
+   "axis": "Didáctico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Fortalecer las competencias docentes para implementar pausas activas y ejercicios de atención plena que favorezcan la concentración, la regulación emocional y un ambiente de aprendizaje positivo en el aula.",
+   "content": [
+    "Qué son (y qué no son) las pausas activas y el mindfulness",
+    "Micro-prácticas de respiración, atención y movimiento (3 a 5 min)",
+    "Cómo insertarlas al inicio, a la mitad y al cierre de la clase",
+    "Diseño de mi «caja de pausas» para el semestre"
+   ],
+   "pitch": "¿Notas que tu grupo pierde la atención o llega con tensión a clase? Incorpora pausas activas y ejercicios breves de atención plena para recuperar la concentración y favorecer la regulación emocional.",
+   "facilitator": "Mtra. Dafne Montaño",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-28",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS10P",
+   "title": "Primeros Auxilios Psicológicos y Gestión de Crisis en el Aula",
+   "axis": "Psicológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Desarrollar habilidades básicas en los docentes universitarios para brindar un apoyo inicial, humano y no invasivo a estudiantes que atraviesen situaciones de crisis emocional favoreciendo la seguridad en el entorno de\naprendizaje mediante estrategias de escucha activa, contención emocional, identificación de necesidades inmediatas y una canalización oportuna y efectiva hacia los servicios de apoyo institucionales y especializados correspondientes.",
+   "content": [
+    "Marco de Actuación y Límites Docentes.",
+    "Detección y Escucha Activa en Crisis.",
+    "Estrategias de Contención y Desescalada.",
+    "Práctica con Casos y Ruta de Canalización."
+   ],
+   "pitch": "¿Sabrías cómo actuar si un estudiante atraviesa una crisis emocional durante la clase? Aprende pautas básicas de primeros auxilios psicológicos para brindar apoyo inicial y canalizar adecuadamente.",
+   "facilitator": "Mtra. Auribeth Pérez",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-29",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "F1V",
+   "title": "Divulgación científica: el conocimiento más allá del aula",
+   "axis": "Filosófico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Analizar estrategias de divulgación científica mediante referentes de comunicación con impacto\nsocial, para el fortalecimiento de la práctica docente y el acceso al conocimiento científico.",
+   "content": [
+    "Estrategia nacional de divulgación de la ciencia",
+    "Narrativa y formatos de divulgación",
+    "Exploración digital para la divulgación",
+    "Divulgación científica en Educación Superior"
+   ],
+   "pitch": "¿Tu conocimiento y el de tus estudiantes se queda dentro del aula? Explora estrategias para comunicar la ciencia de forma clara y acercarla a más personas.",
+   "facilitator": "Mtra. Brenda Flores",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2026-12-30",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "F2V",
+   "title": "La ética del cuidado en la docencia, humanizando la educación desde la empatía y la coresponsabilidad",
+   "axis": "Filosófico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar la ética del cuidado en su práctica, mediante la reflexión sobre empatía y corresponsabilidad y el análisis de casos, para humanizar sus relaciones pedagógicas.",
+   "content": [
+    "Ética del cuidado: origen y principios",
+    "Empatía, corresponsabilidad y poder en el aula",
+    "Casos de la vida universitaria",
+    "Compromisos concretos de práctica docente"
+   ],
+   "pitch": "¿Cómo construir relaciones educativas más empáticas y corresponsables? Integra la ética del cuidado en tus decisiones y vínculos cotidianos para humanizar la experiencia de aprendizaje.",
+   "facilitator": "Mtra. Michelle Yescas",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-04",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "E2V",
+   "title": "Aprende a usar Power BI",
+   "axis": "Especializada",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Identificar el manejo de bases de datos, así como su proceso ETL, a través del aprendizaje de software que permita el eficiente manejo de los datos para la elaboración de tableros dinámicos de información estratégica para la toma de decisiones.",
+   "content": [
+    "Tablas dinámicas, macros, Dashboard."
+   ],
+   "pitch": "¿Tus datos están dispersos y te cuesta convertirlos en información útil para decidir? Aprende a preparar bases de datos y crear tableros dinámicos con Power BI.",
+   "facilitator": "Dr. José Rodrigo Cuautle",
+   "accreditation": [
+    "Asistir a todas las sesiones",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 8.0,
+   "capacity": 20,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-04",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Sala de cómputo 7",
+     "level": "",
+     "building": "Edificio Kukulcán"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Sala de cómputo 7",
+     "level": "",
+     "building": "Edificio Kukulcán"
+    },
+    {
+     "date": "2027-01-11",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Sala de cómputo 7",
+     "level": "",
+     "building": "Edificio Kukulcán"
+    },
+    {
+     "date": "2027-01-13",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Sala de cómputo 7",
+     "level": "",
+     "building": "Edificio Kukulcán"
+    }
+   ]
+  },
+  {
+   "id": "P10P",
+   "title": "Metodologías activas en la educación superior: aprendizaje basado en retos, investigación y servicio",
+   "axis": "Pedagógico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Fortalecer las competencias docentes para diseñar experiencias de aprendizaje activo mediante retos, proyectos e investigación, articulando los contenidos de las asignaturas con situaciones reales y con el desarrollo de competencias profesionales.",
+   "content": [
+    "Fundamentos y características de las metodologías activas.",
+    "Diferencias entre aprendizaje basado en retos, proyectos, problemas e investigación.",
+    "Relación entre metodologías activas y enfoque por competencias.",
+    "Diseño de retos vinculados con situaciones reales del contexto profesional.",
+    "Integración de actividades colaborativas y procesos de investigación.",
+    "Estrategias para acompañar y orientar el trabajo autónomo del estudiante."
+   ],
+   "pitch": "¿Tus asignaturas necesitan conectarse más con problemas y necesidades del entorno? Diseña experiencias mediante retos, investigación y servicio para vincular el aprendizaje con situaciones reales.",
+   "facilitator": "Mtro. Ignacio Solano",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-04",
+     "start": "15:00",
+     "end": "18:00",
+     "modality": "Presencial",
+     "room": "Aula 6004",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS11P",
+   "title": "Salud mental y bienestar digital en el docente: ansiedad, atención y uso de pantallas",
+   "axis": "Psicológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Reconocer factores que influyen en su salud mental y bienestar digital, mediante la identificación de señales de ansiedad, estrés y sobrecarga, así como la reflexión sobre sus hábitos de uso de pantallas, para fortalecer su autocuidado, favorecer la atención y promover un equilibrio saludable entre la vida personal y profesional.",
+   "content": [
+    "Salud mental y bienestar en la labor docente: factores de riesgo y de protección",
+    "Ansiedad, estrés y sobrecarga: señales de alerta en lo físico, emocional y conductual",
+    "Atención y pantallas: efecto de las notificaciones, la multitarea y el uso excesivo en la concentración y el descanso",
+    "Hábitos digitales saludables: desconexión, límites laborales, manejo de mensajería y redes",
+    "Autocuidado y cierre: técnicas breves de respiración y pausas activas, y plan personal de bienestar"
+   ],
+   "pitch": "¿Terminas tus jornadas con estrés, cansancio o saturación de pantallas? Identifica señales de sobrecarga y fortalece hábitos de autocuidado y bienestar digital.",
+   "facilitator": "Mtro. Máximo Rayón",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-04",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "P6P",
+   "title": "Arte-terapia en el aula: creatividad, expresión y bienestar",
+   "axis": "Pedagógico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Brindar al profesorado una pausa activa que revitalice su labor educativa mediante el uso del arte con fines de bienestar y autorregulación, mediante dinámicas plástico-visuales, corporales y colaborativas, los participantes experimentarán recursos para la gestión del estrés, la reconexión con la creatividad y el fortalecimiento del clima de aprendizaje en la universidad.",
+   "content": [
+    "¿Qué es (y qué no es) la arteterapia?",
+    "Arte, emociones y bienestar: el docente primero.",
+    "Materiales, técnicas y recursos expresivos.",
+    "Creatividad, comunicación y cohesión grupal universitaria.",
+    "Del taller al aula: diseño de actividades (parte práctica)."
+   ],
+   "pitch": "¿Te gustaría abrir espacios de expresión, creatividad y bienestar en el aula? Explora recursos de arte-terapia como herramientas complementarias para favorecer la comunicación y participación.",
+   "facilitator": "Mtra. Marisol Lopez",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 20,
+   "requiresComputer": false,
+   "notes": [
+    "Sin experiencia previa en arte; asistir de preferencia con ropa cómoda."
+   ],
+   "meetings": [
+    {
+     "date": "2027-01-05",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Ágora",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "T2P",
+   "title": "Introducción a la IA agéntica",
+   "axis": "IA",
+   "type": "Certificado",
+   "modality": "Presencial",
+   "objective": "Comprender los fundamentos de los agentes autónomos y construir flujos agénticos funcionales, evolucionando desde la lógica básica hasta implementaciones profesionales conectadas a herramientas reales.",
+   "content": [
+    "Lógica para Agentes: Pensamiento algorítmico, toma de decisiones, bucles de razonamiento y arquitectura básica.",
+    "Primeros Agentes e Instalación: Configuración de entorno, uso de frameworks agénticos, conexión a herramientas (tools) y creación de la primera app funcional.",
+    "Implementaciones Profesionales: Sistemas multi-agente, memoria persistente, protocolos estándar (MCP), control de errores y despliegue seguro."
+   ],
+   "pitch": "¿Quieres conocer cómo la IA agéntica puede apoyar tareas y procesos educativos? Explora sus posibilidades y reconoce cómo incorporarla de manera pertinente en tu práctica.",
+   "facilitator": "Dr. José David García",
+   "accreditation": [
+    "Asistencia puntual a todas las sesiones",
+    "Elaboración de producto",
+    "Traer equipo de cómputo para trabajar",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 9.0,
+   "capacity": 15,
+   "requiresComputer": true,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-05",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula móvil 6301",
+     "level": "n4",
+     "building": "Teocalli"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula móvil 6301",
+     "level": "n4",
+     "building": "Teocalli"
+    },
+    {
+     "date": "2027-01-12",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula móvil 6301",
+     "level": "n4",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "D4P",
+   "title": "Proyectos formativos y retroalimentación efectiva",
+   "axis": "Didáctico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Identificar la importancia de generar proyectos formativos que atraviesen todos los niveles de conocimiento de Bloom, para que puedan diseñar un proyecto a implementar en el semestre.",
+   "content": [
+    "Diferencia entre proyecto formativo, proyecto sumativo y tarea tradicional.",
+    "Características de un buen proyecto formativo: situado en un problema real, con producto tangible, progresivo, con evidencias parciales y con retroalimentación continua.",
+    "Los seis niveles de la taxonomía revisada: recordar, comprender, aplicar, analizar, evaluar y crear.",
+    "Error común: quedarse en los niveles bajos (recordar y comprender) o saltar directo a “crear” sin andamiaje.",
+    "Beneficios: mayor motivación, aprendizaje profundo, desarrollo de competencias y transferencia al contexto real."
+   ],
+   "pitch": "¿Tus actividades se quedan en tareas aisladas y no logran aprendizajes profundos? Diseña proyectos formativos progresivos, con evidencias y retroalimentación, que lleven al estudiante de comprender a crear.",
+   "facilitator": "Mtro. Ignacio Solano y Mtro. Eduardo Guerrero",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-05",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6104",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "T6P",
+   "title": "Realidad extendida y simulación inmersiva en el aula",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Identificar el potencial de la realidad virtual, aumentada y los entornos simulados para su disciplina, mediante la exploración de experiencias inmersivas y el diseño de un caso de uso viable, para enriquecer prácticas costosas, riesgosas o difíciles de replicar en el aula",
+   "content": [
+    "Tipos de realidad extendida y criterios de pertinencia pedagógica",
+    "Recorridos y simuladores disponibles (gratuitos y de bajo costo)",
+    "Diseño de un caso de uso con objetivos y evaluación",
+    "Accesibilidad, ergonomía y mareo"
+   ],
+   "pitch": "¿Hay prácticas difíciles de reproducir por su costo, riesgo o complejidad? Explora realidad virtual, aumentada y simulaciones para crear experiencias inmersivas pertinentes a tu disciplina.",
+   "facilitator": "Mtra. Lourdes Lozano Velasco",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-05",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Laboratorio de Cómputo 1",
+     "level": "n3",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "F3V",
+   "title": "Dilemas éticos que viven los docentes, diálogos reflexivos para concretar criterios para tomar decisiones",
+   "axis": "Filosófico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Dialogar sobre los dilemas éticos que enfrentan en su práctica y, mediante el diálogo reflexivo, construyan criterios claros para tomar decisiones justas, coherentes y respetuosas de sus derechos y los de sus estudiantes.",
+   "content": [
+    "Ética docente: qué es un dilema ético y por qué surge en el aula",
+    "Dilemas frecuentes",
+    "Diálogo reflexivo: escucha activa, argumentación y análisis de casos en equipos",
+    "Criterios para decidir: derechos de los estudiantes, bien común, justicia, normatividad institucional y consecuencias"
+   ],
+   "pitch": "¿Enfrentas situaciones en las que no es sencillo decidir qué es lo correcto? Dialoga sobre dilemas reales y construye criterios para tomar decisiones docentes justas y coherentes.",
+   "facilitator": "Mtro. Javier De La Cruz",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-05",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "T1P",
+   "title": "Tecnología para educar, manejo básico de equipos y proyectores",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Identificar cómo operar de forma segura y autónoma los equipos de cómputo, proyectores y pantallas del aula, mediante la práctica de conexión, configuración y solución de fallas frecuentes, para iniciar sus sesiones sin contratiempos y aprovechar mejor el tiempo de clase.",
+   "content": [
+    "Encendido, conexión y configuración de equipo, proyector y pantallas interactivas (cable e inalámbrica)",
+    "Audio, video y modos de pantalla (duplicar y extender)",
+    "Fallas frecuentes y protocolo de atención en caso de problemas.",
+    "Acceso a plataformas y recursos institucionales desde el aula",
+    "Cuándo y cómo solicitar soporte a Sistemas",
+    "Uso de Painalli"
+   ],
+   "pitch": "¿Pierdes tiempo al iniciar clase por problemas para conectar o configurar los equipos? Aprende a utilizar computadoras, proyectores y pantallas, y a resolver fallas frecuentes con autonomía.",
+   "facilitator": "Ing. Oscar Castañeda Ibañez",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-05",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6103",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "E6P",
+   "title": "Búsqueda Bibliográfica y Curaduría de Literatura Científica Asistida por IA",
+   "axis": "Especializada",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Fortalecer las competencias investigativas de los docentes mediante el uso de estrategias de búsqueda sistemática, herramientas de inteligencia artificial y gestores bibliográficos que faciliten la localización, evaluación, síntesis y organización de literatura científica confiable para la construcción de marcos teóricos sólidos, promoviendo la integridad académica y la prevención del plagio.",
+   "content": [
+    "Estrategias de búsqueda sistemática en bases de datos científicas (Scopus, Web of Science, SciELO).",
+    "Herramientas de IA para la exploración bibliográfica (Elicit, Consensus, Scite, Research Rabbit).",
+    "Síntesis metodológica de literatura y elaboración de marcos teóricos sustentados.",
+    "Uso de gestores bibliográficos (Zotero/Mendeley) y prevención del plagio académico."
+   ],
+   "pitch": "¿La búsqueda de literatura científica te lleva demasiado tiempo o encuentras información poco confiable? Utiliza IA para localizar, evaluar y organizar fuentes académicas con criterios de calidad.",
+   "facilitator": "Dr. Mauricio Piñón",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-06",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "E7P",
+   "title": "Evaluación por niveles de conocimiento y desempeño",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Comprender la valoración del aprendizaje por niveles cognitivos mediante taxonomías y criterios de\nlogro para evaluaciones congruentes con los objetivos de aprendizaje.",
+   "content": [
+    "Taxonomías de referencia y los objetivos de aprendizaje",
+    "Niveles de desempeño y criterios de evaluación",
+    "Modificaciones pedagógicas a partir de los resultados"
+   ],
+   "pitch": "¿Tus evaluaciones miden principalmente la memorización? Aprende a valorar distintos niveles de conocimiento y desempeño para diseñar evaluaciones congruentes con tus objetivos.",
+   "facilitator": "Mtra. Brenda Flores",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-06",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6005",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "E5P",
+   "title": "Pensamiento Analítico y Lógico",
+   "axis": "Talleres para asignaturas transversales",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Desarrollar la capacidad de descomponer problemas complejos en partes manejables y tomar decisiones objetivas basadas en datos y evidencia.",
+   "content": [
+    "Fundamentos de la lógica y argumentos válidos.",
+    "Detección de sesgos cognitivos y falacias.",
+    "Análisis de causa raíz"
+   ],
+   "pitch": "¿Tomas decisiones por intuición o con evidencia? Aprende a estructurar tus ideas y resolver problemas con claridad.",
+   "facilitator": "Dr. José David García",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-06",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "F4V",
+   "title": "Filosofía y educación en México, voces y reflexiones de nuestros autores",
+   "axis": "Filosófico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Analizar las ideas educativas de autores mexicanos y su vigencia, mediante la lectura guiada de fragmentos y el diálogo con su práctica, para situar su docencia en una tradición propia.",
+   "content": [
+    "Panorama del pensamiento educativo en México",
+    "Lecturas guiadas (fragmentos breves)",
+    "Vigencia de estas ideas ante la IA y la universidad de hoy",
+    "Mi docencia en diálogo con esta tradición"
+   ],
+   "pitch": "¿Quieres dar mayor contexto y sentido a tu práctica educativa? Recupera las ideas de pensadores mexicanos y analiza su vigencia frente a los desafíos actuales de la educación.",
+   "facilitator": "Dr. Alberto Aguilar",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-06",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "P2V",
+   "title": "Diseño Universal del Aprendizaje (DUA).",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar estrategias para adaptar su metodología de enseñanza bajo el enfoque del DUA para responder a las barreras de aprendizaje y participación que enfrentan los estudiantes.",
+   "content": [
+    "Principios del DUA: múltiples formas de implicación, representación y acción/expresión",
+    "Barreras en el currículo y variabilidad del estudiantado",
+    "Recursos multimedia y opciones de acceso",
+    "Evaluaciones flexibles y estrategias de motivación",
+    "Ajuste de una planeación con DUA"
+   ],
+   "pitch": "¿Una misma estrategia no funciona para todos tus estudiantes? Aplica principios del Diseño Universal para el Aprendizaje para ofrecer distintas formas de participación, acceso y expresión.",
+   "facilitator": "Dra. Paulina Iturbide",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-07",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "D5P",
+   "title": "Estrategias didácticas para motivar al estudiante universitario",
+   "axis": "Didáctico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Fortalecer las competencias para diseñar e implementar estrategias didácticas que favorezcan la motivación y el aprendizaje significativo de los estudiantes universitarios",
+   "content": [
+    "Factores que influyen en la motivación y la participación del estudiante universitario.",
+    "Técnicas para activar conocimientos previos y despertar el interés por los contenidos.",
+    "Estrategias de aprendizaje activo y colaborativo.",
+    "Dinámicas breves para recuperar la atención y promover la participación.",
+    "Resolución de problemas y aplicación de conocimientos a situaciones reales.",
+    "Diseño de actividades didácticas aplicables a la asignatura."
+   ],
+   "pitch": "¿Te cuesta mantener motivados y participativos a tus estudiantes? Incorpora estrategias didácticas activas y colaborativas que despierten su interés y conecten los contenidos con situaciones reales.",
+   "facilitator": "Mtra. María del Carmen López",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-07",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6104",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "P5V",
+   "title": "Diseño de instrumentos inclusivos y retroalimentación efectiva",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Desarrollar competencias docentes para diseñar y aplicar instrumentos de evaluación inclusivos, mediante criterios claros, indicadores de desempeño y estrategias de retroalimentación efectiva que permitan reconocer las necesidades de los estudiantes, valorar sus aprendizajes y favorecer la mejora continua.",
+   "content": [
+    "Principios de la evaluación inclusiva en la educación superior.",
+    "Diseño de instrumentos de evaluación alineados con los objetivos de aprendizaje y las competencias.",
+    "Elaboración de rúbricas, listas de cotejo e indicadores de desempeño.",
+    "Adaptación de instrumentos de evaluación a las necesidades y características de los estudiantes.",
+    "Estrategias de retroalimentación efectiva, oportuna y orientada a la mejora.",
+    "Autoevaluación y coevaluación como estrategias para fortalecer el aprendizaje autónomo."
+   ],
+   "pitch": "¿Tus evaluaciones no siempre consideran las distintas necesidades de tus estudiantes? Diseña instrumentos inclusivos, con criterios claros y retroalimentación que permita reconocer y acompañar diferentes formas de aprender.",
+   "facilitator": "Mtra. Guadalupe Durana",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-07",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "G1V",
+   "title": "Protocolos de atención ante situaciones de género, violencia o discriminación de la UVP",
+   "axis": "Gestión académica",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar el protocolo de la UVP para atender situaciones de género, violencia o discriminación, y sepa cómo identificar, actuar y canalizar cada caso de manera adecuada y respetuosa.",
+   "content": [],
+   "pitch": "¿Sabrías identificar y canalizar una situación de violencia, género o discriminación? Conoce los protocolos institucionales para actuar de manera adecuada, segura y respetuosa.",
+   "facilitator": "Mtra. Natalia Vega",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-07",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "E8V",
+   "title": "Bioinformática aplicada a las ciencias biomédicas",
+   "axis": "Especializada",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Desarrollar competencias para utilizar herramientas bioinformáticas en la consulta y el análisis de información biológica, secuencias y estructuras de proteínas, con aplicaciones en la investigación y la enseñanza.",
+   "content": [
+    "Introducción a la bioinformática y sus aplicaciones.",
+    "Análisis de secuencias de ADN mediante NCBI.",
+    "Consulta de información biológica en bases de datos poblacionales como gnomAD.",
+    "Exploración de alteraciones proteicas causadas por variantes genéticas.",
+    "Interpretación de resultados y limitaciones de las predicciones computacionales."
+   ],
+   "pitch": "¿Necesitas consultar y analizar secuencias o estructuras de proteínas para enseñar o investigar? Desarrolla habilidades en herramientas bioinformáticas aplicadas a las ciencias biomédicas.",
+   "facilitator": "Dr. Israel Aguilar",
+   "accreditation": [
+    "Asistir a las dos sesiones",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 4.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-07",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    },
+    {
+     "date": "2027-01-14",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "F5V",
+   "title": "El Método trascendental y su aplicación en un aula hologramática",
+   "axis": "Filosófico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar los fundamentos teórico - prácticos de los niveles de conciencia del Método trascendental mediante el uso de la didáctica problematizadora. con la finalidad de aplicarlo en el aula, transformándola de un espacio tradicional a un entorno hologramático que promueva aprendizajes de alto impacto.",
+   "content": [
+    "Qué es el principio hologramático",
+    "El tejido complejo: El aula hologramática",
+    "Cinco pilares para la operativización:",
+    "Niveles de transformación educativa: El método trascendental",
+    "Microtaller: El aula como espejo del todo:",
+    "\"El Iceberg del Micro-encuentro\"",
+    "Diseño Pedagógico — \"Religación de Saberes\"",
+    "Gimnasia Psíquica — \"El Auto-Heteroexamen Docente\"",
+    "Compromiso de Trans-formación — \"La Micro-acción Recursiva\""
+   ],
+   "pitch": "¿Buscas nuevas perspectivas para comprender la experiencia educativa y el conocimiento? Explora el método trascendental y sus posibilidades de aplicación en el aula.",
+   "facilitator": "Dr. Alberto Aguilar",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-07",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "T5V",
+   "title": "Gamificación en la educación: recomendaciones para introducirla en el aula",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Diseñar una propuesta de gamificación para una de sus asignaturas, con mecánicas y herramientas digitales alineadas a los resultados de aprendizaje, para aumentar la motivación y la participación de sus estudiantes.",
+   "content": [
+    "Fundamentos: qué es y qué no es gamificación (frente a juego y aprendizaje basado en retos).",
+    "Mecánicas esenciales: puntos, niveles, insignias, misiones, narrativa y retroalimentación inmediata.",
+    "Herramientas digitales para gamificar en línea: Kahoot, Quizizz, Wordwall, Genially y Mentimeter, y cómo integrarlas con UVP Online.",
+    "Cómo introducirla en el aula: empezar con una actividad piloto, definir reglas claras y evaluar resultados."
+   ],
+   "pitch": "¿Quieres aumentar la motivación y participación de tus estudiantes? Incorpora mecánicas de juego y herramientas digitales alineadas con los aprendizajes de tu asignatura.",
+   "facilitator": "Mtra. Flor Hdz",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-08",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "F8P",
+   "title": "Humanismo y formación integral: el sentido de educar en la universidad",
+   "axis": "Filosófico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Fortalecer la práctica docente desde una perspectiva humanista, mediante la reflexión sobre el papel de la educación superior en la formación integral de los estudiantes y el diseño de experiencias de aprendizaje que favorezcan la autonomía, la responsabilidad, el respeto y el compromiso con su entorno.",
+   "content": [
+    "El humanismo como fundamento de la formación universitaria.",
+    "El estudiante como persona: dimensiones académica, ética y social.",
+    "Formación integral más allá del aprendizaje disciplinar.",
+    "El papel del docente en la construcción de ambientes respetuosos e incluyentes.",
+    "Responsabilidad social y sentido de la formación profesional.",
+    "Diseño de actividades que vinculen el aprendizaje con situaciones reales del entorno."
+   ],
+   "pitch": "¿Cómo lograr que la formación universitaria vaya más allá de los contenidos disciplinares? Diseña experiencias que impulsen autonomía, responsabilidad y desarrollo integral desde una perspectiva humanista.",
+   "facilitator": "Dr. Alberto Aguilar",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-08",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS6P",
+   "title": "Laboratorio de soluciones: técnicas para manejar conflictos en el aula",
+   "axis": "Psicológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Identificar técnicas de manejo de conflictos, mediante la práctica con casos reales del aula, para intervenir de forma temprana y restaurativa en las tensiones entre estudiantes y con el grupo.",
+   "content": [
+    "Tipos y etapas del conflicto en el aula",
+    "Mediación y prácticas restaurativas básicas",
+    "Guiones de intervención y límites",
+    "Práctica con casos (juego de roles)"
+   ],
+   "pitch": "¿Los conflictos entre estudiantes interrumpen el aprendizaje y no sabes cómo intervenir? Practica técnicas para atender tensiones de manera temprana, constructiva y restaurativa.",
+   "facilitator": "Mtro. Máximo Rayón",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-08",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6004",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "P3V",
+   "title": "Retos y posibilidades del DUA en los materiales digitales",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar los retos y posibilidades del DUA en los materiales digitales, mediante la revisión de distintos recursos digitales, para trasladarlos a su práctica educativa.",
+   "content": [
+    "DUA y accesibilidad digital: relación y diferencias",
+    "Auditoría rápida de un material propio (contraste, estructura, texto alternativo, subtítulos)",
+    "Opciones múltiples de representación: texto, audio, video y esquemas",
+    "Funciones de accesibilidad integradas: dictado, lectura en voz alta, traducción y subtítulos automáticos",
+    "IA y DUA: posibilidades de personalización y riesgos (sesgos, privacidad)"
+   ],
+   "pitch": "¿Tus materiales digitales dejan fuera a estudiantes con distintas necesidades? Revisa su accesibilidad y rediseña documentos, presentaciones y videos con criterios del DUA.",
+   "facilitator": "Dr. Manuel Ponce de León",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-08",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "T3P",
+   "title": "Conoce la nueva plataforma UVP Online",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "",
+   "content": [],
+   "pitch": "",
+   "facilitator": "Mtro. Francisco Tovar",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-08",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Laboratorio de Cómputo 1",
+     "level": "n3",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "SO5P",
+   "title": "Prevención de la discriminación y promoción de la inclusión en el aula universitaria",
+   "axis": "Sociocultural",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Desarrollar estrategias docentes para prevenir la discriminación, identificar prejuicios y promover el respeto a la diversidad, mediante prácticas educativas inclusivas que favorezcan la equidad, la participación y la convivencia en el aula universitaria.",
+   "content": [
+    "Discriminación y prejuicios en el contexto universitario: conceptos, manifestaciones y situaciones frecuentes en el aula.",
+    "Diversidad e inclusión en la educación superior: reconocimiento y respeto a las diferencias culturales, sociales, personales y de aprendizaje.",
+    "Estrategias para prevenir la discriminación: lenguaje inclusivo, trato equitativo y sensibilización ante estereotipos y prejuicios.",
+    "Prácticas docentes inclusivas: participación equitativa, actividades accesibles y atención a las necesidades de los estudiantes.",
+    "Análisis de casos y propuestas de intervención: identificación de situaciones de discriminación y diseño de estrategias para favorecer un ambiente universitario respetuoso e incluyente."
+   ],
+   "pitch": "¿Cómo prevenir prejuicios y situaciones de discriminación dentro del aula? Diseña prácticas inclusivas que promuevan respeto a la diversidad, equidad y participación.",
+   "facilitator": "Mtro. Aizar Kao Romero Flores",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-08",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6104",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "SO3P",
+   "title": "Prevención del Burnout y Autocuidado: Reflexión entre Pares y Salud Ocupacional Docente",
+   "axis": "Sociocultural",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Identificar señales de agotamiento y desgaste profesional, mediante estrategias de autocuidado, reflexión entre pares y construcción de hábitos sostenibles que favorezcan el bienestar personal y el desempeño docente.",
+   "content": [
+    "Neurobiología del malestar emocional",
+    "Señales tempranas de agotamiento y estrés crónico",
+    "Protocolo de recuperación",
+    "Plan personal de bienestar"
+   ],
+   "pitch": "¿Experimentas agotamiento, desmotivación o cansancio persistente en tu labor docente? Identifica señales de burnout y construye un plan de autocuidado sostenible con apoyo de la reflexión entre pares.",
+   "facilitator": "Mtro. Aldo Chiquini",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-08",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6103",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS4P",
+   "title": "Neurociencia del aprendizaje y neuronas espejo: aplicaciones en la enseñanza universitaria.",
+   "axis": "Psicológico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Comprender los fundamentos científicos de la neurociencia del aprendizaje y el aprendizaje por observación para identificar estrategias didácticas que favorezcan la participación y el desarrollo de habilidades prácticas en los estudiantes.",
+   "content": [
+    "Fundamentos biológicos y cognitivos del aprendizaje",
+    "Estrategias de enseñanza que favorezcan la atención, la memoria y las funciones ejecutivas",
+    "Gestión del clima del aula",
+    "Neuromitos frecuentes: cómo distinguir evidencia de divulgación",
+    "Sueño, estrés y hábitos digitales: efectos en el aprendizaje"
+   ],
+   "pitch": "¿Quieres comprender cómo aprende el cerebro y traducirlo en mejores clases? Conoce aportes de la neurociencia y del aprendizaje por observación para favorecer la participación",
+   "facilitator": "Mtra. Joana Liliana Reyes",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-11",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula 6004",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "F6P",
+   "title": "Repensar la enseñanza universitaria: hacia experiencias de aprendizaje significativo.",
+   "axis": "Filosófico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Comprender qué hace significativo un aprendizaje y adquieran\nestrategias prácticas para rediseñar sus clases, de modo que los estudiantes participen activamente,\napliquen lo que aprenden y lo recuerden más allá del examen.",
+   "content": [
+    "Del enseñar al aprender",
+    "Un aprendizaje significativo",
+    "Seis dimensiones del aprendizaje",
+    "Empezar por el final (diseño inverso)",
+    "Activar conocimientos previos",
+    "Estrategias de aprendizaje activo",
+    "Evaluar para aprender",
+    "Taller: rediseña tu sesión",
+    "Obstáculos y cómo superarlos",
+    "Ideas clave para llevarte"
+   ],
+   "pitch": "¿Tus estudiantes olvidan pronto lo que revisan en clase o participan poco? Rediseña experiencias para que relacionen, apliquen y construyan aprendizajes significativos que trasciendan el examen.",
+   "facilitator": "Mtra. Karina Ochoa",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-11",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "T7V",
+   "title": "Workspace, gestión de Aulas Virtuales y seguimiento del Aprendizaje",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Utilizar herramientas de Google Workspace y plataformas de videoconferencia, como Google Meet, para gestionar aulas virtuales, crear criterios de seguimiento digital, compartir recursos de manera segura y monitorear los avances y logros de los estudiantes.",
+   "content": [],
+   "pitch": "¿Necesitas organizar mejor tus aulas virtuales y dar seguimiento al aprendizaje de tus estudiantes? Aprovecha las herramientas de Google Workspace y Google Meet para gestionar tus clases, compartir recursos de manera segura y monitorear sus avances y logros académicos.",
+   "facilitator": "Mtra. Marcela Guerrero",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-11",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "PS2V",
+   "title": "Estrategias para disminuir las Barreras de Aprendizaje y Participación en la universidad",
+   "axis": "Psicológico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar las barreras de aprendizaje y participación en su asignatura, mediante el análisis de casos y el diseño de ajustes en actividades, materiales y evaluación, para favorecer la permanencia y el éxito de todo el estudiantado.",
+   "content": [
+    "Modelo social de la discapacidad y barreras de aprendizaje y participación",
+    "Análisis de casos del contexto universitario",
+    "Ajustes en actividades, materiales y evaluación",
+    "Ruta institucional de apoyo y canalización"
+   ],
+   "pitch": "¿Hay estudiantes que no logran participar o avanzar pese a tus esfuerzos? Identifica barreras de aprendizaje y realiza ajustes en actividades, materiales y evaluación para favorecer su inclusión.",
+   "facilitator": "Mtra. Adriana Acevedo",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-11",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "SO2V",
+   "title": "Pedagogía de la esperanza, repensando la docencia desde otra mirada.",
+   "axis": "Sociocultural",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "El docente repensará su práctica desde la pedagogía crítica latinoamericana, mediante el diálogo con textos y experiencias, para fortalecer una docencia comprometida con la transformación social y la esperanza.",
+   "content": [
+    "Esperanza, diálogo y autonomía en la pedagogía de Freire",
+    "Pedagogías críticas latinoamericanas hoy",
+    "Educación y desigualdad en México",
+    "Gestos pedagógicos de esperanza para mi aula"
+   ],
+   "pitch": "¿Sientes que tu práctica necesita recuperar su sentido transformador y social? Reflexiona desde la pedagogía de la esperanza para fortalecer una docencia crítica y comprometida.",
+   "facilitator": "Mtra. Marytere Salvador",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-11",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "E3V",
+   "title": "Terapias alternativas para especies de grande porte",
+   "axis": "Especializada",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar las principales terapias alternativas de rehabilitación aplicadas a grandes especies, mediante el estudio de su anatomía, las lesiones y afecciones más comunes que requieren intervención rehabilitadora, así como los métodos de diagnóstico y las técnicas de terapia física, para identificar sus posibles aplicaciones en la práctica veterinaria.",
+   "content": [
+    "Anatomía músculo esquelética funcional y biomecánica",
+    "Manejar conceptos fisioterapeutico",
+    "Modelo de intervención en fisioterapia",
+    "Examen zookinesico",
+    "Principales patologías",
+    "Indicaciones para el uso de la fisioterapia",
+    "Agentes físicos aplicados a fisioterapia",
+    "Ejercicio terapéutico"
+   ],
+   "pitch": "¿Te gustaría conocer alternativas de rehabilitación para mejorar la salud y recuperación de grandes especies? Identifica las principales lesiones y afecciones musculoesqueléticas, así como las técnicas de fisioterapia y los agentes físicos que pueden aplicarse en la práctica veterinaria.",
+   "facilitator": "MVZ. Guillermo Santillán",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-11",
+     "start": "15:00",
+     "end": "18:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "PS5P",
+   "title": "Incognita, ¿mi enseñanza docente es un ejemplo para mis estudiantes?",
+   "axis": "Psicológico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Diseñar estrategias de enseñanza transversal orientadas al cuidado ambiental, material,\ninstitucional y humano, mediante la reflexión sobre el impacto del comportamiento\ncotidiano del docente y el modelaje de valores, para favorecer la formación integral de\nlos estudiantes y promover una cultura del cuidado que se practique de manera\npermanente durante todo el semestre.",
+   "content": [
+    "El docente como referente y modelo de valores en la formación integral.",
+    "El currículo invisible: lo que enseñamos a través de nuestras acciones cotidianas.",
+    "La cultura del cuidado: una responsabilidad compartida",
+    "Del ejemplo a la acción: mi asignatura como espacio para formar en",
+    "Valores"
+   ],
+   "pitch": "¿Te has preguntado qué aprenden tus estudiantes de tu ejemplo cotidiano? Reflexiona sobre el impacto de tus acciones y diseña prácticas que modelen el cuidado ambiental, institucional y humano.",
+   "facilitator": "Mtra. María del Carmen López",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-12",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6104",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS3V",
+   "title": "Más allá de la etiqueta, comprendiendo a las personas neurodivergentes en el aula",
+   "axis": "Psicológico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Comprender las experiencias de estudiantes neurodivergentes, mediante el análisis de testimonios y la revisión de mitos frecuentes, para mejorar su trato, su comunicación y sus decisiones didácticas.",
+   "content": [
+    "Neurodiversidad y neurodivergencia: conceptos clave (TDAH, TEA, dislexia, altas capacidades)",
+    "Barreras físicas, actitudinales y pedagógicas en el aula universitaria",
+    "Ajustes razonables y estrategias de inclusión en actividades y evaluación",
+    "Mi plan de acción para un aula más inclusiva",
+    "Estrategias de comunicación y organización de tareas"
+   ],
+   "pitch": "¿Te cuesta comprender cómo acompañar a estudiantes neurodivergentes? Reconoce sus experiencias y necesidades para mejorar la comunicación, el trato y tus decisiones didácticas.",
+   "facilitator": "Mtro. Jair Sarabia",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-12",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "SO1V",
+   "title": "Introducción a los DH y perspectiva de género para su aplicación en los espacios universitarios",
+   "axis": "Sociocultural",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar y comprender los principales conceptos relacionados con la perspectiva de género, mediante un acercamiento a sus fundamentos y enfoques, para reconocer su importancia y aplicación en el contexto educativo.",
+   "content": [
+    "Conceptos básicos",
+    "Lenguaje inclusivo y no sexista",
+    "Curriculum oculto",
+    "Protocolos de actuación",
+    "Actividades y casos con perspectiva de género",
+    "Participación equitativa y trabajo en equipos",
+    "Herramientas y recursos de consulta"
+   ],
+   "pitch": "¿Quieres incorporar la perspectiva de género en tus actividades y materiales? Explora herramientas educativas para promover relaciones equitativas y ambientes de aprendizaje respetuosos.",
+   "facilitator": "Mtra. Erendira Luna",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-12",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "P4P",
+   "title": "Aprendizaje basado en juegos, rol y narrativa: escape rooms, simulaciones y juegos de mesa educativos",
+   "axis": "Pedagógico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Diseñar una experiencia lúdica de aprendizaje (juego de rol, escape room o simulación) alineada con un resultado de aprendizaje de su asignatura, mediante la aplicación de mecánicas de juego y narrativa, para aumentar el compromiso y la toma de decisiones del estudiante.",
+   "content": [
+    "Diferencia entre gamificación y aprendizaje basado en juegos",
+    "Vivencia de scape room",
+    "Diseño de un scape room",
+    "Evaluar el aprendizaje, no el entretenimiento"
+   ],
+   "pitch": "¿Quieres que tus estudiantes aprendan participando y no solo escuchando? Diseña juegos, simulaciones o escape rooms vinculados con los resultados de aprendizaje para aumentar su compromiso.",
+   "facilitator": "Mtra. Michelle Yescas",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-12",
+     "start": "15:00",
+     "end": "18:00",
+     "modality": "Presencial",
+     "room": "Ágora",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "T4P",
+   "title": "Diseñar con IA, no con prompts: taller de producción de materiales de clase",
+   "axis": "IA",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Elaborar materiales didácticos propios con apoyo de herramientas de inteligencia artificial generativa, verificando su calidad y pertinencia, para diversificar las experiencias de aprendizaje de sus estudiantes y fortalecer la práctica docente.",
+   "content": [
+    "Qué es la IA generativa y por qué todos la usan",
+    "Las tres herramientas principales (Claude, ChatGPT y Gemini): qué son, cómo entrar y qué ofrecen sus versiones gratuita y de pago.",
+    "De pedir a dirigir: una petición con cinco partes (contexto, tarea, formato, límites y cómo sabrás que sirve).",
+    "Qué materiales puedes producir: explicaciones, planeación, preguntas, rúbricas e infografías.",
+    "Práctica: produce un material para un tema de tu clase.",
+    "Actividades que no parezcan actividades: misiones, juegos de preguntas y páginas interactivas en un solo archivo."
+   ],
+   "pitch": "¿Crear materiales de clase atractivos te toma demasiado tiempo? Diseña recursos didácticos propios con IA y verifica que sean pertinentes, claros y útiles para tus estudiantes.",
+   "facilitator": "Mtro. Javier De La Cruz",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-12",
+     "start": "15:00",
+     "end": "18:00",
+     "modality": "Presencial",
+     "room": "Laboratorio de Cómputo 1",
+     "level": "n3",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS7V",
+   "title": "La aplicación de los principios Montessori en educación superior",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Sensibilizar y capacitar a docentes de educación superior en los principios de la filosofía Montessori —autonomía, libertad con responsabilidad, ambiente preparado y docente guía— para diseñar actividades de aula que favorezcan competencias sociales en sus estudiantes.",
+   "content": [
+    "Fundamentos Montessori para educación superior",
+    "Competencias sociales y su relación con el aprendizaje activo",
+    "Taller: diseño de una actividad con ambiente preparado"
+   ],
+   "pitch": "¿Buscas nuevas formas de promover autonomía y participación en educación superior? Explora cómo adaptar principios Montessori a las necesidades del aula universitaria.",
+   "facilitator": "Mtra. María Guadalupe Rangel",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-13",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "F7P",
+   "title": "¿Realmente promovemos el pensamiento crítico? La pregunta como estrategia para promover el pensamiento crítico.",
+   "axis": "Filosófico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Desarrollar habilidades docentes para formular preguntas que estimulen la reflexión, el razonamiento crítico y la construcción de argumentos fundamentados en los estudiantes universitarios, favoreciendo el cuestionamiento, el análisis de distintas perspectivas y la construcción autónoma del conocimiento.",
+   "content": [
+    "Las preguntas como herramienta para el aprendizaje: características de las interrogantes que promueven la reflexión y el razonamiento crítico.",
+    "Tipos de preguntas y su propósito: preguntas de comprensión, análisis, interpretación, argumentación y evaluación.",
+    "Formulación de preguntas detonadoras: estrategias para cuestionar ideas, contrastar perspectivas y profundizar en los contenidos disciplinares.",
+    "Preguntas para la construcción de argumentos: análisis de evidencias, fundamentación de opiniones y elaboración de conclusiones.",
+    "Aplicación en el aula universitaria: diseño de preguntas que favorezcan el diálogo, la participación y la construcción autónoma del conocimiento"
+   ],
+   "pitch": "¿Tus preguntas suelen obtener respuestas breves o basadas en memoria? Aprende a formular preguntas que impulsen el análisis, la reflexión y la argumentación fundamentada.",
+   "facilitator": "Mtro. Ignacio Solano",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-13",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "TP11V",
+   "title": "Conoce la nueva plataforma UVP Online",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Capacitar a los usuarios en la navegación, gestión y uso de la nueva plataforma institucional UVP Online, facilitando la transición al nuevo LMS, optimizando la interacción educativa y garantizando la continuidad académica en entornos virtuales e híbridos.",
+   "content": [
+    "Nueva estructura y panel LMS: Visión general de la interfaz institucional, navegación por el panel de control y arquitectura del nuevo entorno.",
+    "Organización modular de cursos: Configuración de secciones, unidades temáticas y programación de visibilidad o liberación de contenidos.",
+    "Modo de trabajo e integración de recursos: Flujo operativo docente para la carga  de materiales, archivos e insumos interactivos.",
+    "Canales de comunicación e interacción: Manejo de avisos institucionales, foros de debate, mensajería directa y enlace a clases sincrónicas.",
+    "Diseño de actividades y rúbricas: Creación de tareas, cuestionarios autogestionados,  e instrumentos de evaluación.",
+    "Proceso de calificación y seguimiento: Uso del libro de calificaciones, asignación de notas, retroalimentación personalizada y monitoreo del progreso académico."
+   ],
+   "pitch": "¿Aún no conoces las funciones de la nueva plataforma UVP Online? Aprende a navegarla y gestionar tus espacios para dar continuidad a tus actividades académicas en línea.",
+   "facilitator": "Mtro. Francisco Tovar",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-13",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "E4V",
+   "title": "Diseño de casos clínicos para la enseñanza de Nutrición",
+   "axis": "Especializada",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Fortalecer las competencias docentes para el diseño, estructuración y aplicación de casos clínicos como estrategia de enseñanza-aprendizaje en la Licenciatura en Nutrición, favoreciendo el razonamiento clínico, la integración de conocimientos y la toma de decisiones nutricionales fundamentadas en evidencia.",
+   "content": [
+    "Fundamentos del aprendizaje basado en casos clínicos.",
+    "Características de un caso clínico efectivo en Nutrición.",
+    "Diseño progresivo de casos de acuerdo con el nivel de formación del estudiante.",
+    "Integración de información antropométrica, bioquímica, clínica y dietética.",
+    "Incorporación de antecedentes, signos, síntomas, tratamiento farmacológico y contexto del paciente.",
+    "Aplicación del Proceso de Atención Nutricia en el desarrollo del caso.",
+    "Construcción de diagnósticos nutricios y enunciados PES.",
+    "Desarrollo de razonamiento clínico y toma de decisiones nutricionales.",
+    "Diseño de preguntas orientadas al análisis, interpretación y resolución de problemas.",
+    "Elaboración de casos interdisciplinarios con otras áreas de Ciencias de la Salud.",
+    "Diseño de rúbricas, listas de cotejo y criterios de evaluación para casos clínicos.",
+    "Uso de herramientas digitales e inteligencia artificial como apoyo para la creación de escenarios clínicos, considerando criterios éticos y de verificación de información."
+   ],
+   "pitch": "¿Te cuesta convertir contenidos de Nutrición en situaciones clínicas para analizar en clase? Diseña casos clínicos que fortalezcan el razonamiento, la integración de conocimientos y la toma de decisiones basadas en evidencia.",
+   "facilitator": "Mtra. Shaney Lilian Navarrete",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-13",
+     "start": "15:00",
+     "end": "18:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "P9P",
+   "title": "Estrategias para la enseñanza y el aprendizaje en el área de la salud",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Ofrecer a las y los docentes del área de la salud un espacio para practicar, entre colegas, estrategias\nde comunicación, manejo de emociones y trabajo colaborativo que enriquezcan su experiencia en\nel aula y en los escenarios clínicos.",
+   "content": [
+    "Acuerdos para practicar sin miedo",
+    "Cómo pedir cumplimiento y responsabilidad",
+    "Conflicto entre alumnos",
+    "Docente cercano y firme",
+    "Control de emociones",
+    "Trabajo colaborativo",
+    "Prácticas en escenarios reales",
+    "Teatro",
+    "Plan de acción"
+   ],
+   "pitch": "¿Buscas que tus estudiantes del área de la salud participen más y relacionen la teoría con la práctica? Incorpora estrategias centradas en el estudiante, aprendizaje activo y retroalimentación formativa.",
+   "facilitator": "Mtra. Karina Ochoa",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-14",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Presencial",
+     "room": "Aula 6104",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "T10P",
+   "title": "Programación Asistida con IA",
+   "axis": "IA",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Acelerar el desarrollo de software integrando asistentes y agentes de IA en el flujo de trabajo para escribir, depurar y optimizar código con criterio técnico.",
+   "content": [
+    "Fundamentos de Lógica y Python",
+    "Generación y Depuración con Prompts",
+    "Automatización y Proyecto Aplicado"
+   ],
+   "pitch": "¿Sigues programando línea por línea desde cero? Aprende a colaborar con la IA para construir software más rápido, limpio y sin perder el control.",
+   "facilitator": "Dr. Jesús Arzola",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 15,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-14",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula móvil 6301",
+     "level": "n4",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "P7P",
+   "title": "Teatro aplicado e improvisación para la docencia: voz, escucha y presencia",
+   "axis": "Pedagógico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Fortalecer la voz, escucha y presencia del profesorado, mediante ejercicios de teatro aplicado e improvisación, para conducir su clase con mayor confianza, flexibilidad y conexión con el grupo.",
+   "content": [
+    "Escucha activa e improvisación",
+    "Presencia, energía y uso del espacio",
+    "Teatro foro para la resolución de conflictos",
+    "Voz y respiración al servicio de la clase"
+   ],
+   "pitch": "¿Te cuesta captar la atención del grupo o improvisar ante situaciones inesperadas? Fortalece tu voz, escucha y presencia mediante técnicas teatrales aplicadas a la docencia.",
+   "facilitator": "Mtra. Martha Olimpia",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 20,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-14",
+     "start": "15:00",
+     "end": "18:00",
+     "modality": "Presencial",
+     "room": "Ágora",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "D6V",
+   "title": "El uso responsable de la IA en estudiantes",
+   "axis": "Didáctico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Desarrollar estrategias docentes para orientar el uso ético y responsable de la inteligencia artificial por parte de los estudiantes universitarios, mediante criterios de integridad académica, verificación de información y diseño de actividades que promuevan el pensamiento crítico y la producción autónoma del conocimiento.",
+   "content": [
+    "IA oficial de la universidad",
+    "Anonimización de datos en las IA´s abiertas - gratuitas",
+    "Usos y limitaciones de la inteligencia artificial en el aprendizaje universitario.",
+    "Integridad académica: autoría, citación y transparencia en el uso de herramientas de IA.",
+    "Identificación de errores, sesgos e información no verificada generada por IA.",
+    "Estrategias para fomentar el pensamiento crítico y evitar la dependencia de estas herramientas."
+   ],
+   "pitch": "¿Tus estudiantes utilizan IA sin verificar la información o reconocer su autoría? Aprende a orientar un uso ético y responsable que fortalezca la integridad académica y el pensamiento crítico.",
+   "facilitator": "Mtra. Marcela Guerrero",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-15",
+     "start": "09:00",
+     "end": "11:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "P8P",
+   "title": "Metodologías activas para grupos numerosos",
+   "axis": "Pedagógico",
+   "type": "Taller",
+   "modality": "Presencial",
+   "objective": "Identificar metodologías activas en grupos numerosos, mediante la selección y adaptación de estrategias (aprendizaje cooperativo, indagación, proyectos y problemas, aula invertida) y recursos para gestionar espacio y tiempo, para lograr participación y aprendizaje significativo en clases prácticas masivas.",
+   "content": [
+    "Metodologías activas: criterios para elegir según el resultado de aprendizaje",
+    "Aprendizaje cooperativo, indagación, ABP y aprendizaje basado en problemas en grupos numerosos",
+    "Organización del grupo: roles, estaciones rotativas y trabajo por equipos",
+    "Gestión del tiempo, el espacio y los materiales en clases prácticas masivas",
+    "Herramientas digitales para participación, seguimiento y retroalimentación a escala",
+    "Evaluación entre pares y rúbricas para grupos numerosos",
+    "Diseño de una sesión práctica para mi grupo"
+   ],
+   "pitch": "¿Es difícil lograr la participación de todo el grupo cuando tienes muchos estudiantes? Adapta metodologías activas y recursos para gestionar mejor el tiempo, el espacio y el aprendizaje colaborativo.",
+   "facilitator": "Mtra. Adriana Acevedo",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-15",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula 6003",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "TA2P",
+   "title": "Narrativa de ideas y argumentos",
+   "axis": "Talleres para asignaturas transversales",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Identificar, de manera general, el programa de la asignatura Narrativa de ideas y argumentos y desarrolle habilidades para implementar ejercicios y actividades prácticas relacionadas con sus contenidos.",
+   "content": [
+    "Comprensión Crítica y Deconstrucción del Pensamiento",
+    "Arquitectura de la Argumentación Lógica",
+    "Producción Textual y Narrativa Académica",
+    "Retórica y Defensa Oral de Proyectos"
+   ],
+   "pitch": "¿Te cuesta desarrollar actividades para la asignatura Narrativa de Ideas y Argumentos? Conoce sus contenidos y aprende a diseñar ejercicios prácticos que fortalezcan el pensamiento crítico, la construcción de argumentos y la expresión oral y escrita de tus estudiantes.",
+   "facilitator": "Mtro. Agustín Genis Castlán",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-15",
+     "start": "09:00",
+     "end": "12:00",
+     "modality": "Presencial",
+     "room": "Aula 6004",
+     "level": "n1",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "PS8V",
+   "title": "Inteligencia emocional y autorregulación en la práctica docente",
+   "axis": "Psicológico",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Fortalecer habilidades de inteligencia emocional y autorregulación en los docentes mediante estrategias de identificación, comprensión y gestión de las emociones, para favorecer respuestas reflexivas ante situaciones desafiantes y mantener relaciones profesionales respetuosas en el entorno educativo.",
+   "content": [
+    "Reconocimiento de las emociones y su influencia en la práctica docente.",
+    "Identificación de desencadenantes emocionales en situaciones educativas.",
+    "Técnicas de autorregulación ante la frustración, el estrés y la tensión.",
+    "Estrategias para responder de manera reflexiva ante situaciones desafiantes.",
+    "Escucha activa, empatía y comunicación asertiva.",
+    "Ejercicios prácticos de análisis de situaciones de la vida docente."
+   ],
+   "pitch": "¿Las situaciones difíciles del aula afectan tus respuestas y relaciones con el grupo? Fortalece tu inteligencia emocional y autorregulación para responder de manera reflexiva.",
+   "facilitator": "Mtra. Diana Solis",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-15",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "G2V",
+   "title": "Protocolos de seguridad y actuación ante emergencias de la UVP",
+   "axis": "Gestión académica",
+   "type": "Curso",
+   "modality": "Virtual",
+   "objective": "Identificar los protocolos de seguridad de la UVP y reconocer cómo actuar ante una emergencia para proteger su integridad y la de sus estudiantes.",
+   "content": [],
+   "pitch": "¿Tendrías claro qué hacer ante una emergencia dentro de la universidad? Conoce los protocolos de seguridad de la UVP para proteger tu integridad y la de tus estudiantes.",
+   "facilitator": "Comandante Alfonso De Luna",
+   "accreditation": [
+    "Minutos conectado",
+    "Camara encendida",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-15",
+     "start": "12:00",
+     "end": "14:00",
+     "modality": "Virtual",
+     "room": "Zoom",
+     "level": "",
+     "building": ""
+    }
+   ]
+  },
+  {
+   "id": "D7P",
+   "title": "Enfoque de competencias en el proceso enseñanza-aprendizaje",
+   "axis": "Pedagógico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Comprender los fundamentos teóricos y metodológicos del enfoque por competencias para identificar cómo aplicarlo en el diseño, la conducción y la evaluación de sus procesos de enseñanza-aprendizaje.",
+   "content": [
+    "Qué es una competencia: componentes (saber, saber hacer, saber ser) y diferencias con el modelo tradicional",
+    "Planeación por competencias: redacción de la competencia y secuencia didáctica (apertura, desarrollo, cierre)",
+    "Estrategias activas: ABP, proyectos, estudio de casos y trabajo colaborativo",
+    "Evaluación de competencias: evidencias, rúbricas y listas de cotejo"
+   ],
+   "pitch": "¿Necesitas que tus clases, actividades y evaluaciones desarrollen competencias y no solo contenidos? Conoce cómo aplicar el enfoque por competencias en todo el proceso de enseñanza-aprendizaje",
+   "facilitator": "Dr. Alberto Aguilar",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-15",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6105",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "TA1P",
+   "title": "Genially en Acción micrositios e Imágenes Interactivas",
+   "axis": "Tecnológico",
+   "type": "Curso",
+   "modality": "Presencial",
+   "objective": "Fomentar la innovación educativa y la creación de contenidos digitales interactivos, dinámicos y atractivos a través de capas de información (textos, videos, audios, enlaces web) sobre una imagen fija y puntos interactivos.",
+   "content": [
+    "Fundamentos e interfaz: Configuración del entorno de trabajo y principios de diseño visual dinámico.",
+    "Imágenes interactivas: Carga de gráficos base, puntos de contacto dinámicos y capas de información con texto, audio, video y enlaces externos.",
+    "Desarrollo de micrositios: Arquitectura de información, menús de navegación e incrustación de elementos externos",
+    "Publicación: Modos de exportación, accesibilidad visual e integración final en entornos virtuales educativos."
+   ],
+   "pitch": "¿Tus materiales digitales son estáticos y generan poca interacción? Crea micrositios e imágenes interactivas con Genially para presentar contenidos de forma dinámica y atractiva.",
+   "facilitator": "Mtro. Francisco Tovar",
+   "accreditation": [
+    "Asistencia puntual",
+    "Elaboración de producto",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 2.0,
+   "capacity": 30,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": [
+    {
+     "date": "2027-01-15",
+     "start": "15:00",
+     "end": "17:00",
+     "modality": "Presencial",
+     "room": "Aula 6104",
+     "level": "n2",
+     "building": "Teocalli"
+    }
+   ]
+  },
+  {
+   "id": "B1O",
+   "title": "Certificado Tlamatini",
+   "axis": "Básicos",
+   "type": "Curso",
+   "modality": "Online (plataforma)",
+   "objective": "Fortalecer la identidad institucional y las competencias pedagógicas y tecnológicas del docente de la UVP, mediante la comprensión de su estructura organizacional, el Modelo Educativo Tlamatini y el dominio funcional de plataformas digitales (UVP Online y Google Workspace), para diseñar, gestionar y evaluar experiencias de aprendizaje significativas centradas en el estudiante.",
+   "content": [
+    "Identidad y normativa institucional (Ser docente UVP)",
+    "Modelo Educativo Tlamatini",
+    "Fundamentos de la práctica docente universitaria",
+    "UVP Online",
+    "Competencias digitales con Google Workspace"
+   ],
+   "pitch": "¿Cómo integrar la identidad institucional, el Modelo Educativo Tlamatini y las herramientas digitales (UVP Online y Google Workspace) en tu práctica docente? Fortalece tus competencias pedagógicas y tecnológicas para diseñar, gestionar y evaluar experiencias de aprendizaje significativas centradas en el estudiante.",
+   "facilitator": "Plataforma UVP Online",
+   "accreditation": [
+    "Plataforma UVP Online",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": []
+  },
+  {
+   "id": "T5P",
+   "title": "Estrategias para evitar el IAgiarismo",
+   "axis": "IA",
+   "type": "Curso",
+   "modality": "Online (plataforma)",
+   "objective": "Identificar el potencial de distintas estrategias educativas para prevenir el IAgiariasmo apoyado de herramientas tecnológicas que permitan la intervención de la Inteligencia Artificial para contribuir a la creación de proyectos académicos orientados hacia el uso responsable y ético de estas tecnologías emergentes.",
+   "content": [
+    "Módulo 1",
+    "Introducción al IAgiarismo",
+    "Definición y tipos de IAgiarismo",
+    "Consecuencias académicas y éticas",
+    "Estadísticas y casos relevantes en el ámbito universitario",
+    "Módulo 2",
+    "Estrategias Educativas para la prevención",
+    "Metodologías activas de enseñanza",
+    "Fomento a la creatividad y al pensamiento crítico",
+    "Técnicas de citación y referencias adecuadas",
+    "Módulo 3",
+    "Herramientas tecnológicas para la intervención",
+    "GPT Zero",
+    "Quillbot",
+    "Módulo 4",
+    "Creación de proyectos académicos",
+    "Diseño de proyectos que integren IA de manera responsable",
+    "Pautas éticas en el uso de tecnologías GPT",
+    "Presentación de ejemplos de proyectos exitosos"
+   ],
+   "pitch": "¿Te preocupa cómo prevenir el plagio en los trabajos académicos ante el uso de la Inteligencia Artificial? Conoce estrategias y herramientas tecnológicas que promuevan la integridad académica y el uso ético y responsable de la IA en la creación de proyectos.",
+   "facilitator": "Plataforma UVP Online",
+   "accreditation": [
+    "Plataforma UVP Online",
+    "Registro final con el código QR al cierre"
+   ],
+   "hours": 3.0,
+   "capacity": 50,
+   "requiresComputer": false,
+   "notes": [],
+   "meetings": []
+  }
+ ],
+ "specialEvents": [
+  {
+   "title": "Conferencia Inaugural",
+   "date": "2027-01-04",
+   "room": "Ágora",
+   "time": null
+  }
+ ],
+ "faqs": [
+  {
+   "question": "¿Cómo puedo consultar la oferta de cursos?",
+   "answer": "En la página de la Jornada podrás consultar la oferta de cursos disponibles, sus objetivos, modalidades, fechas y horarios. Te recomendamos revisar las opciones antes de realizar tu inscripción para elegir aquellas que mejor se adapten a tus intereses y disponibilidad."
+  },
+  {
+   "question": "¿Cómo me puedo inscribir a los cursos?",
+   "answer": "En la parte superior derecha de la página encontrarás el botón «Inscribirme». Al seleccionarlo, podrás registrar tus datos y elegir el curso o los cursos de tu interés."
+  },
+  {
+   "question": "¿A cuántos cursos debo inscribirme?",
+   "answer": "Se establece un mínimo de tres cursos por docente durante la Jornada de Formación y Superación Docente."
+  },
+  {
+   "question": "¿Puedo tomar cursos en modalidad presencial y virtual?",
+   "answer": "¡Sí! Puedes combinar ambas modalidades e inscribirte en cursos presenciales y virtuales, de acuerdo con tus intereses y disponibilidad."
+  },
+  {
+   "question": "¿Recibiré un correo de confirmación después de inscribirme?",
+   "answer": "¡Sí! Una vez realizada tu inscripción, recibirás un correo de confirmación con la información de los cursos seleccionados, incluyendo fechas y horarios."
+  },
+  {
+   "question": "¿Puedo cambiar de curso después de haber realizado mi inscripción?",
+   "answer": "¡Sí! Podrás realizar cambios siempre que no haya concluido el periodo de inscripciones. Una vez cerrada la plataforma, ya no será posible realizar modificaciones."
+  },
+  {
+   "question": "¿Qué sucede si el curso al que quiero inscribirme ya no tiene cupo?",
+   "answer": "Te invitamos a consultar las demás opciones disponibles y seleccionar otro curso de tu interés. En caso de que algún espacio se libere, se te notificará oportunamente."
+  },
+  {
+   "question": "¿Qué sucede si no me inscribo a ningún curso?",
+   "answer": "En caso de no realizar ninguna inscripción, se notificará a tu coordinación."
+  },
+  {
+   "question": "¿Dónde se realizarán los cursos presenciales?",
+   "answer": "UVP | Complejo Teocalli, Tamaulipas 327, El Cerrito, 72440 Heroica Puebla de Zaragoza, Pue.",
+   "link": {
+    "label": "Cómo llegar en Google Maps",
+    "url": "https://www.google.com/maps/dir//UVP+%7C+Complejo+Teocalli,+Tamaulipas+327,+El+Cerrito,+72440+Heroica+Puebla+de+Zaragoza,+Pue./@19.0183405,-98.2122496,3920m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x85cfc0b27921ec95:0x29495e9debd19068!2m2!1d-98.218566!2d19.0172727?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+   }
+  },
+  {
+   "question": "¿Qué pasa si me inscribí, pero ya no puedo asistir?",
+   "answer": "Envía un correo lo antes posible a la Coordinación de Formación Docente (coord.formaciondocente@uvp.mx) para liberar tu lugar y permitir que otro docente pueda aprovecharlo. Asimismo, podremos orientarte sobre otros cursos que se adapten a tu nueva disponibilidad."
+  },
+  {
+   "question": "¿Los cursos tienen algún costo?",
+   "answer": "¡No! Todos los cursos son totalmente gratuitos. Tu asistencia, participación y compromiso son fundamentales para aprovechar esta oportunidad de formación."
+  },
+  {
+   "question": "¿A dónde puedo comunicarme si tengo dudas o necesito ayuda?",
+   "answer": "Puedes comunicarte con el Centro de Formación y Superación Docente a través del correo coord.formaciondocente@uvp.mx o en la extensión 777. Con gusto podremos orientarte y brindarte apoyo respecto a las inscripciones, los cursos y las actividades de la Jornada."
+  },
+  {
+   "question": "¿Cómo se registrará mi asistencia?",
+   "answer": "Modalidad presencial: deberás registrar tu asistencia firmando en la hoja física que estará disponible en el aula, además de cumplir con la permanencia completa en la sesión.\nModalidad virtual: la plataforma Zoom genera automáticamente una lista de asistencia con tu tiempo de conexión.\n**Para acreditar el curso será indispensable permanecer hasta el cierre de la sesión y realizar el registro final mediante el código QR que se compartirá al terminar la actividad.**"
+  },
+  {
+   "question": "¿Qué pasa si llego tarde o tengo que retirarme antes de que termine la sesión?",
+   "answer": "La puntualidad y la permanencia durante toda la sesión son indispensables para acreditar el curso. Te pedimos prestar especial atención a estos aspectos, ya que el incumplimiento de los requisitos de acreditación establecidos por el facilitador puede impedir la emisión de tu constancia."
+  },
+  {
+   "question": "¿Qué necesito para obtener mi constancia de participación?",
+   "answer": "Deberás cumplir con los requisitos de acreditación establecidos para cada curso, incluyendo la permanencia durante toda la sesión y el registro final de asistencia mediante el código QR."
+  },
+  {
+   "question": "¿Qué pasa si no realizo el registro mediante el código QR al finalizar el taller?",
+   "answer": "El registro final mediante el código QR es indispensable para validar tu participación. Si no completas este procedimiento, tu asistencia no podrá ser considerada para la emisión de la constancia correspondiente."
+  }
+ ],
+ "teocalli": [
+  {
+   "id": "n0",
+   "name": "Planta baja",
+   "sub": "Nivel 0 · Elevador",
+   "spaces": [
+    "Estacionamiento"
+   ]
+  },
+  {
+   "id": "n1",
+   "name": "Primer piso",
+   "sub": "Nivel 1",
+   "spaces": [
+    "Aula 6005",
+    "Aula 6004",
+    "Aula 6003",
+    "Ágora"
+   ]
+  },
+  {
+   "id": "n2",
+   "name": "Segundo piso",
+   "sub": "Nivel 2",
+   "spaces": [
+    "Aula 6105",
+    "Aula 6104",
+    "Aula 6103",
+    "Aula 6102"
+   ]
+  },
+  {
+   "id": "n3",
+   "name": "Tercer piso",
+   "sub": "Nivel 3",
+   "spaces": [
+    "Laboratorio de Cómputo 1",
+    "Laboratorio de Cómputo 2",
+    "Laboratorio de Cómputo 3",
+    "Laboratorio de Cómputo 4"
+   ]
+  },
+  {
+   "id": "n4",
+   "name": "Cuarto piso",
+   "sub": "Nivel 4",
+   "spaces": [
+    "Aula móvil 6305",
+    "Aula móvil 6304",
+    "Aula móvil 6303",
+    "Aula móvil 6302",
+    "Aula móvil 6301"
+   ]
+  }
+ ]
+}

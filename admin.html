@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel de coordinación | Jornada UVP</title>
+  <link rel="icon" href="assets/img/logo-uvp.png">
+  <style>
+    :root {
+      --ink: #1f1828; --muted: #6b6474; --paper: #f4eef8; --line: #e8dfee; --plum: #4a176d; --purple: #7425a5; --magenta: #c41d65;
+      --orange: #f27b35; --gold: #f6c646; --ok: #147247; --danger: #a52046; --brand-grad: linear-gradient(110deg, #f6c646, #f27b35 38%, #c41d65 72%, #7425a5);
+      --deep: linear-gradient(135deg, #1c0d2c, #3a1552 45%, #5d1f78);
+      --shadow: 0 2px 4px rgba(42,15,64,.05), 0 14px 30px -12px rgba(42,15,64,.22); --edge: inset 0 1px 0 rgba(255,255,255,.85); --ease: cubic-bezier(.32,.72,0,1);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: radial-gradient(ellipse at 0 0, rgba(246,198,70,.16), transparent 40%), radial-gradient(ellipse at 100% 0, rgba(196,29,101,.12), transparent 40%), var(--paper); background-attachment: fixed; min-height: 100vh; }
+    button, input, select { font: inherit; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(28,13,44,.92); backdrop-filter: blur(14px); color: #fff; }
+    header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--brand-grad); }
+    .bar { width: min(1280px, calc(100% - 32px)); margin: auto; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .bar img { height: 34px; }
+    .bar strong { font-size: 15px; }
+    main { width: min(1280px, calc(100% - 32px)); margin: 26px auto 60px; }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -.03em; }
+    .muted { color: var(--muted); font-size: 13.5px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 22px; box-shadow: var(--shadow), var(--edge); }
+    .login { max-width: 420px; margin: 10vh auto; text-align: center; }
+    .login .card { text-align: left; }
+    label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: #3f3649; }
+    input, select { min-height: 42px; border: 1.5px solid #e2d8e8; border-radius: 12px; padding: 8px 12px; background: #fbf9fc; color: var(--ink); font-size: 14.5px; }
+    input:focus, select:focus { outline: none; border-color: var(--purple); background: #fff; box-shadow: 0 0 0 4px rgba(116,37,165,.14); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; border: 0; border-radius: 999px; padding: 8px 16px; font-weight: 800; font-size: 13.5px; cursor: pointer; transition: transform .2s var(--ease); }
+    .btn:hover:not(:disabled) { transform: translateY(-1px); }
+    .btn:disabled { opacity: .5; cursor: not-allowed; }
+    .btn-primary { background: linear-gradient(105deg, #f6c646, #f27b35 55%, #e2484f); color: #2a0f40; box-shadow: 0 10px 22px -10px rgba(242,123,53,.9), var(--edge); }
+    .btn-plum { background: linear-gradient(120deg, #7425a5, #4a176d); color: #fff; box-shadow: 0 10px 22px -10px rgba(74,23,109,.9); }
+    .btn-light { background: #fff; color: var(--plum); border: 1px solid #ddd2e4; }
+    .btn-ok { background: #e4f5ec; color: var(--ok); }
+    .btn-no { background: #fdeef2; color: var(--danger); }
+    .btn-sm { min-height: 32px; padding: 5px 11px; font-size: 12.5px; }
+    .tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; margin: 18px 0; border-radius: 16px; background: #ece3f2; }
+    .tabs button { border: 0; border-radius: 12px; padding: 9px 16px; background: transparent; color: #5a4d63; font-weight: 700; cursor: pointer; }
+    .tabs button[aria-selected="true"] { background: #fff; color: var(--plum); box-shadow: 0 4px 12px -6px rgba(42,15,64,.35); }
+    .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .kpi { padding: 18px 20px; color: #fff; background: var(--deep); border: 0; }
+    .kpi b { display: block; font-size: 32px; letter-spacing: -.04em; font-variant-numeric: tabular-nums; background: linear-gradient(110deg, #fff, #ffe08a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .kpi span { color: #e3d3ee; font-size: 13px; }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin-bottom: 14px; }
+    .toolbar label { min-width: 170px; }
+    .table-wrap { overflow: auto; max-height: 70vh; border-radius: 16px; border: 1px solid var(--line); background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #f1ebf4; vertical-align: top; }
+    th { position: sticky; top: 0; background: #faf6fd; color: #4a3e52; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; z-index: 1; }
+    tr:hover td { background: #fdfbfe; }
+    td input[type=datetime-local] { min-height: 34px; font-size: 12.5px; padding: 4px 8px; width: 190px; }
+    .code { font-family: ui-monospace, Consolas, monospace; font-weight: 800; letter-spacing: .08em; color: var(--plum); }
+    .tag { display: inline-block; border-radius: 999px; padding: 3px 9px; font-size: 11px; font-weight: 800; white-space: nowrap; }
+    .t-ok { background: #e4f5ec; color: var(--ok); } .t-no { background: #fdeef2; color: var(--danger); } .t-val { background: #ece4ff; color: #4b2aa8; } .t-low { background: #fff1d6; color: #9a5a00; } .t-rev { background: #fde2e2; color: #9b1c1c; }
+    .occ { width: 140px; height: 7px; border-radius: 7px; background: #efe8f3; overflow: hidden; }
+    .occ i { display: block; height: 100%; background: linear-gradient(90deg, #2a9d68, #f6c646 70%, #f27b35); }
+    .switch { position: relative; width: 44px; height: 26px; border-radius: 26px; border: 0; background: #d8cde0; cursor: pointer; transition: background .3s; }
+    .switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.2); transition: transform .3s var(--ease); }
+    .switch[aria-checked="true"] { background: #2a9d68; }
+    .switch[aria-checked="true"]::after { transform: translateX(18px); }
+    .hist { white-space: pre-line; color: var(--muted); font-size: 11.5px; max-width: 260px; }
+    .status { min-height: 22px; margin: 10px 0 0; font-size: 13.5px; }
+    .status.ok { color: var(--ok); } .status.err { color: var(--danger); } .status.wait { color: #68447d; }
+    .likert-bar { display: flex; height: 12px; width: 220px; border-radius: 6px; overflow: hidden; background: #efe8f3; }
+    .likert-bar i { display: block; height: 100%; }
+    .lk0 { background: #2a9d68; } .lk1 { background: #9bd3a6; } .lk2 { background: #f6c646; } .lk3 { background: #e2484f; }
+    .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+    .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; background: var(--c); }
+    dialog { border: 0; border-radius: 24px; padding: 26px; box-shadow: 0 40px 100px -20px rgba(20,6,30,.6); max-width: min(520px, calc(100% - 28px)); }
+    dialog::backdrop { background: rgba(24,10,34,.55); backdrop-filter: blur(4px); }
+    .qr-sheet { text-align: center; }
+    .qr-sheet #qrBox { display: inline-block; padding: 16px; border-radius: 18px; background: #fff; box-shadow: var(--shadow); margin: 14px 0; }
+    .qr-sheet #qrBox img, .qr-sheet #qrBox canvas { display: block; }
+    .qr-sheet .big { font-family: ui-monospace, Consolas, monospace; font-size: 34px; font-weight: 800; letter-spacing: .2em; color: var(--plum); }
+    .progress { height: 8px; border-radius: 8px; background: #efe8f3; overflow: hidden; margin: 10px 0; }
+    .progress i { display: block; height: 100%; width: 0; background: var(--brand-grad); transition: width .2s; }
+    @media (max-width: 800px) { .kpis { grid-template-columns: 1fr 1fr; } }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .pick { margin-top: 8px; max-height: 260px; overflow: auto; border: 1px solid var(--line); border-radius: 14px; background: #fbf9fc; }
+    .pick label { display: flex; align-items: flex-start; gap: 9px; padding: 8px 12px; font-weight: 500; border-bottom: 1px solid #f1ebf4; cursor: pointer; }
+    .pick label:hover { background: #f4ecf9; }
+    .pick input { min-height: auto; margin-top: 3px; }
+    .pick small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
+    .chk { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-weight: 600; }
+    .chk input { min-height: auto; }
+    .cl { margin: 0; padding-left: 16px; font-size: 12.5px; }
+    dialog { width: min(560px, calc(100% - 28px)); }
+    @media (max-width: 600px) { .grid2 { grid-template-columns: 1fr; } }
+    @media print { header, .tabs, .no-print, main > section { display: none !important; } dialog { box-shadow: none; position: static; } }
+  </style>
+</head>
+<body>
+  <header><div class="bar"><img src="assets/img/logo-uvp.png" alt="UVP"><strong>Panel de coordinación · Jornada de Formación Docente</strong><button class="btn btn-light btn-sm" id="logout" hidden>Salir</button></div></header>
+  <main>
+    <section class="login" id="loginView">
+      <h1>Acceso de coordinación</h1>
+      <p class="muted">Escribe la clave configurada en la hoja (menú Jornada UVP → Configurar clave del panel administrativo).</p>
+      <form class="card" id="loginForm">
+        <label>Clave del panel<input id="adminKey" type="password" autocomplete="current-password" required></label>
+        <div style="margin-top:14px"><button class="btn btn-plum" type="submit" style="width:100%">Entrar al panel</button></div>
+        <p class="status" id="loginStatus"></p>
+      </form>
+    </section>
+
+    <section id="appView" hidden>
+      <h1>Panel de coordinación</h1>
+      <p class="muted" id="windowNote"></p>
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-view="resumen">Cupos por curso</button>
+        <button role="tab" aria-selected="false" data-view="inscritos">Inscritos</button>
+        <button role="tab" aria-selected="false" data-view="codigos">Códigos y QR</button>
+        <button role="tab" aria-selected="false" data-view="constancias">Constancias</button>
+        <button role="tab" aria-selected="false" data-view="encuesta">Encuesta de satisfacción</button>
+      </div>
+
+      <div data-panel="resumen">
+        <div class="kpis">
+          <div class="card kpi"><b id="kInscritos">—</b><span>Docentes inscritos</span></div>
+          <div class="card kpi"><b id="kLugares">—</b><span>Lugares disponibles</span></div>
+          <div class="card kpi"><b id="kEmitidas">—</b><span>Constancias emitidas</span></div>
+          <div class="card kpi"><b id="kRevocadas">—</b><span>Constancias revocadas</span></div>
+        </div>
+        <div class="toolbar"><button class="btn btn-light btn-sm" id="exportCupos">Descargar cupos (CSV)</button><button class="btn btn-light btn-sm" id="exportInscritos">Descargar inscritos con todos sus cursos (CSV)</button><button class="btn btn-light btn-sm" id="refresh">Actualizar</button></div>
+        <div class="table-wrap"><table><thead><tr><th>Curso</th><th>Fechas</th><th>Modalidad · lugar</th><th>Inscritos</th><th>Ocupación</th><th>Disponibles</th></tr></thead><tbody id="cuposBody"></tbody></table></div>
+      </div>
+
+      <div data-panel="inscritos" hidden>
+        <p class="muted">Aquí ves a todas las personas inscritas, cambias sus cursos, las das de baja o generas una constancia de prueba. Los cambios actualizan los cupos al instante.</p>
+        <div class="toolbar">
+          <label style="flex:1;min-width:240px">Buscar<input id="insSearch" placeholder="Nombre, correo, matrícula o curso"></label>
+          <button class="btn btn-light btn-sm" id="insReload">Actualizar lista</button>
+          <button class="btn btn-light btn-sm" id="insCsv">Descargar (CSV)</button>
+          <button class="btn btn-light btn-sm" id="testCertOpen">Constancia de prueba…</button>
+          <span style="flex:1"></span>
+          <button class="btn btn-no btn-sm" id="resetOpen">Rebobinar inscripciones…</button>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Participante</th><th>Matrícula</th><th>Cursos</th><th>Registro</th><th></th></tr></thead><tbody id="insBody"></tbody></table></div>
+        <p class="status" id="insStatus"></p>
+      </div>
+
+      <div data-panel="codigos" hidden>
+        <p class="muted">Cada curso tiene un código. Proyecta su QR al cierre: abre el Formulario de asistencia con el código escrito. <strong>Inicio</strong> evita que se use antes de que termine el curso.</p>
+        <div class="toolbar">
+          <label>Buscar<input id="codeSearch" placeholder="Código o curso"></label>
+          <button class="btn btn-light btn-sm" id="exportCodes">Descargar códigos y enlaces (CSV)</button>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Código</th><th>Curso</th><th>Fechas</th><th>Horas · plantilla</th><th>Activo</th><th>Inicio</th><th>Cierre</th><th>Emitidas</th><th></th></tr></thead><tbody id="codesBody"></tbody></table></div>
+        <p class="status" id="codesStatus"></p>
+        <details class="card" style="margin-top:18px"><summary style="font-weight:800;cursor:pointer">Crear un código adicional para un curso</summary>
+          <form id="newCodeForm" style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:end">
+            <label style="flex:1;min-width:260px">Curso<select id="ncCurso" required></select></label>
+            <button class="btn btn-plum" type="submit">Crear código</button>
+          </form>
+        </details>
+      </div>
+
+      <div data-panel="constancias" hidden>
+        <div class="toolbar">
+          <label>Curso<select id="certCourse"><option value="">Todos</option></select></label>
+          <label>Estatus<select id="certStatusFilter"><option value="">Todos</option><option>Emitida</option><option>Revocada</option></select></label>
+          <label>Buscar<input id="certSearch" placeholder="Nombre, matrícula o folio"></label>
+          <button class="btn btn-light btn-sm" id="loadCerts">Consultar</button>
+        </div>
+        <div class="toolbar">
+          <button class="btn btn-no btn-sm" data-bulk="Revocada">Revocar selección</button>
+          <button class="btn btn-ok btn-sm" data-bulk="Emitida">Restablecer selección</button>
+          <span style="flex:1"></span>
+          <button class="btn btn-light btn-sm" id="exportCerts">Descargar registros (CSV)</button>
+          <button class="btn btn-primary btn-sm" id="zipBtn">Descargar ZIP del curso</button>
+        </div>
+        <div class="progress" id="zipProgress" hidden><i></i></div>
+        <div class="table-wrap"><table><thead><tr><th><input type="checkbox" id="selAll" aria-label="Seleccionar todo" style="min-height:auto"></th><th>Folio</th><th>Nombre</th><th>Matrícula</th><th>Curso</th><th>Estatus</th><th>Inscrito</th><th>Descargas</th><th>Historial</th><th></th></tr></thead><tbody id="certBody"></tbody></table></div>
+        <p class="status" id="certsStatus"></p>
+      </div>
+
+      <div data-panel="encuesta" hidden>
+        <p class="muted">Promedios (1 a 5) de la valoración que se responde en el Formulario de asistencia. En las dos preguntas de acuerdo/desacuerdo, 5 = Totalmente de acuerdo. Las respuestas abiertas están en la pestaña Constancias (botón «Descargar registros»).</p>
+        <div class="table-wrap"><table><thead><tr><th>Curso</th><th>Respuestas</th><th>Nivel de aprendizaje</th><th>Expertiz del facilitador</th><th>Aplicabilidad</th><th>Comentarios útiles del tutor</th><th>Cumplió expectativas</th></tr></thead><tbody id="surveyBody"></tbody></table></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="editDialog"><form id="editForm" method="dialog">
+    <h2 style="margin:0 0 4px;font-size:20px">Modificar inscripción</h2>
+    <p class="muted" id="editWho" style="margin:0 0 12px"></p>
+    <div class="grid2"><label>Nombre<input id="edNombre" required></label><label>Correo<input id="edCorreo" type="email" required></label></div>
+    <label style="margin-top:10px">Buscar en los cursos<input id="edFilter" placeholder="Escribe para filtrar la lista"></label>
+    <div class="pick" id="edList"></div>
+    <p class="muted" id="edCount"></p>
+    <label class="chk"><input type="checkbox" id="edCupo"> Permitir aunque el curso no tenga lugares</label>
+    <label class="chk"><input type="checkbox" id="edTras"> Permitir cursos que se empalman en horario</label>
+    <label class="chk"><input type="checkbox" id="edMail" checked> Enviarle por correo su agenda actualizada</label>
+    <p class="status" id="edStatus"></p>
+    <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:8px"><button class="btn btn-light" type="button" id="edCancel">Cancelar</button><button class="btn btn-plum" type="submit" id="edSave">Guardar cambios</button></div>
+  </form></dialog>
+
+  <dialog id="testDialog"><form id="testForm" method="dialog">
+    <h2 style="margin:0 0 4px;font-size:20px">Constancia de prueba</h2>
+    <p class="muted" style="margin:0 0 12px">Genera una constancia real (con folio y QR verificable) sin pasar por el formulario ni esperar la fecha de descarga. Queda marcada como PRUEBA en el historial; el rebobinado también puede borrarla.</p>
+    <label>Curso<select id="tcCurso" required></select></label>
+    <div class="grid2" style="margin-top:10px"><label>Nombre<input id="tcNombre" required placeholder="Como debe salir en la constancia"></label><label>Matrícula<input id="tcMat" required></label></div>
+    <p class="status" id="tcStatus"></p>
+    <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:8px"><button class="btn btn-light" type="button" id="tcCancel">Cerrar</button><button class="btn btn-primary" type="submit" id="tcGo">Generar PDF de prueba</button></div>
+  </form></dialog>
+
+  <dialog id="resetDialog"><form id="resetForm" method="dialog">
+    <h2 style="margin:0 0 4px;font-size:20px;color:var(--danger)">Rebobinar inscripciones</h2>
+    <p class="muted" style="margin:0 0 12px">Borra <strong>todas</strong> las inscripciones (y deja los cupos completos otra vez). Antes de borrar se guarda una copia en la hoja, en pestañas «Respaldo …». Úsalo para limpiar las pruebas.</p>
+    <label class="chk"><input type="checkbox" id="rsCert" checked> También borrar los registros de asistencia y constancias</label>
+    <label class="chk"><input type="checkbox" id="rsZoom" checked> También borrar la bitácora de ligas de Zoom enviadas (para poder volver a probar)</label>
+    <label style="margin-top:10px">Para confirmar, escribe REINICIAR<input id="rsText" autocomplete="off" placeholder="REINICIAR"></label>
+    <p class="status" id="rsStatus"></p>
+    <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:8px"><button class="btn btn-light" type="button" id="rsCancel">Cancelar</button><button class="btn btn-no" type="submit" id="rsGo" disabled>Borrar inscripciones</button></div>
+  </form></dialog>
+
+  <dialog id="qrDialog"><div class="qr-sheet">
+    <p class="muted" style="margin:0">Jornada de Formación y Superación Docente · UVP</p>
+    <h2 id="qrCurso" style="margin:8px 0 0;font-size:20px"></h2>
+    <div id="qrBox"></div>
+    <div class="big" id="qrCode"></div>
+    <p class="muted">Escanea para registrar tu asistencia.<br>Solo disponible al terminar el curso.</p>
+    <p class="muted" id="qrUrl" style="word-break:break-all;font-size:11px"></p>
+    <div class="no-print" style="display:flex;gap:10px;justify-content:center;margin-top:12px"><button class="btn btn-plum" onclick="window.print()">Imprimir</button><button class="btn btn-light" onclick="this.closest('dialog').close()">Cerrar</button></div>
+  </div></dialog>
+
+  <iframe name="admin-response" title="Respuesta" hidden></iframe>
+  <form id="apiForm" target="admin-response" method="post" hidden></form>
+
+  <script>
+    "use strict";
+    // Debe ser la misma URL que en index.html.
+    const API_URL = "https://script.google.com/macros/s/AKfycbzWQmpV3EXdjpdLjp23Q1KQHgOk83SHx1kvWEMT-J_AxWMysZswnDx0MdynM59mC1nDXw/exec";
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => [...document.querySelectorAll(s)];
+    const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const pending = new Map();
+    const st = { key: "", data: null, certs: [] };
+    const siteBase = location.origin + location.pathname.replace(/admin\.html$/, "");
+
+    function call(op, extra = {}) {
+      return new Promise((resolve, reject) => {
+        const requestId = crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random());
+        const timer = setTimeout(() => { pending.delete(requestId); reject(new Error("Sin respuesta del servidor. Revisa la implementación de Apps Script.")); }, 45000);
+        pending.set(requestId, { resolve, reject, timer });
+        const input = Object.assign(document.createElement("input"), { type: "hidden", name: "payload", value: JSON.stringify({ kind: "admin", op, key: st.key, requestId, origin: location.origin, ...extra }) });
+        const f = $("#apiForm"); f.replaceChildren(input); f.action = API_URL; f.submit();
+      });
+    }
+    window.addEventListener("message", (e) => {
+      const host = (() => { try { return new URL(e.origin).hostname; } catch { return ""; } })();
+      if (!(host === "script.google.com" || host.endsWith(".googleusercontent.com"))) return;
+      const r = e.data;
+      if (!r || r.type !== "uvp-admin-result" || !pending.has(r.requestId)) return;
+      const p = pending.get(r.requestId); pending.delete(r.requestId); clearTimeout(p.timer);
+      r.ok ? p.resolve(r) : p.reject(new Error(r.message || "Error"));
+    });
+    const status = (el, msg, kind = "") => { el.textContent = msg; el.className = `status ${kind}`; };
+    const fmtDate = (iso) => /^\d{4}-\d{2}-\d{2}/.test(iso || "") ? new Date(`${iso.slice(0, 10)}T12:00:00`).toLocaleDateString("es-MX", { day: "numeric", month: "short" }) : (iso || "Autogestivo");
+    const toLocalInput = (iso) => { if (!iso) return ""; const d = new Date(iso); const p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`; };
+    function csv(name, rows) {
+      const text = "﻿" + rows.map((r) => r.map((c) => `"${String(c ?? "").replace(/"/g, '""')}"`).join(",")).join("\r\n");
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([text], { type: "text/csv;charset=utf-8" })), download: name });
+      a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+    }
+    function loadLib(src) {
+      return new Promise((ok, no) => { if (document.querySelector(`script[src="${src}"]`)) return ok(); const s = Object.assign(document.createElement("script"), { src, onload: ok, onerror: () => no(new Error(`No se pudo cargar ${src}`)) }); document.head.appendChild(s); });
+    }
+
+    /* ---------- Acceso ---------- */
+    $("#loginForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      st.key = $("#adminKey").value;
+      status($("#loginStatus"), "Verificando…", "wait");
+      try { await loadSummary(); sessionStorage.setItem("uvpAdmin", st.key); enterApp(); } catch (err) { status($("#loginStatus"), err.message, "err"); }
+    });
+    function enterApp() { $("#loginView").hidden = true; $("#appView").hidden = false; $("#logout").hidden = false; }
+    $("#logout").addEventListener("click", () => { sessionStorage.removeItem("uvpAdmin"); location.reload(); });
+    $$(".tabs button").forEach((b) => b.addEventListener("click", () => {
+      $$(".tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      $$("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== b.dataset.view; });
+      if (b.dataset.view === "constancias" && !st.certs.length) loadCerts();
+    }));
+
+    /* ---------- Resumen ---------- */
+    async function loadSummary() {
+      const r = await call("resumen");
+      st.data = r;
+      $("#kInscritos").textContent = r.stats.totalInscritos.toLocaleString("es-MX");
+      $("#kLugares").textContent = `${r.stats.cuposDisponibles.toLocaleString("es-MX")} / ${r.stats.cuposProgramados.toLocaleString("es-MX")}`;
+      $("#kEmitidas").textContent = r.totales.emitidas.toLocaleString("es-MX");
+      $("#kRevocadas").textContent = r.totales.revocadas.toLocaleString("es-MX");
+      $("#windowNote").textContent = `Inscripciones: ${r.ventana.inscripciones ? "abiertas" : "cerradas"} · Formulario de asistencia: ${r.ventana.constancias ? "abierto" : `cerrado hasta ${r.ventana.apertura ? new Date(r.ventana.apertura).toLocaleString("es-MX") : "que se configure CERT_OPEN"}`} · Descarga de constancias: ${r.ventana.descarga ? "abierta" : `desde ${r.ventana.descargaDesde ? new Date(r.ventana.descargaDesde).toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" }) : "que se configure CERT_DOWNLOAD_OPEN"}`}.`;
+      const cursos = r.cursos.sort((a, b) => (a.meetings[0]?.date || "9").localeCompare(b.meetings[0]?.date || "9"));
+      $("#cuposBody").innerHTML = cursos.map((c) => {
+        const pct = Math.round((c.inscritos / c.capacity) * 100);
+        const tag = c.disponibles === 0 ? "t-no" : c.disponibles <= 5 ? "t-low" : "t-ok";
+        return `<tr><td><strong>${esc(c.title)}</strong><br><span class="muted">${esc(c.id)}</span></td><td>${c.meetings.map((m) => `${esc(fmtDate(m.date))} ${esc(m.start)}`).join("<br>") || "Autogestivo"}</td><td>${esc(c.modality)}<br><span class="muted">${esc(c.meetings[0]?.room || "")}</span></td><td>${c.inscritos} / ${c.capacity}</td><td><div class="occ"><i style="width:${pct}%"></i></div><span class="muted">${pct}%</span></td><td><span class="tag ${tag}">${c.disponibles || "Lleno"}</span></td></tr>`;
+      }).join("");
+      renderCodes();
+      const opts = cursos.map((c) => `<option value="${esc(c.id)}">${esc(c.meetings[0] ? fmtDate(c.meetings[0].date) + " · " : "")}${esc(c.title)}</option>`).join("");
+      const cur = $("#certCourse").value;
+      $("#certCourse").innerHTML = `<option value="">Todos</option>${opts}`; $("#certCourse").value = cur;
+      $("#ncCurso").innerHTML = opts;
+      renderSurvey();
+      return r;
+    }
+    $("#refresh").addEventListener("click", () => loadSummary().catch((e) => alert(e.message)));
+    $("#exportCupos").addEventListener("click", () => csv("cupos_jornada.csv", [["Curso ID", "Curso", "Fechas", "Modalidad", "Lugar", "Inscritos", "Cupo", "Disponibles"], ...st.data.cursos.map((c) => [c.id, c.title, c.meetings.map((m) => `${m.date} ${m.start}-${m.end}`).join(" | "), c.modality, c.meetings[0]?.room || "", c.inscritos, c.capacity, c.disponibles])]));
+
+    $("#exportInscritos").addEventListener("click", async () => {
+      try {
+        const r = await call("inscritos");
+        csv("inscritos_por_participante.csv", [["Nombre completo", "Correo", "Matrícula", "Plantel", "División o área", "Tipo de personal", "Total de cursos", "Cursos inscritos (detalle)", "Fecha de registro"],
+          ...r.inscritos.map((x) => [x.nombre, x.correo, x.matricula, x.plantel, x.division, x.tipo, x.total, x.cursos, x.registro])]);
+      } catch (err) { alert(err.message); }
+    });
+
+    function renderSurvey() {
+      const rows = st.data.cursos.filter((c) => c.cert && c.cert.n);
+      const avg = (c, i) => (c.cert.suma[i] / c.cert.n);
+      const cell = (v) => `<div class="likert-bar" title="${v.toFixed(2)} de 5"><i style="width:${(v / 5) * 100}%;background:${v >= 4 ? "#2a9d68" : v >= 3 ? "#f6c646" : "#e2484f"}"></i></div><strong>${v.toFixed(2)}</strong> <span class="muted">/ 5</span>`;
+      $("#surveyBody").innerHTML = rows.map((c) => `<tr><td><strong>${esc(c.title)}</strong></td><td>${c.cert.n}</td>${[0, 1, 2, 3, 4].map((i) => `<td>${cell(avg(c, i))}</td>`).join("")}</tr>`).join("") || `<tr><td colspan="7" class="muted">Aún no hay respuestas.</td></tr>`;
+    }
+
+    /* ---------- Códigos ---------- */
+    function renderCodes() {
+      const q = $("#codeSearch").value.trim().toLowerCase();
+      const rows = st.data.codigos.filter((c) => !q || `${c.codigo} ${c.curso} ${c.cursoId}`.toLowerCase().includes(q));
+      $("#codesBody").innerHTML = rows.map((c) => `<tr data-code="${esc(c.codigo)}">
+        <td class="code">${esc(c.codigo)}</td><td>${esc(c.curso)}<br><span class="muted">${esc(c.cursoId)}</span></td><td>${esc(c.fecha)}<br><span class="muted">${esc(c.horario)}</span></td>
+        <td>${esc(c.horas || "—")} h <span class="tag ${c.clasificacion === "REVISIÓN" ? "t-rev" : "t-val"}">${esc(c.clasificacion)}</span></td>
+        <td><button class="switch" role="switch" aria-checked="${c.activo}" data-f="activo" aria-label="Activo"></button></td>
+        <td><input type="datetime-local" value="${toLocalInput(c.inicio)}" data-f="inicio" aria-label="Inicio"></td>
+        <td><input type="datetime-local" value="${toLocalInput(c.cierre)}" data-f="cierre" aria-label="Cierre"></td>
+        <td>${c.emitidas}</td>
+        <td style="white-space:nowrap"><button class="btn btn-plum btn-sm" data-act="save">Guardar</button> <button class="btn btn-light btn-sm" data-act="qr">QR</button> <button class="btn btn-light btn-sm" data-act="regen">Regenerar</button></td></tr>`).join("") || `<tr><td colspan="9" class="muted">No hay códigos. Pega constancias-PRIVADO/codigos_constancias.csv en la pestaña «Códigos de constancia» o usa el menú Jornada UVP → Crear códigos.</td></tr>`;
+    }
+    $("#codeSearch").addEventListener("input", renderCodes);
+    $("#codesBody").addEventListener("click", async (e) => {
+      const sw = e.target.closest(".switch");
+      if (sw) { sw.setAttribute("aria-checked", String(sw.getAttribute("aria-checked") !== "true")); return; }
+      const b = e.target.closest("[data-act]");
+      if (!b) return;
+      const tr = b.closest("tr"), code = tr.dataset.code, c = st.data.codigos.find((x) => x.codigo === code);
+      if (b.dataset.act === "qr") return showQR(c);
+      try {
+        status($("#codesStatus"), "Guardando…", "wait");
+        let r;
+        if (b.dataset.act === "regen") {
+          if (!confirm(`¿Reemplazar el código ${code}? El anterior dejará de funcionar y habrá que reimprimir su QR.`)) return status($("#codesStatus"), "");
+          r = await call("codigo", { accion: "regenerar", codigo: code });
+        } else {
+          const v = (f) => tr.querySelector(`[data-f="${f}"]`);
+          r = await call("codigo", { accion: "guardar", codigo: code, activo: v("activo").getAttribute("aria-checked") === "true",
+            inicio: v("inicio").value ? new Date(v("inicio").value).toISOString() : "", cierre: v("cierre").value ? new Date(v("cierre").value).toISOString() : "" });
+        }
+        status($("#codesStatus"), r.message, "ok"); await loadSummary();
+      } catch (err) { status($("#codesStatus"), err.message, "err"); }
+    });
+    $("#newCodeForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      try { const r = await call("codigo", { accion: "nuevo", cursoId: $("#ncCurso").value }); status($("#codesStatus"), r.message, "ok"); await loadSummary(); }
+      catch (err) { status($("#codesStatus"), err.message, "err"); }
+    });
+    $("#exportCodes").addEventListener("click", () => csv("codigos_constancia.csv", [["Código", "Curso ID", "Curso", "Fechas", "Horas", "Clasificación", "Activo", "Enlace QR", "Emitidas"], ...st.data.codigos.map((c) => [c.codigo, c.cursoId, c.curso, c.fecha, c.horas, c.clasificacion, c.activo ? "SI" : "NO", `${siteBase}?constancia=${c.codigo}`, c.emitidas])]));
+    async function showQR(c) {
+      await loadLib("https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js");
+      const url = `${siteBase}?constancia=${c.codigo}`;
+      const q = qrcode(0, "M"); q.addData(url); q.make();
+      $("#qrCurso").textContent = c.curso; $("#qrCode").textContent = c.codigo; $("#qrUrl").textContent = url;
+      $("#qrBox").innerHTML = q.createImgTag(7, 8);
+      $("#qrDialog").showModal();
+    }
+
+    /* ---------- Constancias ---------- */
+    async function loadCerts() {
+      status($("#certsStatus"), "Consultando…", "wait");
+      try { const r = await call("registros", { cursoId: $("#certCourse").value }); st.certs = r.registros; renderCerts(); status($("#certsStatus"), `${r.registros.length} registros.`, "ok"); }
+      catch (err) { status($("#certsStatus"), err.message, "err"); }
+    }
+    function renderCerts() {
+      const q = $("#certSearch").value.trim().toLowerCase(), sf = $("#certStatusFilter").value;
+      const rows = st.certs.filter((r) => (!sf || r.estatus === sf) && (!q || `${r.nombre} ${r.matricula} ${r.folio}`.toLowerCase().includes(q)));
+      $("#certBody").innerHTML = rows.map((r) => `<tr data-folio="${esc(r.folio)}">
+        <td><input type="checkbox" class="sel" style="min-height:auto" aria-label="Seleccionar ${esc(r.nombre)}"></td>
+        <td class="code" style="font-size:11.5px">${esc(r.folio)}</td><td><strong>${esc(r.nombre)}</strong><br><span class="muted">${esc(r.correo || "")}${r.plantel ? ` · ${esc(r.plantel)}` : ""}${r.division ? `<br>${esc(r.division)}` : ""}</span></td><td>${esc(r.matricula)}</td>
+        <td>${esc(r.curso)}<br><span class="muted">${esc(r.cursoId)} · ${esc(r.horas)} h · ${esc(r.tipo)}</span></td>
+        <td><span class="tag ${r.estatus === "Emitida" ? "t-ok" : "t-no"}">${esc(r.estatus)}</span><br><span class="muted">${esc(r.emision)}</span></td>
+        <td><span class="tag ${r.inscrito === "Sí" ? "t-ok" : "t-low"}">${esc(r.inscrito || "—")}</span></td>
+        <td>${r.descargas}</td><td class="hist">${esc(r.historial)}</td>
+        <td><button class="btn btn-light btn-sm" data-fix>Corregir nombre</button></td></tr>`).join("") || `<tr><td colspan="10" class="muted">Sin registros con esos filtros.</td></tr>`;
+      $("#selAll").checked = false;
+    }
+    $("#loadCerts").addEventListener("click", loadCerts);
+    $("#certCourse").addEventListener("change", loadCerts);
+    $("#certStatusFilter").addEventListener("change", renderCerts);
+    $("#certSearch").addEventListener("input", renderCerts);
+    $("#selAll").addEventListener("change", (e) => $$("#certBody .sel").forEach((c) => { c.checked = e.target.checked; }));
+    $$("[data-bulk]").forEach((b) => b.addEventListener("click", async () => {
+      const folios = $$("#certBody .sel:checked").map((c) => c.closest("tr").dataset.folio);
+      if (!folios.length) return status($("#certsStatus"), "Selecciona al menos un registro.", "err");
+      const nota = b.dataset.bulk === "Revocada" ? (prompt("Motivo (queda en el historial):") || "") : "";
+      try { const r = await call("estatus", { folios, estatus: b.dataset.bulk, nota }); status($("#certsStatus"), r.message, "ok"); await loadCerts(); }
+      catch (err) { status($("#certsStatus"), err.message, "err"); }
+    }));
+    $("#certBody").addEventListener("click", async (e) => {
+      if (!e.target.closest("[data-fix]")) return;
+      const r = st.certs.find((x) => x.folio === e.target.closest("tr").dataset.folio);
+      const nombre = prompt("Nombre correcto (corrección autorizada; queda en el historial):", r.nombre);
+      if (!nombre || nombre.trim() === r.nombre) return;
+      try { const res = await call("corregir", { folio: r.folio, nombre: nombre.trim() }); status($("#certsStatus"), res.message, "ok"); await loadCerts(); }
+      catch (err) { status($("#certsStatus"), err.message, "err"); }
+    });
+    $("#exportCerts").addEventListener("click", () => csv(`asistencia_${$("#certCourse").value || "todas"}.csv`, [["Folio", "Registro", "Nombre", "Correo", "Matrícula", "Plantel", "División, área o departamento", "Curso ID", "Curso", "Fechas", "Horas", "Clasificación", "Estatus", "Emisión", "Inscrito", "Nivel de aprendizaje (1-5)", "Expertiz del facilitador (1-5)", "Aplicabilidad (1-5)", "Comentarios útiles del tutor", "Cumplió expectativas", "Aprendizaje clave", "Cursos que le gustaría recibir", "Descargas", "Historial"], ...st.certs.map((r) => [r.folio, r.registro, r.nombre, r.correo, r.matricula, r.plantel, r.division, r.cursoId, r.curso, r.fechas, r.horas, r.tipo, r.estatus, r.emision, r.inscrito, ...r.respuestas, r.aprendizaje, r.sugeridos, r.descargas, r.historial])]));
+
+    /* Descarga masiva: todas las constancias emitidas de un curso en un ZIP. */
+    $("#zipBtn").addEventListener("click", async () => {
+      const id = $("#certCourse").value;
+      if (!id) return status($("#certsStatus"), "Elige primero un curso en el filtro.", "err");
+      const bar = $("#zipProgress"), fill = bar.querySelector("i");
+      try {
+        status($("#certsStatus"), "Preparando constancias…", "wait");
+        const [{ constancias }] = await Promise.all([call("lote", { cursoId: id }),
+          loadLib("https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"), loadLib("https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"), loadLib("https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js")]);
+        await loadLib("constancias/generador.js");
+        let fuentes = null;
+        try {
+          await loadLib("https://unpkg.com/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js").catch(() => loadLib("https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"));
+          const get = (f) => fetch(`assets/fonts/${f}`).then((x) => { if (!x.ok) throw new Error(f); return x.arrayBuffer(); });
+          const [light, medium, bold] = await Promise.all([get("Roboto-Light.ttf"), get("Roboto-Medium.ttf"), get("Roboto-Bold.ttf")]);
+          fuentes = { light, medium, bold };
+        } catch (err) { console.warn("Roboto no disponible; se usa Helvetica", err); }
+        if (!constancias.length) return status($("#certsStatus"), "Ese curso no tiene constancias emitidas.", "err");
+        const G = window.GeneradorConstancia, tpl = {}, zip = new JSZip();
+        bar.hidden = false;
+        for (let i = 0; i < constancias.length; i++) {
+          const d = constancias[i], file = G.elegirPlantilla(d);
+          tpl[file] = tpl[file] || await fetch(`constancias/${file}`).then((x) => x.arrayBuffer());
+          const pdf = await G.generarConstancia({ ...d, verificarUrl: `${siteBase}?verificar=${d.folio}` }, tpl[file].slice(0), fuentes);
+          const slug = d.nombre.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_|_$/g, "");
+          zip.file(`${slug}_${d.folio}.pdf`, pdf);
+          fill.style.width = `${Math.round(((i + 1) / constancias.length) * 100)}%`;
+        }
+        const blob = await zip.generateAsync({ type: "blob" });
+        const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `Constancias_${id}.zip` });
+        a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        status($("#certsStatus"), `ZIP generado con ${constancias.length} constancias.`, "ok");
+      } catch (err) { status($("#certsStatus"), err.message, "err"); }
+      finally { setTimeout(() => { bar.hidden = true; fill.style.width = "0"; }, 1200); }
+    });
+
+    /* ---------- Inscritos ---------- */
+    st.ins = [];
+    async function loadIns() {
+      status($("#insStatus"), "Consultando…", "wait");
+      try { const r = await call("inscritos"); st.ins = r.inscritos; renderIns(); status($("#insStatus"), `${st.ins.length} persona(s) inscrita(s).`, "ok"); }
+      catch (err) { status($("#insStatus"), err.message, "err"); }
+    }
+    function renderIns() {
+      const q = $("#insSearch").value.trim().toLowerCase();
+      const title = (id) => (st.data.cursos.find((c) => c.id === id) || {}).title || id;
+      const rows = st.ins.filter((x) => !q || `${x.nombre} ${x.correo} ${x.matricula} ${x.ids.map(title).join(" ")}`.toLowerCase().includes(q));
+      $("#insBody").innerHTML = rows.map((x) => `<tr data-mat="${esc(x.matricula)}">
+        <td><strong>${esc(x.nombre)}</strong><br><span class="muted">${esc(x.correo)}${x.plantel ? ` · ${esc(x.plantel)}` : ""}${x.division ? `<br>${esc(x.division)}` : ""}</span></td>
+        <td>${esc(x.matricula)}</td>
+        <td><span class="tag t-val">${x.total} curso(s)</span><ul class="cl">${x.ids.map((id) => `<li>${esc(title(id))}</li>`).join("")}</ul></td>
+        <td class="muted">${esc(x.registro)}</td>
+        <td style="white-space:nowrap"><button class="btn btn-plum btn-sm" data-ins="edit">Modificar</button> <button class="btn btn-light btn-sm" data-ins="cert">Constancia de prueba</button> <button class="btn btn-no btn-sm" data-ins="del">Eliminar</button></td></tr>`).join("")
+        || `<tr><td colspan="5" class="muted">${st.ins.length ? "Nadie coincide con la búsqueda." : "Todavía no hay inscritos."}</td></tr>`;
+    }
+    $("#insSearch").addEventListener("input", renderIns);
+    $("#insReload").addEventListener("click", loadIns);
+    $("#insCsv").addEventListener("click", () => $("#exportInscritos").click());
+    $$(".tabs button").forEach((b) => b.addEventListener("click", () => { if (b.dataset.view === "inscritos") loadIns(); }));
+
+    const courseLabel = (c) => `${c.meetings[0] ? fmtDate(c.meetings[0].date) + " · " : ""}${c.title}`;
+    let editing = null;
+    function openEdit(x) {
+      editing = x;
+      $("#editWho").textContent = `Matrícula ${x.matricula}`;
+      $("#edNombre").value = x.nombre; $("#edCorreo").value = x.correo; $("#edFilter").value = "";
+      $("#edCupo").checked = false; $("#edTras").checked = false; $("#edMail").checked = true;
+      status($("#edStatus"), "");
+      const cursos = [...st.data.cursos].sort((a, b) => (a.meetings[0]?.date || "9").localeCompare(b.meetings[0]?.date || "9") || a.title.localeCompare(b.title, "es"));
+      $("#edList").innerHTML = cursos.map((c) => `<label data-t="${esc((c.title + " " + c.id).toLowerCase())}"><input type="checkbox" value="${esc(c.id)}" ${x.ids.includes(c.id) ? "checked" : ""}><span>${esc(courseLabel(c))}<small>${esc(c.id)} · ${esc(c.modality)} · ${c.disponibles} lugar(es) libre(s) de ${c.capacity}</small></span></label>`).join("");
+      countEdit();
+      $("#editDialog").showModal();
+    }
+    const countEdit = () => { const n = $$("#edList input:checked").length; $("#edCount").textContent = `${n} curso(s) seleccionado(s).`; };
+    $("#edList").addEventListener("change", countEdit);
+    $("#edFilter").addEventListener("input", () => { const q = $("#edFilter").value.trim().toLowerCase(); $$("#edList label").forEach((l) => { l.hidden = q && !l.dataset.t.includes(q); }); });
+    $("#edCancel").addEventListener("click", () => $("#editDialog").close());
+    $("#editForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const cursos = $$("#edList input:checked").map((i) => i.value);
+      status($("#edStatus"), "Guardando…", "wait"); $("#edSave").disabled = true;
+      try {
+        const r = await call("inscritoGuardar", { matricula: editing.matricula, nombre: $("#edNombre").value.trim(), correo: $("#edCorreo").value.trim(), cursos,
+          ignorarCupo: $("#edCupo").checked, ignorarTraslapes: $("#edTras").checked, avisar: $("#edMail").checked });
+        $("#editDialog").close(); status($("#insStatus"), r.message, "ok"); await Promise.all([loadIns(), loadSummary()]); status($("#insStatus"), r.message, "ok");
+      } catch (err) { status($("#edStatus"), err.message, "err"); }
+      finally { $("#edSave").disabled = false; }
+    });
+
+    $("#insBody").addEventListener("click", async (e) => {
+      const b = e.target.closest("[data-ins]");
+      if (!b) return;
+      const x = st.ins.find((i) => i.matricula === b.closest("tr").dataset.mat);
+      if (b.dataset.ins === "edit") return openEdit(x);
+      if (b.dataset.ins === "cert") return openTest(x);
+      if (!confirm(`¿Eliminar la inscripción de ${x.nombre} (${x.matricula})? Sus lugares quedarán libres.`)) return;
+      try { const r = await call("inscritoEliminar", { matricula: x.matricula }); await Promise.all([loadIns(), loadSummary()]); status($("#insStatus"), r.message, "ok"); }
+      catch (err) { status($("#insStatus"), err.message, "err"); }
+    });
+
+    /* ---------- Rebobinar ---------- */
+    $("#resetOpen").addEventListener("click", () => { $("#rsText").value = ""; $("#rsGo").disabled = true; status($("#rsStatus"), ""); $("#resetDialog").showModal(); });
+    $("#rsCancel").addEventListener("click", () => $("#resetDialog").close());
+    $("#rsText").addEventListener("input", () => { $("#rsGo").disabled = $("#rsText").value.trim().toUpperCase() !== "REINICIAR"; });
+    $("#resetForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      status($("#rsStatus"), "Reiniciando…", "wait"); $("#rsGo").disabled = true;
+      try {
+        const r = await call("reiniciar", { confirmacion: $("#rsText").value.trim(), constancias: $("#rsCert").checked, zoom: $("#rsZoom").checked });
+        $("#resetDialog").close(); st.certs = []; await Promise.all([loadIns(), loadSummary()]); status($("#insStatus"), r.message, "ok");
+      } catch (err) { status($("#rsStatus"), err.message, "err"); $("#rsGo").disabled = false; }
+    });
+
+    /* ---------- Constancia de prueba ---------- */
+    async function prepararGenerador() {
+      await Promise.all([loadLib("https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"), loadLib("https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js")]);
+      await loadLib("constancias/generador.js");
+      let fuentes = null;
+      try {
+        await loadLib("https://unpkg.com/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js").catch(() => loadLib("https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"));
+        const get = (f) => fetch(`assets/fonts/${f}`).then((x) => { if (!x.ok) throw new Error(f); return x.arrayBuffer(); });
+        const [light, medium, bold] = await Promise.all([get("Roboto-Light.ttf"), get("Roboto-Medium.ttf"), get("Roboto-Bold.ttf")]);
+        fuentes = { light, medium, bold };
+      } catch (err) { console.warn("Roboto no disponible; se usa Helvetica", err); }
+      return fuentes;
+    }
+    function openTest(x) {
+      const cursos = [...st.data.cursos].sort((a, b) => (a.meetings[0]?.date || "9").localeCompare(b.meetings[0]?.date || "9") || a.title.localeCompare(b.title, "es"));
+      const mine = x ? x.ids : [];
+      $("#tcCurso").innerHTML = (mine.length ? `<optgroup label="Cursos de esta persona">${cursos.filter((c) => mine.includes(c.id)).map((c) => `<option value="${esc(c.id)}">${esc(courseLabel(c))}</option>`).join("")}</optgroup><optgroup label="Todos los cursos">` : "") +
+        cursos.map((c) => `<option value="${esc(c.id)}">${esc(courseLabel(c))}</option>`).join("") + (mine.length ? "</optgroup>" : "");
+      $("#tcNombre").value = x ? x.nombre : ""; $("#tcMat").value = x ? x.matricula : "";
+      status($("#tcStatus"), ""); $("#testDialog").showModal();
+    }
+    $("#testCertOpen").addEventListener("click", () => openTest(null));
+    $("#tcCancel").addEventListener("click", () => $("#testDialog").close());
+    $("#testForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      $("#tcGo").disabled = true; status($("#tcStatus"), "Generando constancia…", "wait");
+      try {
+        const [r, fuentes] = await Promise.all([call("constanciaPrueba", { cursoId: $("#tcCurso").value, nombre: $("#tcNombre").value.trim(), matricula: $("#tcMat").value.trim() }), prepararGenerador()]);
+        const G = window.GeneradorConstancia, d = r.constancia, file = G.elegirPlantilla(d);
+        const tpl = await fetch(`constancias/${file}`).then((x) => x.arrayBuffer());
+        const pdf = await G.generarConstancia({ ...d, verificarUrl: `${siteBase}?verificar=${d.folio}` }, tpl, fuentes);
+        const slug = d.nombre.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_|_$/g, "");
+        const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([pdf], { type: "application/pdf" })), download: `PRUEBA_${slug}_${d.folio}.pdf` });
+        a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        status($("#tcStatus"), `${r.message} Código de descarga: ${r.codigoDescarga}. Se descargó el PDF.`, "ok");
+        st.certs = [];
+      } catch (err) { status($("#tcStatus"), err.message, "err"); }
+      finally { $("#tcGo").disabled = false; }
+    });
+
+    const saved = sessionStorage.getItem("uvpAdmin");
+    if (saved) { st.key = saved; loadSummary().then(enterApp).catch(() => sessionStorage.removeItem("uvpAdmin")); }
+  </script>
+</body>
+</html>

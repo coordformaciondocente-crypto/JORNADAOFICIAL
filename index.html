@@ -1,0 +1,1905 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2a0f40">
+  <meta name="description" content="Jornada de Formación y Superación Docente UVP: agenda semanal, oferta de cursos, inscripción, mapa del edificio Teocalli y constancias.">
+  <title>Jornada de Formación y Superación Docente | UVP</title>
+  <link rel="icon" href="assets/img/logo-uvp.png">
+  <link rel="preload" as="image" href="assets/img/fotos/jornada-5.jpg">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f1828; --muted: #6b6474; --paper: #f4eef8; --line: #e6dcec;
+      --plum: #4a176d; --plum-deep: #241237; --night: #1c0d2c; --purple: #7425a5; --magenta: #c41d65; --orange: #f27b35; --gold: #f6c646;
+      --ok: #147247; --ok-bg: #e2f6ea; --warn: #9a5a00; --warn-bg: #fff1d6; --danger: #a52046; --danger-bg: #fde7ee;
+      --brand-grad: linear-gradient(110deg, #f6c646 0%, #f27b35 38%, #c41d65 72%, #7425a5 100%);
+      --cta-grad: linear-gradient(105deg, #f6c646, #f27b35 55%, #e2484f);
+      --deep-grad: linear-gradient(135deg, #1c0d2c 0%, #3a1552 45%, #5d1f78 100%);
+      --shadow-sm: 0 1px 2px rgba(42,15,64,.06), 0 4px 14px -4px rgba(42,15,64,.12);
+      --shadow: 0 2px 4px rgba(42,15,64,.05), 0 14px 30px -10px rgba(42,15,64,.24), 0 34px 60px -30px rgba(116,37,165,.4);
+      --shadow-xl: 0 3px 6px rgba(42,15,64,.06), 0 24px 50px -14px rgba(42,15,64,.36), 0 60px 90px -40px rgba(196,29,101,.42);
+      --edge: inset 0 1px 0 rgba(255,255,255,.85);
+      --radius: 22px;
+      --ease: cubic-bezier(.32,.72,0,1);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    @property --angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.5; overflow-x: hidden; }
+    button, input, select, textarea { font: inherit; }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    .wrap { width: min(1200px, calc(100% - 40px)); margin-inline: auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .skip-link { position: fixed; z-index: 90; top: 8px; left: 8px; padding: 12px 16px; border-radius: 10px; background: #fff; transform: translateY(-160%); }
+    .skip-link:focus { transform: none; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+    [hidden] { display: none !important; }
+
+    /* ---------- Encabezado oscuro de cristal ---------- */
+    .progress { position: fixed; z-index: 45; top: 0; left: 0; height: 3px; width: 100%; transform-origin: 0 50%; transform: scaleX(var(--p, 0)); background: var(--brand-grad); box-shadow: 0 0 12px rgba(242,123,53,.7); }
+    .topbar { position: sticky; top: 0; z-index: 40; background: rgba(28,13,44,.72); border-bottom: 1px solid rgba(255,255,255,.08); backdrop-filter: saturate(1.6) blur(16px); -webkit-backdrop-filter: saturate(1.6) blur(16px); transition: background .3s, box-shadow .3s; }
+    .topbar.is-scrolled { background: rgba(28,13,44,.92); box-shadow: 0 12px 30px -16px rgba(0,0,0,.6); }
+    .nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; transition: min-height .3s var(--ease); }
+    .topbar.is-scrolled .nav { min-height: 62px; }
+    .brand img { height: 42px; width: auto; transition: height .3s var(--ease); }
+    .topbar.is-scrolled .brand img { height: 36px; }
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+    .nav-links a { position: relative; color: #eadff2; font-size: 14px; font-weight: 600; text-decoration: none; padding: 9px 13px; border-radius: 999px; transition: background .2s, color .2s; }
+    .nav-links a:not(.nav-cta):hover, .nav-links a.is-current { background: rgba(255,255,255,.12); color: #fff; }
+    .nav-map { display: inline-flex !important; align-items: center; gap: 7px; border: 1px solid rgba(246,198,70,.55); color: #ffe08a !important; }
+    .nav-map svg { width: 16px; height: 16px; }
+    .nav-cta { margin-left: 8px; padding: 11px 20px !important; background: var(--cta-grad); background-size: 160% 100%; color: #2a0f40 !important; font-weight: 800 !important; box-shadow: 0 10px 22px -8px rgba(242,123,53,.8), var(--edge); transition: background-position .5s var(--ease), transform .2s; }
+    .nav-cta:hover { background-position: 100% 0; transform: translateY(-1px); }
+    .menu-toggle { display: none; border: 1px solid rgba(255,255,255,.3); border-radius: 12px; padding: 9px 14px; background: rgba(255,255,255,.08); color: #fff; font-weight: 700; cursor: pointer; }
+
+    /* ---------- Botones con destello ---------- */
+    .button { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 9px; border: 0; border-radius: 999px; padding: 12px 22px; font-weight: 800; text-decoration: none; cursor: pointer; transition: transform .25s var(--ease), box-shadow .25s, background .2s; }
+    .button::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 48%, transparent 66%); transform: translateX(-120%); transition: transform .8s var(--ease); }
+    .button:hover:not(:disabled)::after { transform: translateX(120%); }
+    .button:hover:not(:disabled) { transform: translateY(-2px); }
+    .button:active:not(:disabled) { transform: scale(.975); }
+    .button:disabled { opacity: .55; cursor: not-allowed; }
+    .button-primary { background: var(--cta-grad); color: #2a0f40; box-shadow: 0 12px 26px -10px rgba(242,123,53,.9), var(--edge); }
+    .button-plum { background: linear-gradient(120deg, #7425a5, #4a176d); color: #fff; box-shadow: 0 12px 24px -10px rgba(74,23,109,.85), inset 0 1px 0 rgba(255,255,255,.2); }
+    .button-ghost { border: 1px solid rgba(255,255,255,.45); background: rgba(255,255,255,.1); color: #fff; backdrop-filter: blur(6px); }
+    .button-light { border: 1px solid #e3d8ea; background: #fff; color: var(--plum-deep); box-shadow: var(--shadow-sm); }
+    .button-sm { min-height: 38px; padding: 8px 15px; font-size: 13px; }
+
+    /* ---------- Hero con fotografías ---------- */
+    .hero { position: relative; overflow: hidden; isolation: isolate; padding: clamp(60px, 8vw, 110px) 0 clamp(70px, 8vw, 120px); color: #fff; background: var(--night); }
+    .hero-photos { position: absolute; inset: 0; z-index: -3; }
+    .hero-photos img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.08); transition: opacity 1.6s ease; }
+    .hero-photos img.is-on { opacity: 1; animation: kenburns 9s ease-out forwards; }
+    @keyframes kenburns { from { transform: scale(1.12) translate(1.5%, 1%); } to { transform: scale(1.02) translate(0, 0); } }
+    .hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(100deg, rgba(28,13,44,.96) 0%, rgba(58,21,82,.88) 42%, rgba(116,37,165,.55) 70%, rgba(196,29,101,.35) 100%), linear-gradient(0deg, rgba(28,13,44,.7), transparent 40%); }
+    .aurora { position: absolute; inset: -20%; z-index: -1; filter: blur(70px) saturate(1.2); opacity: .55; pointer-events: none; }
+    .aurora span { position: absolute; width: 40vmax; height: 40vmax; border-radius: 50%; mix-blend-mode: screen; animation: drift 22s ease-in-out infinite alternate; }
+    .aurora span:nth-child(1) { left: 55%; top: -10%; background: radial-gradient(circle, rgba(246,198,70,.55), transparent 60%); }
+    .aurora span:nth-child(2) { left: -10%; top: 45%; background: radial-gradient(circle, rgba(196,29,101,.6), transparent 60%); animation-duration: 26s; }
+    .aurora span:nth-child(3) { left: 70%; top: 50%; background: radial-gradient(circle, rgba(242,123,53,.45), transparent 60%); animation-duration: 30s; }
+    @keyframes drift { 0% { transform: translate(0,0) scale(1); } 50% { transform: translate(6%, -8%) scale(1.12); } 100% { transform: translate(-8%, 6%) scale(.94); } }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr); gap: 40px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: #f8d468; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { width: 26px; height: 2px; content: ""; background: currentColor; border-radius: 2px; }
+    h1 { margin: 18px 0 18px; font-size: clamp(38px, 5.6vw, 68px); line-height: 1.02; letter-spacing: -.035em; font-weight: 800; text-shadow: 0 4px 30px rgba(0,0,0,.35); }
+    h1 .shine { background: linear-gradient(100deg, #fff 0%, #fff 35%, #ffe08a 50%, #fff 65%, #fff 100%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: textShine 6s ease-in-out infinite; }
+    @keyframes textShine { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
+    .hero-objective { max-width: 640px; margin: 0; color: #f1e6f7; font-size: clamp(16px, 1.8vw, 18.5px); line-height: 1.7; text-shadow: 0 1px 12px rgba(0,0,0,.4); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 24px 0 0; padding: 0; list-style: none; color: #e6d6ef; font-size: 14px; }
+    .hero-meta li { display: flex; align-items: center; gap: 8px; }
+    .hero-meta svg { width: 18px; height: 18px; flex: 0 0 auto; color: #f8d468; }
+    .countdown { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .countdown .unit { min-width: 74px; padding: 12px 10px 10px; border-radius: 16px; text-align: center; background: linear-gradient(180deg, rgba(255,255,255,.18), rgba(255,255,255,.05)); border: 1px solid rgba(255,255,255,.22); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 14px 30px -16px rgba(0,0,0,.6); backdrop-filter: blur(8px); }
+    .countdown strong { display: block; font-size: 28px; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+    .countdown small { display: block; margin-top: 6px; color: #eedcf6; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .countdown-label { width: 100%; margin: 0 0 2px; color: #f8d468; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .live-card { position: relative; border-radius: 28px; padding: 26px; background: linear-gradient(160deg, rgba(255,255,255,.16), rgba(255,255,255,.04)); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(16px) saturate(1.3); box-shadow: 0 40px 80px -30px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.35); overflow: hidden; }
+    .live-card::before { content: ""; position: absolute; top: -40%; left: -30%; width: 50%; height: 180%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.18), transparent); transform: rotate(14deg); animation: sweep 7s ease-in-out infinite; }
+    @keyframes sweep { 0%, 60% { left: -50%; } 100% { left: 130%; } }
+    .live-card h2 { position: relative; margin: 0 0 16px; font-size: 14px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #ffe08a; display: flex; align-items: center; gap: 8px; }
+    .live-dot { width: 9px; height: 9px; border-radius: 50%; background: #3ddc84; animation: pulse 2s infinite; }
+    @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(61,220,132,.55); } 70% { box-shadow: 0 0 0 10px rgba(61,220,132,0); } 100% { box-shadow: 0 0 0 0 rgba(61,220,132,0); } }
+    .live-row { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.14); }
+    .live-row b { font-size: 40px; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; background: linear-gradient(110deg, #fff, #ffe08a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .live-row span { color: #eadcf3; font-size: 13.5px; text-align: right; }
+    .live-meter { position: relative; height: 8px; margin-top: 6px; border-radius: 8px; background: rgba(255,255,255,.16); overflow: hidden; }
+    .live-meter i { display: block; height: 100%; width: var(--w, 0%); background: var(--brand-grad); border-radius: inherit; box-shadow: 0 0 14px rgba(246,198,70,.8); transition: width 1.2s var(--ease); }
+    .live-foot { position: relative; margin: 12px 0 0; color: #d9c7e6; font-size: 12px; }
+    .photo-dots { position: absolute; z-index: 2; left: 50%; bottom: 22px; display: flex; gap: 7px; transform: translateX(-50%); }
+    .photo-dots i { width: 8px; height: 8px; border-radius: 8px; background: rgba(255,255,255,.4); transition: width .5s var(--ease), background .3s; }
+    .photo-dots i.on { width: 26px; background: #fff; }
+
+    /* ---------- Secciones ---------- */
+    section.block { position: relative; padding: 88px 0; }
+    .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 26px; }
+    .kicker { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; background: linear-gradient(90deg, var(--magenta), var(--orange)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    h2.title { margin: 8px 0 8px; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.08; letter-spacing: -.032em; color: var(--ink); }
+    .lead { max-width: 700px; margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.7; }
+    .bg-lilac { background: radial-gradient(ellipse at 0% 0%, rgba(246,198,70,.16), transparent 40%), radial-gradient(ellipse at 100% 100%, rgba(196,29,101,.12), transparent 45%), #f3ebf8; }
+    .bg-deep { color: #fff; background: radial-gradient(ellipse at 90% 0%, rgba(242,123,53,.35), transparent 45%), radial-gradient(ellipse at 0% 100%, rgba(196,29,101,.4), transparent 50%), var(--deep-grad); }
+    .bg-deep h2.title { color: #fff; }
+    .bg-deep .lead { color: #e3d3ee; }
+    .bg-deep .kicker { background: linear-gradient(90deg, #ffe08a, #f8a35f); -webkit-background-clip: text; background-clip: text; }
+    .wave { position: absolute; left: 0; right: 0; height: 48px; pointer-events: none; }
+    .wave.top { top: -1px; transform: scaleY(-1); }
+
+    /* Superficies con brillo que sigue al cursor */
+    [data-tilt] { transform-style: preserve-3d; will-change: transform; }
+    .glare { position: relative; isolation: isolate; }
+    .glare::before { content: ""; position: absolute; inset: 0; z-index: 3; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .35s; background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 0%), rgba(255,255,255,.45), transparent 55%); mix-blend-mode: soft-light; }
+    .glare:hover::before { opacity: 1; }
+
+    /* ---------- Pantalla de elección ---------- */
+    .counters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 46px; }
+    .counter { position: relative; display: flex; align-items: center; gap: 20px; padding: 24px 26px; border-radius: var(--radius); background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 30px 60px -30px rgba(0,0,0,.6); backdrop-filter: blur(10px); overflow: hidden; }
+    .counter-icon { width: 60px; height: 60px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 18px; background: var(--brand-grad); color: #2a0f40; box-shadow: 0 12px 24px -10px rgba(242,123,53,.8), inset 0 1px 0 rgba(255,255,255,.5); }
+    .counter-icon svg { width: 28px; height: 28px; }
+    .counter strong { display: block; font-size: 40px; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; color: #fff; }
+    .counter span { display: block; margin-top: 6px; color: #e3d3ee; font-size: 13.5px; }
+    .live { display: inline-flex; align-items: center; gap: 7px; margin-top: 7px; color: #d6c3e3; font-size: 12px; }
+    .live::before { width: 8px; height: 8px; border-radius: 50%; background: #e0b040; content: ""; }
+    .live.is-on::before { background: #3ddc84; animation: pulse 2s infinite; }
+    .bump { animation: bump .6s var(--ease); }
+    @keyframes bump { 40% { transform: scale(1.12); } }
+    .chooser { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .choice { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 30px; border: 0; border-radius: 26px; background: #fff; color: var(--ink); text-align: left; text-decoration: none; cursor: pointer; box-shadow: 0 30px 60px -30px rgba(0,0,0,.7), var(--edge); transition: transform .5s var(--ease), box-shadow .5s; }
+    .choice::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; padding: 2px; background: conic-gradient(from var(--angle), transparent, transparent 40%, #f6c646, #c41d65, #7425a5, transparent 75%); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+    .choice:hover::after { animation: spin 2.6s linear infinite; }
+    @keyframes spin { to { --angle: 360deg; } }
+    .choice-icon { width: 62px; height: 62px; display: grid; place-items: center; border-radius: 19px; background: var(--g, linear-gradient(135deg, #f6c646, #f27b35 45%, #c41d65)); color: #fff; box-shadow: 0 14px 26px -10px rgba(196,29,101,.7), inset 0 1px 0 rgba(255,255,255,.45); }
+    .choice-icon svg { width: 30px; height: 30px; }
+    .choice h3 { margin: 4px 0 0; font-size: 24px; letter-spacing: -.02em; }
+    .choice p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; }
+    .choice-go { margin-top: auto; color: var(--magenta); font-weight: 800; font-size: 14px; display: inline-flex; gap: 6px; }
+    .choice-go i { font-style: normal; transition: transform .3s var(--ease); }
+    .choice:hover .choice-go i { transform: translateX(6px); }
+
+    /* ---------- Etiquetas: modalidad, semáforo, computadora ---------- */
+    .tag { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 4px 10px; font-size: 11.5px; font-weight: 800; white-space: nowrap; }
+    .tag::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .t-pres { background: #ffe9d9; color: #a4471a; }
+    .t-virt { background: #e7defd; color: #4b2aa8; }
+    .t-online { background: #dff4ea; color: #146446; }
+    .seat { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 4px 10px; font-size: 11.5px; font-weight: 800; white-space: nowrap; }
+    .seat::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 22%, transparent); }
+    .seat.ok { background: var(--ok-bg); color: var(--ok); }
+    .seat.low { background: var(--warn-bg); color: var(--warn); }
+    .seat.full { background: #ece8ef; color: #7a6f84; }
+    .pc { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 4px 10px 4px 6px; background: linear-gradient(110deg, #2a0f40, #7425a5); color: #ffe08a; font-size: 11.5px; font-weight: 800; white-space: nowrap; box-shadow: 0 6px 14px -8px rgba(74,23,109,.9); }
+    .pc svg { width: 16px; height: 16px; }
+    .room-link { border: 0; padding: 0; background: none; color: var(--purple); font: inherit; font-weight: 700; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; cursor: pointer; }
+    .room-link:hover { color: var(--magenta); }
+
+    /* ---------- Agenda semanal compacta ---------- */
+    .week-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 18px; }
+    .week-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { border: 1px solid #ddd2e4; border-radius: 999px; padding: 8px 15px; background: #fff; color: #4a3e52; font-size: 13px; font-weight: 700; cursor: pointer; box-shadow: var(--shadow-sm); transition: all .3s var(--ease); }
+    .chip small { display: block; font-size: 11px; font-weight: 600; color: var(--muted); }
+    .chip:hover { transform: translateY(-1px); }
+    .chip[aria-pressed="true"] { background: linear-gradient(120deg, var(--magenta), var(--purple)); border-color: transparent; color: #fff; box-shadow: 0 10px 20px -10px rgba(196,29,101,.9); }
+    .chip[aria-pressed="true"] small { color: #f6e6fb; }
+    .week-grid { display: grid; grid-template-columns: repeat(var(--days, 5), minmax(0, 1fr)); gap: 14px; align-items: start; }
+    .week-grid.swap { animation: swapIn .5s var(--ease); }
+    @keyframes swapIn { from { opacity: 0; transform: translateX(var(--dir, 20px)); } }
+    .day { min-width: 0; border-radius: 20px; background: #fff; overflow: hidden; box-shadow: var(--shadow), var(--edge); }
+    .day-head { padding: 12px 14px; color: #fff; background: var(--dg, linear-gradient(120deg, #7425a5, #c41d65)); }
+    .day-head small { display: block; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; opacity: .9; }
+    .day-head strong { display: block; font-size: 18px; letter-spacing: -.01em; }
+    .day.is-today { box-shadow: 0 0 0 3px #f6c646, var(--shadow); }
+    .day-body { display: grid; gap: 8px; padding: 10px; }
+    .slot { position: relative; border-radius: 13px; padding: 9px 10px 9px 12px; background: #faf6fd; border-left: 4px solid var(--purple); transition: transform .3s var(--ease), box-shadow .3s, background .3s; }
+    .slot:hover { transform: translateY(-2px); background: #fff; box-shadow: 0 12px 22px -12px rgba(42,15,64,.45); }
+    .slot.is-virtual { border-left-color: #7a5cf0; }
+    .slot.is-presencial { border-left-color: var(--orange); }
+    .slot.is-mine { background: linear-gradient(180deg, #fff8ec, #ffefd8); }
+    .slot-time { display: flex; align-items: center; justify-content: space-between; gap: 6px; color: var(--plum); font-size: 11.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .slot-title { display: block; width: 100%; margin: 3px 0 5px; padding: 0; border: 0; background: none; text-align: left; font-size: 12.8px; line-height: 1.32; font-weight: 750; color: var(--ink); cursor: pointer; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .slot-title:hover { color: var(--magenta); }
+    .slot-place { display: block; color: var(--muted); font-size: 11.5px; line-height: 1.35; }
+    .slot-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 7px; }
+    .slot-foot .seat, .slot-foot .pc { padding: 3px 8px; font-size: 10.5px; }
+    .slot-foot .pc svg { width: 13px; height: 13px; }
+    .add-btn { margin-left: auto; border: 0; border-radius: 999px; padding: 5px 11px; background: linear-gradient(120deg, #7425a5, #c41d65); color: #fff; font-size: 11px; font-weight: 800; cursor: pointer; box-shadow: 0 6px 12px -6px rgba(196,29,101,.8); transition: transform .2s, filter .2s; }
+    .add-btn:hover:not(:disabled) { transform: scale(1.05); filter: brightness(1.08); }
+    .add-btn[aria-pressed="true"] { background: #2a9d68; box-shadow: none; }
+    .add-btn:disabled { background: #b9aec2; box-shadow: none; cursor: not-allowed; }
+    .multi { display: inline-block; border-radius: 6px; padding: 1px 6px; background: #f1e5fa; color: var(--purple); font-size: 10px; font-weight: 800; }
+    .events { margin-top: 18px; display: grid; gap: 10px; }
+    .event-callout { display: flex; align-items: center; gap: 12px; border-radius: 16px; padding: 14px 18px; background: linear-gradient(110deg, #fff3da, #ffe6ef); color: #5a2b20; font-size: 14px; box-shadow: var(--shadow-sm); }
+    .legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; color: var(--muted); font-size: 12px; align-items: center; }
+    .empty-note { grid-column: 1 / -1; border: 1px dashed #cbbbd4; border-radius: 16px; padding: 24px; color: var(--muted); text-align: center; background: #fff; }
+
+    /* ---------- Oferta ---------- */
+    .filters { position: relative; display: grid; gap: 12px; margin-bottom: 18px; padding: 16px; border-radius: 22px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); backdrop-filter: blur(10px); box-shadow: inset 0 1px 0 rgba(255,255,255,.2); }
+    .filters-top { display: grid; grid-template-columns: minmax(220px, 1.6fr) repeat(2, minmax(160px, 1fr)); gap: 10px; }
+    .field-control { width: 100%; min-height: 46px; border: 1.5px solid transparent; border-radius: 13px; padding: 10px 13px; background: #fff; color: var(--ink); outline: none; font-size: 15px; transition: border-color .2s, box-shadow .2s; }
+    .field-control:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(246,198,70,.3); }
+    .quick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .quick-label { color: #ffe08a; font-size: 11.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; margin-right: 2px; }
+    .qchip { border: 1px solid rgba(255,255,255,.3); border-radius: 999px; padding: 7px 13px; background: rgba(255,255,255,.08); color: #fff; font-size: 12.5px; font-weight: 700; cursor: pointer; transition: all .25s var(--ease); }
+    .qchip:hover { background: rgba(255,255,255,.18); }
+    .qchip[aria-pressed="true"] { background: #fff; color: var(--plum); border-color: #fff; box-shadow: 0 8px 18px -10px rgba(0,0,0,.6); }
+    .sep { width: 1px; height: 22px; background: rgba(255,255,255,.25); margin: 0 6px; }
+    .offer-count { min-height: 22px; margin: 0 0 16px; color: #e3d3ee; font-size: 13.5px; }
+    .offer-count button { border: 0; background: none; color: #ffe08a; font-weight: 800; cursor: pointer; text-decoration: underline; }
+    .course-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .course-card { display: flex; flex-direction: column; min-width: 0; border-radius: 24px; background: #fff; color: var(--ink); overflow: hidden; box-shadow: 0 30px 60px -32px rgba(0,0,0,.75), var(--edge); transition: transform .5s var(--ease), box-shadow .5s; animation: cardIn .6s var(--ease) both; animation-delay: calc(var(--i, 0) * 40ms); }
+    @keyframes cardIn { from { opacity: 0; transform: translateY(18px) scale(.98); } }
+    .course-band { position: relative; padding: 16px 18px 14px; color: #fff; background: var(--g); overflow: hidden; }
+    .course-band::after { content: ""; position: absolute; right: -30px; top: -40px; width: 130px; height: 130px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, rgba(255,255,255,.35), rgba(255,255,255,.03) 65%); }
+    .course-band .axis { position: relative; z-index: 1; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; opacity: .95; }
+    .course-band h3 { position: relative; z-index: 1; margin: 6px 0 0; font-size: 17px; line-height: 1.3; letter-spacing: -.01em; }
+    .course-band h3 button { all: unset; cursor: pointer; }
+    .course-band h3 button:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .course-band h3 button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; border-radius: 4px; }
+    .course-body { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 18px; flex: 1; }
+    .course-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .duration { display: inline-flex; align-items: baseline; gap: 5px; border-radius: 10px; padding: 3px 10px; background: linear-gradient(120deg, #fff2d0, #ffe4d2); color: #6b3412; font-size: 12px; font-weight: 800; }
+    .duration b { font-size: 16px; }
+    .course-pitch { margin: 0; color: #5f5969; font-size: 13px; line-height: 1.55; }
+    .course-fac { margin: 0; color: var(--muted); font-size: 12.5px; }
+    .meetings { display: grid; gap: 6px; margin: 0; padding: 10px 12px; list-style: none; border-radius: 14px; background: #f8f3fb; }
+    .meetings li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; font-size: 12.5px; }
+    .meetings li b { color: var(--plum); font-variant-numeric: tabular-nums; }
+    .course-actions { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 6px; }
+    .enroll { flex: 1; min-height: 44px; border: 0; border-radius: 999px; padding: 10px 16px; background: var(--cta-grad); color: #2a0f40; font-weight: 800; font-size: 14px; cursor: pointer; box-shadow: 0 10px 20px -10px rgba(242,123,53,.9); transition: transform .2s var(--ease), filter .2s; }
+    .enroll:hover:not(:disabled) { transform: translateY(-1px); filter: brightness(1.05); }
+    .enroll[aria-pressed="true"] { background: #2a9d68; color: #fff; box-shadow: 0 10px 20px -12px rgba(42,157,104,.9); }
+    .enroll:disabled { background: #d9d2de; color: #6f6577; box-shadow: none; cursor: not-allowed; }
+    .detail-btn { min-height: 44px; border: 1px solid #e1d5ea; border-radius: 999px; padding: 10px 14px; background: #fff; color: var(--plum); font-weight: 800; font-size: 13px; cursor: pointer; }
+    .more-row { display: flex; justify-content: center; margin-top: 28px; }
+
+    /* Barra flotante de selección */
+    .selection-strip { position: fixed; z-index: 30; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: space-between; gap: 16px; width: min(660px, calc(100% - 28px)); border: 1px solid rgba(229,217,235,.9); border-radius: 20px; padding: 12px 14px 12px 18px; background: rgba(255,255,255,.9); backdrop-filter: blur(16px) saturate(1.5); -webkit-backdrop-filter: blur(16px) saturate(1.5); box-shadow: 0 24px 50px -18px rgba(43,17,59,.55), var(--edge); transform: translate(-50%, 0); transition: transform .5s var(--ease), opacity .4s; }
+    .selection-strip.is-away { transform: translate(-50%, 140%); opacity: 0; pointer-events: none; }
+    .selection-strip strong { display: block; font-size: 14px; }
+    .selection-strip span { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
+    .meter { display: flex; gap: 4px; margin-top: 6px; }
+    .meter i { width: 26px; height: 5px; border-radius: 5px; background: #e8dfee; transition: background .3s; }
+    .meter i.on { background: var(--brand-grad); }
+    .selection-strip .button { min-height: 42px; padding: 10px 16px; font-size: 13px; white-space: nowrap; }
+
+    /* ---------- Mapa Teocalli ---------- */
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 28px; align-items: start; }
+    .map-stage { position: relative; border-radius: 30px; padding: 30px 22px 64px; background: radial-gradient(ellipse at 50% 115%, rgba(246,198,70,.35), transparent 55%), radial-gradient(ellipse at 0% 0%, rgba(196,29,101,.35), transparent 50%), var(--deep-grad); box-shadow: var(--shadow-xl), inset 0 1px 0 rgba(255,255,255,.15); overflow: hidden; perspective: 1100px; }
+    .map-stage::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(180deg, transparent, rgba(255,255,255,.07)); border-top: 1px solid rgba(255,255,255,.1); }
+    .map-figure { position: relative; max-width: 640px; margin: 0 auto; transform-style: preserve-3d; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s var(--ease); animation: float 7s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+    .map-figure img { width: 100%; height: auto; filter: drop-shadow(0 30px 36px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(196,29,101,.35)); }
+    .map-figure .reflection { position: absolute; left: 0; right: 0; top: 100%; transform: scaleY(-1) translateY(14px); opacity: .25; filter: blur(1.5px); mask-image: linear-gradient(to top, rgba(0,0,0,.8), transparent 35%); -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,.8), transparent 35%); pointer-events: none; }
+    .map-stage::after { content: ""; position: absolute; left: 14%; right: 14%; bottom: 26px; height: 34px; border-radius: 50%; background: radial-gradient(ellipse, rgba(246,198,70,.45), transparent 70%); filter: blur(10px); animation: floorGlow 7s ease-in-out infinite; }
+    @keyframes floorGlow { 0%, 100% { opacity: .9; transform: scaleX(1); } 50% { opacity: .55; transform: scaleX(.86); } }
+    .map-overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .floor { cursor: pointer; outline: none; }
+    .floor rect { fill: rgba(255,255,255,0); stroke: rgba(255,255,255,0); stroke-width: 3; transition: fill .3s, stroke .3s; }
+    .floor:hover rect, .floor:focus-visible rect { fill: rgba(255,224,138,.28); stroke: rgba(255,255,255,.7); }
+    .floor.is-active rect { fill: url(#floorGlow); stroke: #fff; filter: drop-shadow(0 0 14px rgba(246,198,70,.9)); }
+    .floor text { fill: #fff; font-size: 24px; font-weight: 800; paint-order: stroke; stroke: rgba(36,18,55,.8); stroke-width: 5px; opacity: 0; transition: opacity .3s; pointer-events: none; }
+    .floor:hover text, .floor.is-active text, .floor:focus-visible text { opacity: 1; }
+    .level-buttons { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+    .level-buttons button { border: 1px solid #ddd2e4; border-radius: 14px; padding: 10px 6px; background: #fff; color: #4a3e52; font-size: 12.5px; font-weight: 800; cursor: pointer; box-shadow: var(--shadow-sm); transition: all .3s var(--ease); }
+    .level-buttons button small { display: block; color: var(--muted); font-weight: 600; font-size: 11px; }
+    .level-buttons button[aria-pressed="true"] { background: linear-gradient(120deg, var(--magenta), var(--purple)); color: #fff; border-color: transparent; box-shadow: 0 12px 22px -12px rgba(196,29,101,.9); }
+    .level-buttons button[aria-pressed="true"] small { color: #f3e2fa; }
+    .level-panel { border-radius: 26px; padding: 26px; background: #fff; box-shadow: var(--shadow), var(--edge); }
+    .level-panel.swap { animation: swapIn .45s var(--ease); }
+    .level-panel h3 { margin: 6px 0 4px; font-size: 24px; letter-spacing: -.02em; }
+    .level-panel > p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+    .space-list { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; }
+    .space { border: 1.5px solid #ece4f0; border-radius: 16px; padding: 12px 14px; transition: border-color .3s, box-shadow .3s, transform .3s var(--ease); }
+    .space.is-hit { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(246,198,70,.35), var(--shadow); animation: hit 1.2s var(--ease) 2; }
+    @keyframes hit { 50% { transform: scale(1.02); } }
+    .space-name { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14.5px; }
+    .space-name::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--brand-grad); box-shadow: 0 0 0 4px rgba(196,29,101,.14); }
+    .space ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+    .space li button { all: unset; cursor: pointer; display: block; color: #4a3e52; font-size: 12.5px; line-height: 1.4; }
+    .space li button:hover { color: var(--magenta); text-decoration: underline; }
+    .space .none { color: #9a90a3; font-size: 12.5px; margin-top: 4px; }
+    .room-note { margin-top: 18px; border-radius: 14px; padding: 13px 15px; background: #fff4e3; color: #6b4a1f; font-size: 13px; line-height: 1.6; }
+    .tour-link { display: inline-flex; gap: 6px; margin-top: 14px; color: var(--plum); font-size: 13.5px; font-weight: 800; }
+
+    /* ---------- Inscripción ---------- */
+    .reg-layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, .7fr); gap: 24px; align-items: start; }
+    .card { border-radius: 26px; padding: 28px; background: #fff; box-shadow: var(--shadow), var(--edge); }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .field { display: grid; gap: 7px; min-width: 0; border: 0; padding: 0; margin: 0; }
+    .field.full { grid-column: 1 / -1; }
+    .field > label, .field > .label, .field > legend { color: #3f3649; font-size: 13.5px; font-weight: 750; padding: 0; }
+    .req { color: var(--magenta); }
+    .hint { color: var(--muted); font-size: 12px; line-height: 1.5; font-weight: 400; }
+    .field input:not([type=checkbox]):not([type=radio]), .field select, .field textarea { width: 100%; min-height: 48px; border: 1.5px solid #e2d8e8; border-radius: 13px; padding: 10px 13px; background: #fbf8fd; color: var(--ink); outline: none; font-size: 16.5px; transition: border-color .2s, box-shadow .2s, background .2s; }
+    .field textarea { min-height: 80px; resize: vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--purple); background: #fff; box-shadow: 0 0 0 4px rgba(116,37,165,.14); }
+    .field [aria-invalid="true"] { border-color: #f0a98c !important; background: #fff6f1 !important; }
+    .seg { display: flex; flex-wrap: wrap; gap: 6px; padding: 5px; border-radius: 16px; background: #f1e9f7; }
+    .seg label { flex: 1 1 auto; position: relative; }
+    .seg input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+    .seg span { display: block; min-height: 40px; padding: 9px 12px; border-radius: 12px; text-align: center; font-size: 13.5px; font-weight: 700; color: #5a4d63; transition: all .3s var(--ease); }
+    .seg input:checked + span { background: #fff; color: var(--plum); box-shadow: var(--shadow-sm); }
+    .seg input:focus-visible + span { outline: 3px solid var(--gold); }
+    .check-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .check { display: flex; align-items: center; gap: 10px; border: 1.5px solid #e4dbea; border-radius: 13px; padding: 10px 12px; background: #fff; font-size: 14px; cursor: pointer; transition: border-color .2s, background .2s, box-shadow .2s; }
+    .check input { width: 18px; height: 18px; accent-color: var(--purple); flex: 0 0 auto; }
+    .check:has(input:checked) { border-color: #b898cf; background: #faf6fd; box-shadow: 0 0 0 3px rgba(116,37,165,.1); }
+    .program-box { max-height: 260px; overflow: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 8px; border: 1.5px solid #e4dbea; border-radius: 14px; background: #fbf8fd; }
+    .program-box .check { padding: 8px 10px; font-size: 13px; border-width: 1px; }
+    .selected-list { display: grid; gap: 8px; }
+    .selected-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; border: 1px solid #ece4f0; border-radius: 13px; padding: 11px 12px; background: linear-gradient(180deg, #fff, #fcf9fe); animation: cardIn .4s var(--ease) both; }
+    .selected-row strong { display: block; font-size: 13px; line-height: 1.4; }
+    .selected-row span { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+    .remove-selection { flex: 0 0 auto; border: 0; background: none; color: var(--danger); font-size: 12px; font-weight: 700; cursor: pointer; }
+    .consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 20px; color: #5f5969; font-size: 13px; line-height: 1.6; }
+    .consent input { margin-top: 4px; accent-color: var(--purple); width: 17px; height: 17px; flex: 0 0 auto; }
+    .form-submit { width: 100%; margin-top: 18px; min-height: 56px; font-size: 16.5px; }
+    .form-status { min-height: 24px; margin: 12px 0 0; font-size: 13.5px; line-height: 1.55; }
+    .form-status.success { color: var(--ok); } .form-status.error { color: var(--danger); } .form-status.pending { color: #68447d; }
+    .info-card { position: sticky; top: 92px; overflow: hidden; background: var(--deep-grad); color: #fff; box-shadow: var(--shadow-xl), inset 0 1px 0 rgba(255,255,255,.15); }
+    .info-card::before { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(circle, rgba(246,198,70,.3), transparent 70%); }
+    .info-card h3 { position: relative; margin: 0 0 14px; font-size: 20px; }
+    .info-card ul { position: relative; margin: 0; padding-left: 18px; color: #e8daf0; font-size: 13.5px; line-height: 1.65; }
+    .info-card li + li { margin-top: 8px; }
+    .info-card a { color: #ffd466; }
+    .info-photo { position: relative; margin: 18px -28px -28px; height: 170px; background: url("assets/img/fotos/jornada-3.jpg") center/cover; }
+    .info-photo::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #3a1552, transparent 60%); }
+    .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+    .success-panel { text-align: center; padding: 10px 0; animation: swapIn .5s var(--ease); }
+    .success-panel h3 { margin: 0 0 6px; font-size: 24px; letter-spacing: -.02em; }
+    .success-panel p { margin: 0 auto; max-width: 520px; color: var(--muted); }
+    .cal-list { display: grid; gap: 8px; margin: 18px 0; padding: 0; list-style: none; text-align: left; }
+    .cal-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; border: 1px solid #ece4f0; border-radius: 13px; padding: 10px 12px; font-size: 13px; }
+    .cal-list a { color: var(--purple); font-weight: 800; font-size: 12px; }
+    .check-circle { width: 80px; height: 80px; margin: 0 auto 14px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #7425a5, #c41d65 60%, #f27b35); box-shadow: 0 18px 30px -12px rgba(196,29,101,.8), inset 0 2px 0 rgba(255,255,255,.35); }
+    .check-circle svg { width: 38px; height: 38px; }
+    .check-circle path { stroke-dasharray: 40; stroke-dashoffset: 40; animation: draw .7s .2s var(--ease) forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    /* ---------- Constancias ---------- */
+    .cert-hero { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 28px; align-items: center; padding: 34px; border-radius: 30px; background: var(--deep-grad); color: #fff; box-shadow: var(--shadow-xl); }
+    .cert-hero::after { content: ""; position: absolute; top: -50%; left: -30%; width: 40%; height: 200%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.14), transparent); transform: rotate(12deg); animation: sweep 6s ease-in-out infinite; }
+    .cert-hero h3 { margin: 0 0 8px; font-size: 28px; letter-spacing: -.02em; }
+    .cert-hero p { margin: 0; color: #eadcf0; line-height: 1.6; }
+    .cert-steps { position: relative; z-index: 1; display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; counter-reset: s; }
+    .cert-steps li { counter-increment: s; display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 16px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); font-size: 14px; }
+    .cert-steps li::before { content: counter(s); width: 30px; height: 30px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 10px; background: var(--cta-grad); color: #2a0f40; font-weight: 800; }
+    .cert-actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .likert { border: 0; margin: 0 0 14px; padding: 14px; border-radius: 16px; background: #faf6fd; }
+    .likert legend { padding: 0; margin-bottom: 10px; font-size: 14px; font-weight: 750; color: var(--ink); }
+    .likert .seg span { font-size: 12.5px; min-height: 44px; display: grid; place-items: center; }
+    .folio { display: inline-block; margin: 14px 0 4px; padding: 10px 16px; border-radius: 12px; background: #f5eafa; color: var(--plum); font-family: ui-monospace, Consolas, monospace; font-size: 17px; font-weight: 800; letter-spacing: .06em; }
+    .combo { position: relative; }
+    .combo ul { position: absolute; z-index: 30; left: 0; right: 0; top: calc(100% + 6px); margin: 0; padding: 6px; list-style: none; max-height: min(320px, 50vh); overflow: auto; background: #fff; border: 1px solid #e2d8e8; border-radius: 14px; box-shadow: 0 24px 50px -16px rgba(42,15,64,.35); }
+    .combo li { padding: 9px 11px; border-radius: 10px; cursor: pointer; font-size: 14.5px; line-height: 1.35; }
+    .combo li small { display: block; color: var(--muted); font-size: 12px; margin-top: 1px; }
+    .combo li[aria-selected="true"], .combo li:hover { background: #f1e6f9; }
+    .combo li.group { cursor: default; background: none !important; padding: 10px 11px 4px; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--plum-deep, #4a176d); }
+    .combo li.none { cursor: default; color: var(--muted); }
+    .readonly-box { display: grid; gap: 4px; border-radius: 14px; padding: 12px 14px; background: #f8f3fb; border: 1px dashed #d8c6e4; font-size: 13.5px; }
+    .readonly-box b { color: var(--plum); }
+    .verify-ok { border-radius: 16px; padding: 18px; background: var(--ok-bg); color: #11583a; }
+    .verify-bad { border-radius: 16px; padding: 18px; background: var(--danger-bg); color: #8c1c3c; }
+
+    /* ---------- Preguntas y contacto ---------- */
+    .faq-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
+    .faq-list details { border-radius: 18px; padding: 18px 20px; background: #fff; box-shadow: var(--shadow-sm), var(--edge); transition: box-shadow .3s; }
+    .faq-list details[open] { box-shadow: var(--shadow), var(--edge); }
+    .faq-list summary { position: relative; padding-right: 32px; color: #2f2639; font-size: 14.5px; font-weight: 750; line-height: 1.5; cursor: pointer; list-style: none; }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { position: absolute; right: 0; top: -1px; width: 26px; height: 26px; display: grid; place-items: center; content: "+"; border-radius: 50%; background: var(--brand-grad); color: #fff; font-size: 17px; font-weight: 800; transition: transform .35s var(--ease); }
+    .faq-list details[open] summary::after { transform: rotate(45deg); }
+    .faq-list details p { margin: 12px 0 0; color: var(--muted); font-size: 13.5px; line-height: 1.7; animation: swapIn .35s var(--ease); }
+    .contact-band { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px; margin-top: 30px; border-radius: 26px; padding: 26px 30px; background: var(--deep-grad); color: #fff; box-shadow: var(--shadow-xl); }
+    .contact-band strong { display: block; font-size: 19px; }
+    .contact-band span { display: block; margin-top: 4px; color: #e3d3ee; font-size: 14px; }
+    .contact-band .phone { font-size: 22px; font-weight: 800; color: #ffe08a; text-decoration: none; letter-spacing: -.01em; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    footer { position: relative; padding: 34px 0 calc(34px + env(safe-area-inset-bottom)); background: var(--night); color: #d9c9e2; }
+    footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--brand-grad); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .footer-inner img { height: 40px; }
+    .admin-btn { min-height: 34px; padding: 6px 14px; font-size: 12.5px; color: #fff; }
+    .footer-inner p { margin: 0; font-size: 12.5px; line-height: 1.7; }
+    .footer-inner a { color: #fff; }
+    .linkish { border: 0; padding: 0; background: none; color: #f8d468; font-size: 12.5px; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Botones flotantes: ayuda y volver arriba */
+    .fab-zone { position: fixed; z-index: 35; right: 18px; bottom: max(18px, env(safe-area-inset-bottom)); display: grid; justify-items: end; gap: 10px; }
+    .help-btn { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; padding: 12px 16px 12px 12px; background: var(--brand-grad); color: #2a0f40; font-weight: 800; font-size: 13.5px; cursor: pointer; box-shadow: 0 16px 30px -12px rgba(196,29,101,.8), var(--edge); transition: transform .3s var(--ease); }
+    .help-btn:hover { transform: translateY(-2px); }
+    .help-btn svg { width: 22px; height: 22px; padding: 2px; border-radius: 50%; background: #fff; color: var(--magenta); }
+    .help-pop { width: min(320px, calc(100vw - 36px)); border-radius: 22px; padding: 18px; background: #fff; box-shadow: var(--shadow-xl), var(--edge); animation: pop .3s var(--ease); }
+    .help-pop h4 { margin: 0 0 4px; font-size: 16px; }
+    .help-pop p { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+    .help-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 14px; background: #f8f3fb; margin-top: 8px; font-size: 13.5px; }
+    .help-item a { color: var(--plum); font-weight: 800; text-decoration: none; }
+    .copy-btn { border: 0; border-radius: 999px; padding: 6px 11px; background: var(--plum); color: #fff; font-size: 12px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+    .to-top { width: 46px; height: 46px; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--plum); cursor: pointer; box-shadow: var(--shadow), var(--edge); transform: translateY(20px) scale(.8); opacity: 0; pointer-events: none; transition: all .4s var(--ease); }
+    .to-top.is-on { transform: none; opacity: 1; pointer-events: auto; }
+    .to-top svg { width: 20px; height: 20px; }
+
+    /* ---------- Diálogos ---------- */
+    dialog { width: min(680px, calc(100% - 28px)); max-height: calc(100dvh - 32px); padding: 0; border: 0; border-radius: 28px; background: #fff; color: var(--ink); box-shadow: 0 40px 100px -20px rgba(20,6,30,.65), var(--edge); overflow: auto; }
+    dialog::backdrop { background: rgba(24,10,34,.6); backdrop-filter: blur(6px); }
+    dialog[open] { animation: pop .38s var(--ease); }
+    @keyframes pop { from { opacity: 0; transform: translateY(16px) scale(.97); } }
+    .dialog-hero { position: relative; overflow: hidden; padding: 24px 64px 22px 26px; background: var(--g, linear-gradient(120deg, #2a0f40, #7425a5 65%, #c41d65)); color: #fff; }
+    .dialog-hero::after { content: ""; position: absolute; right: -40px; top: -60px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.3), transparent 70%); }
+    .dialog-hero h3 { position: relative; margin: 0; font-size: 22px; line-height: 1.25; letter-spacing: -.02em; }
+    .dialog-hero p { position: relative; margin: 6px 0 0; color: #f3e6fa; font-size: 13px; }
+    .dialog-body { padding: 24px 26px 26px; }
+    .dialog-close { position: absolute; z-index: 2; right: 16px; top: 16px; width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.4); border-radius: 50%; background: rgba(255,255,255,.15); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
+    .dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+    .dialog-actions .button { min-height: 46px; padding: 10px 18px; font-size: 14px; }
+    .detail-section { margin-top: 18px; }
+    .detail-section h4 { margin: 0 0 8px; color: var(--magenta); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .bullets { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+    .bullets li { position: relative; padding-left: 22px; font-size: 14px; line-height: 1.55; color: #3f3649; }
+    .bullets li::before { content: ""; position: absolute; left: 4px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--brand-grad); }
+    .notice-list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+    .notice-list li { display: grid; grid-template-columns: 42px 1fr; gap: 14px; align-items: start; font-size: 15px; line-height: 1.6; color: #3f3649; }
+    .notice-list b { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 14px; background: var(--cta-grad); color: #2a0f40; box-shadow: 0 8px 16px -8px rgba(242,123,53,.8), inset 0 1px 0 rgba(255,255,255,.5); }
+    .notice-list b svg { width: 22px; height: 22px; }
+    .stepper { display: flex; align-items: center; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
+    .stepper li { display: flex; align-items: center; gap: 8px; color: #9a90a3; font-size: 12.5px; font-weight: 700; }
+    .stepper li b { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: #efe8f3; color: #7c7085; font-size: 12px; transition: all .3s; }
+    .stepper li.is-on { color: var(--plum); }
+    .stepper li.is-on b { background: linear-gradient(135deg, var(--plum), var(--magenta)); color: #fff; }
+    .stepper li.is-done b { background: #2a9d68; color: #fff; }
+    .stepper li + li::before { content: ""; width: 22px; height: 2px; border-radius: 2px; background: #e6dcec; }
+    .code-input { font-size: 22px !important; font-weight: 800; letter-spacing: .3em; text-transform: uppercase; text-align: center; }
+    .agenda-list { display: grid; gap: 10px; margin: 16px 0 0; padding: 0; list-style: none; }
+    .agenda-list li { border: 1px solid #ece4f0; border-radius: 14px; padding: 12px 14px; }
+    .agenda-list strong { display: block; font-size: 14px; }
+    .agenda-list span { display: block; margin-top: 3px; color: var(--muted); font-size: 12.5px; }
+
+    .reveal { opacity: 0; transform: translateY(26px) scale(.985); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: calc(var(--d, 0) * 90ms); }
+    .reveal.is-in { opacity: 1; transform: none; }
+    .toast { position: fixed; z-index: 95; left: 50%; top: 84px; max-width: min(460px, calc(100% - 36px)); border-radius: 16px; padding: 13px 18px; background: rgba(36,20,52,.95); color: #fff; box-shadow: var(--shadow-xl); font-size: 14px; line-height: 1.5; transform: translate(-50%, 0); animation: toastIn .45s var(--ease); }
+    @keyframes toastIn { from { opacity: 0; transform: translate(-50%, -16px); } }
+
+
+    /* ---------- Acabado tornasol: brillos, cristal esmerilado y sombras con color ---------- */
+    :root { --iri: linear-gradient(115deg, #ffe0f2 0%, #dfe8ff 26%, #d6fff1 50%, #fff2c6 74%, #ffe0f2 100%); --iri-line: conic-gradient(from var(--angle), #f6c646, #ff7ab0, #8fb8ff, #7ee8c8, #f6c646); }
+    .info-bar { position: relative; z-index: 2; padding: 14px 0; background: linear-gradient(110deg, rgba(255,255,255,.96), rgba(246,236,252,.96)); border-bottom: 1px solid rgba(116,37,165,.14); box-shadow: 0 14px 34px -24px rgba(74,23,109,.6); }
+    .info-bar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 12px; }
+    .badge { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 800; color: var(--plum-deep); text-decoration: none; background: var(--iri); background-size: 220% 100%; border: 1px solid rgba(255,255,255,.95); box-shadow: 0 8px 18px -10px rgba(116,37,165,.65), var(--edge); transition: transform .35s var(--ease), box-shadow .35s, background-position .8s; }
+    .badge svg { width: 17px; height: 17px; flex: 0 0 auto; color: var(--magenta); }
+    .badge::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.8) 48%, transparent 66%); transform: translateX(-120%); transition: transform .8s var(--ease); }
+    .badge:hover { transform: translateY(-2px); background-position: 100% 0; box-shadow: 0 14px 26px -12px rgba(196,29,101,.6), var(--edge); }
+    .badge:hover::after { transform: translateX(120%); }
+    .badge-warn { background: linear-gradient(115deg, #fff0c4, #ffd9b5 55%, #ffc8da); color: #7a2a05; }
+    .badge-warn svg { color: #b4410c; }
+    .badge.is-closed { background: #fde7ee; color: #8c1c3c; }
+    .nav-attend { display: inline-flex; align-items: center; gap: 8px; margin-left: 8px; padding: 11px 18px; border: 0; border-radius: 999px; background: linear-gradient(105deg, #f4eafc, #e6d6f7 60%, #dcc6f2); color: var(--plum-deep); font-size: 14px; font-weight: 800; cursor: pointer; box-shadow: 0 8px 18px -10px rgba(116,37,165,.7), 0 0 0 1px rgba(255,255,255,.5), var(--edge); position: relative; overflow: hidden; transition: transform .3s var(--ease), box-shadow .3s; }
+    .nav-attend svg { width: 18px; height: 18px; }
+    .nav-attend::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.7) 48%, transparent 66%); transform: translateX(-120%); transition: transform .8s var(--ease); }
+    .nav-attend:hover { transform: translateY(-2px); }
+    .nav-attend:hover::after { transform: translateX(120%); }
+    .nav-cta { background: linear-gradient(105deg, #c41d65, #7425a5) !important; background-size: 160% 100% !important; color: #fff !important; box-shadow: 0 10px 22px -8px rgba(196,29,101,.8), inset 0 1px 0 rgba(255,255,255,.25) !important; }
+    .button-gold { background: linear-gradient(105deg, #f4eafc, #e6d6f7 60%, #dcc6f2); color: var(--plum-deep); box-shadow: 0 12px 24px -12px rgba(116,37,165,.75), 0 0 0 1px rgba(255,255,255,.5), var(--edge); }
+    .button-gold svg { width: 20px; height: 20px; }
+    .card, .day, .level-panel, .course-card, .counter, .space { backdrop-filter: blur(10px) saturate(1.2); -webkit-backdrop-filter: blur(10px) saturate(1.2); }
+    .card, .level-panel, .day { box-shadow: 0 2px 4px rgba(42,15,64,.05), 0 18px 36px -14px rgba(116,37,165,.34), 0 40px 70px -36px rgba(196,29,101,.34), var(--edge); }
+    .course-card, .day, .space { position: relative; }
+    .card::before, .level-panel::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--iri-line); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0; pointer-events: none; transition: opacity .4s; }
+    .card, .level-panel { position: relative; }
+    .card:hover::before, .level-panel:hover::before { opacity: .9; animation: spin 5s linear infinite; }
+    .space:hover { border-color: #e3b9ff; box-shadow: 0 10px 24px -14px rgba(116,37,165,.6); }
+    .faq-list details p strong { color: var(--ink); }
+    .faq-list details p + p { margin-top: 8px; }
+    .faq-link { margin-top: 14px; }
+    .closed-note { margin: 0 0 18px; border-radius: 16px; padding: 16px 18px; background: var(--danger-bg); color: #8c1c3c; font-weight: 700; line-height: 1.55; }
+    .other-input { margin-top: 8px; }
+
+    /* ---------- Formulario de asistencia (pantalla completa, con regreso a la portada) ---------- */
+    .asist-view { position: fixed; inset: 0; z-index: 70; overflow-y: auto; background: radial-gradient(ellipse at 0% 0%, rgba(246,198,70,.2), transparent 40%), radial-gradient(ellipse at 100% 100%, rgba(196,29,101,.16), transparent 45%), #f3ebf8; animation: pop .42s var(--ease); }
+    .asist-top { position: sticky; top: 0; z-index: 3; background: rgba(28,13,44,.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); padding: 12px 0; box-shadow: 0 12px 30px -16px rgba(0,0,0,.6); }
+    .asist-top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .asist-top img { height: 36px; width: auto; }
+    .asist-wrap { width: min(860px, calc(100% - 32px)); margin: 0 auto; padding: 30px 0 90px; }
+    .asist-head { margin-bottom: 22px; }
+    .asist-head h2 { margin: 8px 0 8px; font-size: clamp(28px, 4vw, 40px); line-height: 1.08; letter-spacing: -.03em; }
+    .asist-head p { margin: 0; color: var(--muted); max-width: 640px; line-height: 1.7; }
+    .asist-card { margin-bottom: 20px; }
+    .asist-card > h3 { display: flex; align-items: center; gap: 12px; margin: 0 0 20px; font-size: 20px; letter-spacing: -.02em; }
+    .asist-card > h3 b { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 12px; background: var(--brand-grad); color: #2a0f40; font-size: 15px; box-shadow: 0 8px 16px -8px rgba(242,123,53,.9); }
+    .asist-notice { margin: 0; border-radius: 12px; padding: 10px 13px; background: #fff4e3; color: #6b4a1f; font-size: 12.5px; line-height: 1.55; }
+    .scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; padding: 5px; border-radius: 16px; background: #f1e9f7; }
+    .scale label { position: relative; }
+    .scale input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+    .scale span { display: grid; place-items: center; min-height: 46px; border-radius: 12px; font-size: 18px; font-weight: 800; color: #5a4d63; transition: all .3s var(--ease); }
+    .scale input:checked + span { background: linear-gradient(135deg, #7425a5, #c41d65); color: #fff; box-shadow: 0 8px 16px -8px rgba(196,29,101,.9); transform: translateY(-1px); }
+    .scale input:focus-visible + span { outline: 3px solid var(--gold); }
+    .scale-ends { display: flex; justify-content: space-between; margin-top: 6px; color: var(--muted); font-size: 11.5px; font-weight: 600; }
+    .likert5 .seg span { font-size: 12.5px; min-height: 44px; display: grid; place-items: center; }
+    .dl-box { margin: 18px auto 4px; max-width: 520px; border-radius: 16px; padding: 14px 16px; background: #fff5e3; color: #6b4a1f; font-size: 14px; line-height: 1.6; }
+    .dl-date { font-weight: 800; color: var(--plum); }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1100px) {
+      .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .week-grid { grid-template-columns: repeat(min(var(--days, 5), 3), minmax(0, 1fr)); }
+      .chooser { grid-template-columns: 1fr 1fr; }
+      .chooser .choice:last-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 900px) {
+      .hero-grid, .reg-layout, .map-layout, .cert-hero { grid-template-columns: 1fr; }
+      .info-card { position: static; }
+      .faq-list { grid-template-columns: 1fr; }
+      .filters-top { grid-template-columns: 1fr 1fr; }
+      .filters-top .field-control:first-child { grid-column: 1 / -1; }
+      .nav-links a.nav-map span { display: inline; }
+    }
+    @media (max-width: 760px) {
+      .wrap { width: calc(100% - 32px); }
+      .menu-toggle { display: inline-flex; align-items: center; }
+      .nav-links { position: absolute; top: calc(100% + 6px); left: 16px; right: 16px; display: none; flex-direction: column; align-items: stretch; gap: 2px; padding: 8px; border-radius: 18px; background: rgba(36,18,55,.98); box-shadow: var(--shadow-xl); }
+      .nav-links.is-open { display: flex; animation: swapIn .3s var(--ease); }
+      .nav-links a { padding: 13px 14px; border-radius: 12px; }
+      .nav-cta { margin: 4px 0 0; text-align: center; }
+      .counters, .chooser { grid-template-columns: 1fr; }
+      .chooser .choice:last-child { grid-column: auto; }
+      .week-grid { grid-template-columns: 1fr; }
+      .filters-top { grid-template-columns: 1fr; }
+      .filters-top .field-control:first-child { grid-column: auto; }
+      .course-grid { grid-template-columns: 1fr; }
+      .section-head { flex-direction: column; align-items: flex-start; }
+      .form-grid, .program-box, .check-grid { grid-template-columns: 1fr; }
+      .card { padding: 20px; }
+      .info-photo { margin: 18px -20px -20px; }
+      .contact-band, .footer-inner { grid-template-columns: 1fr; flex-direction: column; align-items: flex-start; }
+      .selection-strip { flex-direction: column; align-items: stretch; bottom: 84px; }
+      .selection-strip .button { justify-content: center; }
+      section.block { padding: 66px 0; }
+      .hero-actions .button { flex: 1 1 100%; }
+      .countdown .unit { min-width: 0; flex: 1; }
+      .level-buttons { grid-template-columns: repeat(3, 1fr); }
+      .help-btn span { display: none; }
+      .help-btn { padding: 12px; }
+      .cert-hero { padding: 24px; }
+    }
+    @media (max-width: 760px) {
+      .nav-attend { margin: 4px 0 0; justify-content: center; }
+      .scale span { min-height: 42px; font-size: 16px; }
+      .info-bar .wrap { justify-content: flex-start; }
+    }
+    @media (max-width: 420px) {
+      .brand img { height: 34px !important; }
+      .dialog-body { padding: 20px; }
+      .dialog-actions .button { flex: 1 1 100%; }
+      .stepper li span { display: none; }
+      .live-row b { font-size: 32px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+      .hero-photos img.is-on { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Universidad del Valle de Puebla, inicio">
+        <img src="assets/img/logo-uvp.png" alt="UVP Universidad del Valle de Puebla" width="600" height="181">
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menú</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#elige" data-spy="elige">Agenda y oferta</a>
+        <a class="nav-map" href="#teocalli" data-spy="teocalli"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21V7l8-4 8 4v14M9 21v-5h6v5M8 10h.01M12 10h.01M16 10h.01M8 13.5h.01M12 13.5h.01M16 13.5h.01"/></svg><span>Mapa Teocalli</span></a>
+        <a href="#preguntas" data-spy="preguntas">Preguntas frecuentes</a>
+        <a href="#constancias" data-spy="constancias" id="navCert" hidden>Constancias</a>
+        <button class="nav-attend" type="button" id="navAsist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M8 5.5H6.5A1.5 1.5 0 0 0 5 7v12.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V7a1.5 1.5 0 0 0-1.5-1.5H16"/><path d="M8.5 13.5l2.2 2.2 4.3-4.6"/></svg><span>Formulario de asistencia</span></button>
+        <a class="nav-cta" href="#inscripcion">Inscribirme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Encabezado con fotografías institucionales -->
+    <section class="hero" id="inicio">
+      <div class="hero-photos" id="heroPhotos" aria-hidden="true">
+        <img src="assets/img/fotos/jornada-5.jpg" alt="" class="is-on">
+        <img src="assets/img/fotos/jornada-1.jpg" alt="" loading="lazy">
+        <img src="assets/img/fotos/jornada-4.jpg" alt="" loading="lazy">
+        <img src="assets/img/fotos/jornada-2.jpg" alt="" loading="lazy">
+        <img src="assets/img/fotos/jornada-3.jpg" alt="" loading="lazy">
+      </div>
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Universidad del Valle de Puebla</span>
+          <h1><span class="shine">Jornada de Formación y Superación Docente</span></h1>
+          <p class="hero-objective">Esta jornada busca fortalecer las herramientas teóricas, metodológicas, tecnológicas, pedagógicas y didácticas de los docentes de la UVP a través de ejercicios que enriquezcan su práctica educativa para favorecer aprendizajes significativos en sus estudiantes.</p>
+          <div class="hero-actions">
+            <button class="button button-gold" type="button" id="heroAsist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M8 5.5H6.5A1.5 1.5 0 0 0 5 7v12.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V7a1.5 1.5 0 0 0-1.5-1.5H16"/><path d="M8.5 13.5l2.2 2.2 4.3-4.6"/></svg><span>Formulario de asistencia</span></button>
+            <a class="button button-ghost" href="#elige">Explorar cursos <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="countdown" id="countdown" aria-live="off"></div>
+          <ul class="hero-meta">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span id="eventDates">21 de diciembre de 2026 — 15 de enero de 2027</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Edificio Teocalli · UVP</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16v10H4zM8 20h8M12 16v4"/></svg><span>Presencial y virtual</span></li>
+          </ul>
+        </div>
+        <aside class="live-card" aria-label="Cifras en vivo">
+          <h2><span class="live-dot" aria-hidden="true"></span>En vivo</h2>
+          <div class="live-row"><b id="heroInscritos">—</b><span>docentes<br>inscritos</span></div>
+          <div class="live-row"><b id="heroSeats">—</b><span>lugares<br>disponibles</span></div>
+          <div class="live-meter" aria-hidden="true"><i id="heroMeter"></i></div>
+          <p class="live-foot" id="heroFoot">Se actualiza con cada inscripción.</p>
+        </aside>
+      </div>
+      <div class="photo-dots" id="photoDots" aria-hidden="true"></div>
+    </section>
+
+    <!-- Barra superior estática con datos clave (sustituye al cintillo en movimiento) -->
+    <div class="info-bar" aria-label="Datos clave de la jornada"><div class="wrap">
+      <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span id="barDates">21 de diciembre de 2026 — 15 de enero de 2027</span></span>
+      <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16v10H4zM8 20h8M12 16v4"/></svg><span>Modalidad híbrida · presencial y virtual</span></span>
+      <a class="badge" href="#teocalli"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Mapa del edificio Teocalli →</span></a>
+      <span class="badge badge-warn" id="closeBadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="closeBadgeText">Inscripciones hasta el 11 de diciembre · 23:59 h</span></span>
+    </div></div>
+
+    <!-- Pantalla de elección -->
+    <section class="block bg-deep" id="elige" aria-labelledby="tituloElige">
+      <div class="wrap">
+        <div class="counters">
+          <div class="counter reveal">
+            <div class="counter-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.3-5.5 6.5-5.5s5.9 2.1 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.7 2.9 2.4 3 5.2"/></svg></div>
+            <div><strong id="registeredCount" aria-live="polite">—</strong><span>Docentes inscritos</span><small class="live" id="connectionState">Conectando con el registro</small></div>
+          </div>
+          <div class="counter reveal" style="--d:1">
+            <div class="counter-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3a3 3 0 0 0 0 6v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a3 3 0 0 0 0-6z"/><path d="M14 6v12" stroke-dasharray="2 3"/></svg></div>
+            <div><strong id="seatsAvailable" aria-live="polite">—</strong><span>Lugares disponibles en la jornada</span><small class="live" id="seatsCaption">Se actualiza con cada inscripción</small></div>
+          </div>
+        </div>
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">Tu recorrido</span>
+            <h2 class="title" id="tituloElige">¿Cómo quieres consultar tus cursos?</h2>
+            <p class="lead">Elige la vista que te sea más útil para organizar tu semana, encontrar el curso que buscas o revisar tu inscripción.</p>
+          </div>
+        </div>
+        <div class="chooser">
+          <a class="choice glare reveal" href="#agenda" data-tilt>
+            <span class="choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2"/></svg></span>
+            <h3>Agenda</h3>
+            <p>Consulta los bloques, la modalidad y el aula de cada sesión, tomando como base un calendario semanal.</p>
+            <span class="choice-go">Ver calendario semanal <i aria-hidden="true">→</i></span>
+          </a>
+          <a class="choice glare reveal" style="--d:1;--g:linear-gradient(135deg,#7425a5,#c41d65)" href="#oferta" data-tilt>
+            <span class="choice-icon" aria-hidden="true" style="--g:linear-gradient(135deg,#7425a5,#c41d65)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></svg></span>
+            <h3>Oferta académica</h3>
+            <p>Filtra los cursos por tema, modalidad, tipo de actividad y facilitador.</p>
+            <span class="choice-go">Explorar la oferta <i aria-hidden="true">→</i></span>
+          </a>
+          <button class="choice glare reveal" style="--d:2" type="button" id="openAgendaLookup" data-tilt>
+            <span class="choice-icon" aria-hidden="true" style="--g:linear-gradient(135deg,#2a9d68,#7425a5)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9l2 2 4-4M8 15h8"/></svg></span>
+            <h3>Mi agenda</h3>
+            <p>Escribe tu correo y matrícula para ver tus cursos, revisar traslapes y recibir de nuevo tus ligas de Zoom.</p>
+            <span class="choice-go">Consultar mi inscripción <i aria-hidden="true">→</i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agenda semanal -->
+    <section class="block bg-lilac" id="agenda" aria-labelledby="tituloAgenda">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">Planea tu semana</span>
+            <h2 class="title" id="tituloAgenda">Agenda de la jornada</h2>
+            <p class="lead">Toca el nombre de un curso para ver su ficha completa. Los cursos con varias fechas son una sola inscripción: asistes a todas sus sesiones.</p>
+          </div>
+        </div>
+        <div class="week-bar">
+          <div class="week-tabs" id="weekTabs" role="group" aria-label="Elegir semana"></div>
+          <span class="hint" id="agendaCount" aria-live="polite"></span>
+        </div>
+        <div class="week-grid" id="weekGrid"></div>
+        <div class="events" id="specialEvents"></div>
+        <div class="legend" aria-hidden="true"><span class="tag t-pres">Presencial</span><span class="tag t-virt">Virtual</span><span class="seat ok">Lugares disponibles</span><span class="seat low">Últimos 5 lugares</span><span class="seat full">Cupo lleno</span></div>
+      </div>
+    </section>
+
+    <!-- Oferta académica -->
+    <section class="block bg-deep" id="oferta" aria-labelledby="tituloOferta">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">Descubre lo que te inspira</span>
+            <h2 class="title" id="tituloOferta">Oferta académica</h2>
+            <p class="lead">Elige al menos tres cursos compatibles. Puedes combinar modalidades presencial y virtual.</p>
+          </div>
+        </div>
+        <div class="filters reveal">
+          <div class="filters-top">
+            <label class="sr-only" for="courseSearch">Buscar</label>
+            <input class="field-control" id="courseSearch" type="search" placeholder="Buscar por palabra clave o facilitador">
+            <label class="sr-only" for="axisFilter">Tema o eje</label>
+            <select class="field-control" id="axisFilter"><option value="">Todos los temas</option></select>
+            <label class="sr-only" for="facilitatorFilter">Facilitador</label>
+            <select class="field-control" id="facilitatorFilter"><option value="">Todos los facilitadores</option></select>
+          </div>
+          <div class="quick" role="group" aria-label="Filtros rápidos">
+            <span class="quick-label">Modalidad</span>
+            <button class="qchip" type="button" data-f="mode" data-v="Presencial" aria-pressed="false">Presencial</button>
+            <button class="qchip" type="button" data-f="mode" data-v="Virtual" aria-pressed="false">Virtual</button>
+            <button class="qchip" type="button" data-f="mode" data-v="Online (plataforma)" aria-pressed="false">En línea (plataforma)</button>
+            <span class="sep" aria-hidden="true"></span>
+            <span class="quick-label">Tipo</span>
+            <button class="qchip" type="button" data-f="type" data-v="Curso" aria-pressed="false">Curso</button>
+            <button class="qchip" type="button" data-f="type" data-v="Taller" aria-pressed="false">Taller</button>
+            <button class="qchip" type="button" data-f="type" data-v="Certificado" aria-pressed="false">Certificado</button>
+            <span class="sep" aria-hidden="true"></span>
+            <button class="qchip" type="button" data-f="nopc" data-v="1" aria-pressed="false">Sin requisito de computadora</button>
+          </div>
+          <div class="quick" role="group" aria-label="Semana" id="weekQuick"><span class="quick-label">Semana</span></div>
+        </div>
+        <p class="offer-count" id="catalogCount" aria-live="polite"></p>
+        <div class="course-grid" id="courseGrid"></div>
+        <div class="more-row"><button class="button button-ghost" id="loadMore" type="button">Ver más cursos</button></div>
+      </div>
+    </section>
+
+    <!-- Mapa interactivo del edificio Teocalli -->
+    <section class="block bg-lilac" id="teocalli" aria-labelledby="tituloTeocalli">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">Cómo llegar a tu sesión</span>
+            <h2 class="title" id="tituloTeocalli">Mapa del edificio Teocalli</h2>
+            <p class="lead">Selecciona un piso para ver sus aulas y espacios. Desde cualquier curso presencial puedes tocar el aula para ubicarla aquí.</p>
+          </div>
+        </div>
+        <div class="map-layout">
+          <div class="reveal">
+            <div class="map-stage" id="mapStage">
+              <div class="map-figure" id="mapFigure">
+                <img src="assets/img/teocalli-3d.png" alt="Representación del edificio Teocalli con sus cinco niveles" width="824" height="588" decoding="async" fetchpriority="high">
+                <img class="reflection" src="assets/img/teocalli-3d.png" alt="" width="824" height="588" aria-hidden="true">
+                <svg class="map-overlay" id="mapOverlay" viewBox="0 0 824 588" role="group" aria-label="Niveles del edificio Teocalli"></svg>
+              </div>
+            </div>
+            <div class="level-buttons" id="levelButtons" role="group" aria-label="Elegir piso"></div>
+          </div>
+          <aside class="level-panel reveal" style="--d:1" id="levelPanel" aria-live="polite"></aside>
+        </div>
+        <a class="tour-link" href="https://uvp.mx/recorridos/Teocalli" target="_blank" rel="noopener">Hacer el recorrido virtual del Teocalli ↗</a>
+      </div>
+    </section>
+
+    <!-- Inscripción -->
+    <section class="block" id="inscripcion" aria-labelledby="tituloInscripcion">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">Tu siguiente paso</span>
+            <h2 class="title" id="tituloInscripcion">Inscripción</h2>
+            <p class="lead">Completa tus datos y confirma los cursos que elegiste en la agenda o en la oferta.</p>
+          </div>
+        </div>
+        <div class="reg-layout">
+          <div class="card reveal" id="regCard">
+            <div class="closed-note" id="regClosed" role="status" hidden><strong>Las inscripciones cerraron el 11 de diciembre de 2026 a las 23:59 h.</strong><br>Ya no es posible inscribirse ni modificar la selección. Si tienes dudas, escribe a coord.formaciondocente@uvp.mx.</div>
+            <form id="registrationForm" novalidate>
+              <div class="form-grid">
+                <div class="field full"><label for="fullName">Nombre completo <span class="req" aria-hidden="true">*</span></label><input id="fullName" autocomplete="name" maxlength="120" required><span class="hint">Iniciando por nombre, con mayúsculas, minúsculas y acentos. Así aparecerá en tu constancia.</span></div>
+                <div class="field full"><label for="email">Correo electrónico <span class="req" aria-hidden="true">*</span></label><input id="email" type="email" autocomplete="email" maxlength="160" required placeholder="tucorreo@ejemplo.com"><span class="hint">Puedes usar cualquier correo (institucional, Gmail, Outlook…). Revísalo bien: ahí recibirás tu confirmación, el aula y tus ligas de Zoom.</span></div>
+                <fieldset class="field full"><legend>Plantel al que perteneces <span class="req" aria-hidden="true">*</span></legend><div class="seg" id="campus"></div></fieldset>
+                <div class="field full"><label for="division">División a la que perteneces <span class="req" aria-hidden="true">*</span></label><select id="division" required></select><input class="other-input" id="divisionOther" maxlength="100" placeholder="Escribe aquí tu división, área o departamento" aria-label="Especifica tu división, área o departamento" hidden></div>
+                <fieldset class="field full"><legend>Te identificas como <span class="req" aria-hidden="true">*</span></legend><div class="seg" id="personType"></div></fieldset>
+                <fieldset class="field full"><legend>Nivel o niveles educativos en los que impartes clase <span class="req" aria-hidden="true">*</span> <span class="hint">(puedes elegir más de uno)</span></legend><div class="check-grid" id="academicLevels"></div></fieldset>
+                <fieldset class="field full" id="undergradField" hidden><legend>Licenciaturas en las que impartes clase <span class="hint">(ordenadas alfabéticamente, puedes elegir varias)</span></legend><input class="field-control" id="undergradFilter" type="search" placeholder="Buscar licenciatura" aria-label="Buscar licenciatura" style="border:1.5px solid #e2d8e8"><div class="program-box" id="undergrad"></div></fieldset>
+                <fieldset class="field full" id="postgradField" hidden><legend>Posgrados en los que impartes clase</legend><div class="seg" id="postgradLevel"></div><div class="program-box" id="postgrad" hidden></div></fieldset>
+                <fieldset class="field full"><legend>Años de trabajo en UVP <span class="req" aria-hidden="true">*</span></legend><div class="seg" id="experience"></div></fieldset>
+                <div class="field full"><label for="matricula">Matrícula docente o administrativa <span class="req" aria-hidden="true">*</span></label><input id="matricula" maxlength="50" required autocomplete="off"><span class="hint">Úsala también para consultar tu agenda y generar tus constancias.</span></div>
+                <div class="field full"><span class="label">Cursos elegidos <span class="req" aria-hidden="true">*</span></span><div class="selected-list" id="selectedList"></div><span class="hint">Mínimo tres cursos, sin traslapes de horario.</span></div>
+              </div>
+              <label class="consent"><input id="privacyConsent" type="checkbox" required><span>Autorizo el uso de estos datos para gestionar mi inscripción, comunicar cambios y enviar la confirmación. La información no se publicará en la página.</span></label>
+              <div class="hp" aria-hidden="true"><label for="website">No llenar</label><input id="website" type="text" tabindex="-1" autocomplete="off"></div>
+              <button class="button button-primary form-submit" type="submit" id="submitButton"><span>Confirmar mi inscripción</span> <span aria-hidden="true">→</span></button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+            <div id="regSuccess" hidden></div>
+          </div>
+          <aside class="card info-card reveal" style="--d:1">
+            <h3>Antes de confirmar</h3>
+            <ul>
+              <li>Elige un mínimo de tres cursos durante la jornada.</li>
+              <li>Los cursos de varias fechas cuentan como uno solo y debes asistir a todas sus sesiones.</li>
+              <li>Las sesiones presenciales son en el edificio Teocalli (Power BI, en el edificio Kukulcán).</li>
+              <li>Para cambios o dudas: <a href="mailto:coord.formaciondocente@uvp.mx">coord.formaciondocente@uvp.mx</a> · <a href="tel:+522222669488,777">(222) 266 94 88, ext. 777</a>.</li>
+            </ul>
+            <div class="info-photo" aria-hidden="true"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Constancias: visibles desde que inicia la jornada -->
+    <section class="block bg-lilac" id="constancias" aria-labelledby="tituloConstancias" hidden>
+      <div class="wrap">
+        <div class="cert-hero reveal">
+          <div style="position:relative;z-index:1">
+            <span class="kicker">Concluiste tu curso</span>
+            <h3 id="tituloConstancias">Descarga tu constancia</h3>
+            <p>Al terminar cada curso llena el Formulario de asistencia con el código QR que se comparte al cierre. Recibirás por correo tu comprobante y un código para descargar tu constancia a partir del <b class="dl-date-text" id="dlDate">25 de enero de 2027</b>.</p>
+            <div class="cert-actions">
+              <button class="button button-gold" type="button" id="openAsist2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M8 5.5H6.5A1.5 1.5 0 0 0 5 7v12.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V7a1.5 1.5 0 0 0-1.5-1.5H16"/><path d="M8.5 13.5l2.2 2.2 4.3-4.6"/></svg><span>Formulario de asistencia</span></button>
+              <button class="button button-ghost" type="button" id="openRedownload">Descargar mi constancia</button>
+              <button class="button button-ghost" type="button" id="openVerify">Verificar un folio</button>
+            </div>
+          </div>
+          <ol class="cert-steps">
+            <li>Permanece hasta el cierre del curso y escanea el QR que se comparte.</li>
+            <li>Llena el Formulario de asistencia: datos, valoración y comentarios.</li>
+            <li>Recibe tu comprobante y tu código en el correo que registraste.</li>
+            <li>Descarga tu constancia en PDF con tu matrícula y ese código.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes y contacto -->
+    <section class="block bg-lilac" id="preguntas" aria-labelledby="tituloFaq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">Te acompañamos</span>
+            <h2 class="title" id="tituloFaq">Preguntas frecuentes</h2>
+            <p class="lead">Respuestas a las dudas más comunes sobre la jornada.</p>
+          </div>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+        <div class="contact-band reveal">
+          <div>
+            <strong>¿Necesitas orientación?</strong>
+            <span>Centro de Formación y Superación Docente</span>
+            <a class="phone" href="tel:+522222669488,777">(222) 266 94 88 · ext. 777</a>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" id="writeCoord" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=coord.formaciondocente@uvp.mx&amp;su=Jornada%20de%20Formaci%C3%B3n%20Docente" target="_blank" rel="noopener">Escribir a coordinación</a>
+            <button class="button button-ghost" type="button" data-copy="coord.formaciondocente@uvp.mx">Copiar correo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <p><strong>Jornada de Formación y Superación Docente</strong> · 21 de diciembre de 2026 — 15 de enero de 2027<br>
+        <a href="mailto:coord.formaciondocente@uvp.mx">coord.formaciondocente@uvp.mx</a> · <a href="tel:+522222669488,777">(222) 266 94 88, ext. 777</a>
+        <a class="button button-ghost button-sm admin-btn" href="admin.html" style="margin-left:6px">Panel de coordinación</a>
+        <span id="footerVerifyWrap" hidden> · <button class="linkish" type="button" id="footerVerify">Verificar una constancia</button></span></p>
+    </div>
+  </footer>
+
+  <div class="selection-strip is-away" id="selectionStrip" role="region" aria-label="Tu plan de cursos">
+    <div><strong id="selectionCount">0 cursos seleccionados</strong><span id="selectionHint">El mínimo es de tres cursos.</span><div class="meter" id="selectionMeter" aria-hidden="true"><i></i><i></i><i></i></div></div>
+    <a class="button button-primary" href="#inscripcion">Continuar con mi inscripción <span aria-hidden="true">→</span></a>
+  </div>
+
+  <div class="fab-zone">
+    <button class="to-top" id="toTop" type="button" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+    <div class="help-pop" id="helpPop" role="dialog" aria-label="Ayuda rápida" hidden>
+      <h4>¿Necesitas ayuda?</h4>
+      <p>Centro de Formación y Superación Docente</p>
+      <div class="help-item"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=coord.formaciondocente@uvp.mx" target="_blank" rel="noopener">coord.formaciondocente@uvp.mx</a><button class="copy-btn" type="button" data-copy="coord.formaciondocente@uvp.mx">Copiar</button></div>
+      <div class="help-item"><a href="tel:+522222669488,777">(222) 266 94 88 · ext. 777</a><button class="copy-btn" type="button" data-copy="(222) 266 94 88 ext. 777">Copiar</button></div>
+    </div>
+    <button class="help-btn" id="helpBtn" type="button" aria-expanded="false" aria-controls="helpPop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg><span>Ayuda</span></button>
+  </div>
+
+  <!-- Formulario de asistencia: se despliega a pantalla completa y permite volver a la portada -->
+  <div class="asist-view" id="asistView" role="dialog" aria-modal="true" aria-labelledby="asistTitle" hidden>
+    <div class="asist-top"><div class="wrap">
+      <button class="button button-light button-sm" type="button" id="asistBack">← Regresar a la portada</button>
+      <img src="assets/img/logo-uvp.png" alt="UVP Universidad del Valle de Puebla" width="600" height="181">
+    </div></div>
+    <div class="asist-wrap">
+      <header class="asist-head">
+        <span class="kicker">Jornada de Formación y Superación Docente</span>
+        <h2 id="asistTitle">Formulario de asistencia</h2>
+        <p>Registro de asistencia y evaluación. Al enviarlo recibirás por correo tu comprobante y el código para descargar tu constancia.</p>
+      </header>
+      <form id="asistForm" novalidate>
+        <section class="card asist-card" aria-labelledby="asistS1">
+          <h3 id="asistS1"><b>1</b>Datos de identificación</h3>
+          <div class="form-grid">
+            <div class="field full"><label for="aName">Nombre completo <span class="req">*</span></label><input id="aName" maxlength="120" autocomplete="name" required><span class="hint">Así aparecerá en tu constancia: nombre y apellidos, con mayúsculas, minúsculas y acentos.</span></div>
+            <div class="field full"><label for="aEmail">Correo electrónico <span class="req">*</span></label><input id="aEmail" type="email" maxlength="160" autocomplete="email" required placeholder="tucorreo@ejemplo.com"><p class="asist-notice">Revisa que esté bien escrito: ahí enviaremos tu comprobante y el código para descargar tu constancia.</p></div>
+            <div class="field"><label for="aMat">Clave administrativa <span class="req">*</span></label><input id="aMat" maxlength="50" autocomplete="off" required><span class="hint">Es la misma matrícula docente o administrativa de tu inscripción.</span></div>
+            <div class="field"><label for="aCode">Código del QR del curso <span class="req">*</span></label><input class="code-input" id="aCode" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB12CD" required><span class="hint">Se comparte al terminar la sesión. Si abriste el QR, ya viene escrito.</span></div>
+            <div class="field full"><label for="aCourse">Curso o taller <span class="req">*</span></label><div class="combo" id="aCourseCombo"><input id="aCourseText" type="text" role="combobox" aria-expanded="false" aria-controls="aCourseList" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Escribe para buscar tu curso o taller…"><input id="aCourse" type="hidden"><ul id="aCourseList" role="listbox" hidden></ul></div><div class="readonly-box" id="aCourseInfo" hidden></div></div>
+            <fieldset class="field full"><legend>Plantel <span class="req">*</span></legend><div class="seg" id="aCampus"></div></fieldset>
+            <div class="field full"><label for="aDivision">División, área o departamento <span class="req">*</span></label><select id="aDivision" required></select><input class="other-input" id="aDivisionOther" maxlength="100" placeholder="Escribe aquí tu división, área o departamento" aria-label="Especifica tu división, área o departamento" hidden></div>
+          </div>
+        </section>
+        <section class="card asist-card" aria-labelledby="asistS2">
+          <h3 id="asistS2"><b>2</b>Valoración y retroalimentación</h3>
+          <div class="form-grid" id="aScales"></div>
+          <div class="form-grid" style="margin-top:18px">
+            <div class="field full"><label for="aLearn">¿Qué aprendizaje clave te llevas de este curso o cómo planeas aplicarlo en tu labor diaria? <span class="req">*</span></label><textarea id="aLearn" maxlength="1000" required></textarea></div>
+            <div class="field full"><label for="aWish">¿Qué otros cursos o talleres te gustaría recibir en el semestre? <span class="req">*</span></label><textarea id="aWish" maxlength="1000" required></textarea></div>
+          </div>
+          <div class="hp" aria-hidden="true"><label for="aWebsite">No llenar</label><input id="aWebsite" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="button button-primary form-submit" type="submit" id="aSubmit"><span>Enviar formulario</span> <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="aStatus" role="status" aria-live="polite"></p>
+        </section>
+      </form>
+    </div>
+  </div>
+
+  <!-- Confirmación final del formulario de asistencia -->
+  <dialog id="asistDone" aria-labelledby="asistDoneTitle">
+    <div class="dialog-hero" style="--g:linear-gradient(120deg,#145c40,#2a9d68 45%,#7425a5)"><h3 id="asistDoneTitle">¡Formulario enviado!</h3><button class="dialog-close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <div class="dialog-body">
+      <div class="success-panel" style="padding-top:0">
+        <div class="check-circle"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3>Gracias por tu participación</h3>
+        <p id="asistDoneMsg"></p>
+        <div class="folio" id="asistDoneFolio"></div>
+        <div class="dl-box" id="asistDoneBox"></div>
+      </div>
+      <div class="dialog-actions" style="justify-content:center"><button class="button button-primary" type="button" id="asistDoneOk">Entendido, volver a la portada</button></div>
+    </div>
+  </dialog>
+
+  <!-- Ficha del curso -->
+  <dialog id="courseDialog" aria-labelledby="courseTitle">
+    <div class="dialog-hero" id="courseHero"><span class="kicker" style="color:#fff;-webkit-text-fill-color:#ffe08a" id="courseAxis"></span><h3 id="courseTitle"></h3><p id="courseFac"></p><button class="dialog-close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <div class="dialog-body" id="courseBody"></div>
+  </dialog>
+
+  <!-- Avisos previos a confirmar -->
+  <dialog id="noticeDialog" aria-labelledby="noticeTitle">
+    <div class="dialog-hero"><h3 id="noticeTitle">Antes de confirmar tu inscripción</h3><button class="dialog-close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <div class="dialog-body">
+      <ul class="notice-list">
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></b><span>Revisa tu correo electrónico; ahí recibirás la confirmación de tu inscripción, el salón y edificio (si es presencial) o el enlace de Zoom (si es virtual).</span></li>
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></b><span>Para obtener tu constancia deberás permanecer hasta que finalice el curso, ya que al cierre se compartirá un código QR y únicamente respondiéndolo podrás tramitarla.</span></li>
+      </ul>
+      <div class="dialog-actions">
+        <button class="button button-light" type="button" data-close>Revisar mis datos</button>
+        <button class="button button-primary" type="button" id="noticeConfirm">Entendido, confirmar mi inscripción</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Mi agenda -->
+  <dialog id="agendaDialog" aria-labelledby="agendaTitle">
+    <div class="dialog-hero" style="--g:linear-gradient(120deg,#145c40,#2a9d68 40%,#7425a5)"><h3 id="agendaTitle">Mi agenda</h3><p>Consulta tus cursos inscritos y recibe de nuevo tus ligas de Zoom.</p><button class="dialog-close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <div class="dialog-body">
+      <form id="agendaForm" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="agEmail">Correo electrónico</label><input id="agEmail" type="email" autocomplete="email" placeholder="el correo con el que te inscribiste"></div>
+          <div class="field"><label for="agMat">Matrícula docente o administrativa</label><input id="agMat" autocomplete="off"></div>
+        </div>
+        <div class="dialog-actions"><button class="button button-plum" type="submit" id="agSubmit">Ver mis cursos</button></div>
+      </form>
+      <div id="agendaResult"></div>
+      <p class="form-status" id="agStatus" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <!-- Descargar constancia: matrícula + código recibido por correo -->
+  <dialog id="redlDialog" aria-labelledby="redlTitle">
+    <div class="dialog-hero"><h3 id="redlTitle">Descargar mi constancia</h3><p>Usa tu matrícula y el código que te llegó por correo con tu comprobante.</p><button class="dialog-close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <div class="dialog-body">
+      <form id="redlForm" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="rMat">Clave administrativa / matrícula</label><input id="rMat" autocomplete="off"></div>
+          <div class="field"><label for="rCode">Código de descarga</label><input class="code-input" id="rCode" maxlength="10" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="A1B2C3D4"></div>
+        </div>
+        <div class="dialog-actions"><button class="button button-primary" type="submit" id="rSubmit">Descargar constancia</button></div>
+      </form>
+      <details style="margin-top:16px"><summary style="cursor:pointer;font-weight:750;color:var(--plum)">No encuentro mi código</summary>
+        <p class="hint">Te lo reenviamos al correo con el que registraste tu asistencia (revisa también spam).</p>
+        <div class="form-grid"><div class="field full"><label for="rMail">Correo registrado</label><input id="rMail" type="email" autocomplete="email"></div></div>
+        <div class="dialog-actions"><button class="button button-light" type="button" id="rResend">Reenviar mi código</button></div>
+      </details>
+      <p class="form-status" id="redlStatus" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <!-- Verificación pública de folios -->
+  <dialog id="verifyDialog" aria-labelledby="verifyTitle">
+    <div class="dialog-hero"><h3 id="verifyTitle">Verificar una constancia</h3><p>Escribe el folio impreso junto al QR de la constancia.</p><button class="dialog-close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <div class="dialog-body">
+      <form id="verifyForm" novalidate>
+        <div class="field"><label for="verifyFolio">Folio</label><input id="verifyFolio" maxlength="40" autocomplete="off" style="text-transform:uppercase" placeholder="JFSD27-XXXXXXXX"></div>
+        <div class="dialog-actions"><button class="button button-plum" type="submit">Verificar</button></div>
+      </form>
+      <div id="verifyResult" aria-live="polite" style="margin-top:16px"></div>
+    </div>
+  </dialog>
+
+  <iframe name="apps-script-response" title="Respuesta del servidor" hidden></iframe>
+  <form id="apiForm" target="apps-script-response" method="post" hidden></form>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script>
+    "use strict";
+    // URL de la implementación web de Apps Script (ver LEEME.md).
+    const API_URL = "https://script.google.com/macros/s/AKfycbzWQmpV3EXdjpdLjp23Q1KQHgOk83SHx1kvWEMT-J_AxWMysZswnDx0MdynM59mC1nDXw/exec";
+    const MIN_COURSES = 3;
+    const STATS_REFRESH_MS = 20000;
+    const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;   // cualquier correo electrónico
+    // Niveles del Teocalli sobre la imagen 3D (coordenadas de la imagen de 824 × 588).
+    const FLOOR_BANDS = { n0: [410, 110], n1: [337, 73], n2: [262, 75], n3: [192, 70], n4: [125, 67] };
+    const GRADS = [
+      "linear-gradient(135deg,#7425a5,#c41d65)", "linear-gradient(135deg,#c41d65,#f27b35)", "linear-gradient(135deg,#4a176d,#7425a5)",
+      "linear-gradient(135deg,#f27b35,#e2484f)", "linear-gradient(135deg,#5b1d7e,#f27b35)", "linear-gradient(135deg,#9a1f6a,#f6a93b)",
+      "linear-gradient(135deg,#2a1b4a,#7425a5)", "linear-gradient(135deg,#3a1656,#c41d65)", "linear-gradient(135deg,#7425a5,#f6c646)",
+      "linear-gradient(135deg,#145c40,#7425a5)", "linear-gradient(135deg,#c41d65,#7425a5)"
+    ];
+    const DAY_GRADS = ["linear-gradient(120deg,#7425a5,#c41d65)", "linear-gradient(120deg,#c41d65,#f27b35)", "linear-gradient(120deg,#4a176d,#7425a5)", "linear-gradient(120deg,#e2484f,#f6a93b)", "linear-gradient(120deg,#5b1d7e,#e2484f)"];
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const state = { catalog: null, stats: null, selected: new Set(), visible: 9, weekIndex: 0, weeks: [], level: "n1", f: { mode: "", type: "", nopc: "", week: "" }, certOpen: false, config: null, serverClosed: false };
+    const pending = new Map();
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => [...document.querySelectorAll(s)];
+    const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const apiReady = () => API_URL && !API_URL.includes("PEGA_AQUI");
+    const uid = () => (crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(16).slice(2)}`);
+    let courseIndex = new Map(), axisColor = new Map();
+    const PC_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>';
+
+    /* ---------- Utilidades ---------- */
+    function showToast(msg) {
+      const t = $("#toast");
+      t.hidden = true; t.textContent = msg; void t.offsetWidth; t.hidden = false;
+      clearTimeout(showToast.timer); showToast.timer = setTimeout(() => { t.hidden = true; }, 5200);
+    }
+    const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const dateObj = (iso) => new Date(`${iso}T12:00:00`);
+    const fmt = (iso, o) => new Intl.DateTimeFormat("es-MX", o).format(dateObj(iso));
+    const longDate = (iso) => fmt(iso, { day: "numeric", month: "long", year: "numeric" });
+    const shortDate = (iso) => fmt(iso, { weekday: "short", day: "numeric", month: "short" });
+    const hhmm = (t) => t.replace(/^0/, "");
+    const range = (m) => `${hhmm(m.start)} a ${hhmm(m.end)} h`;
+    const mins = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+    function mondayOf(iso) { const d = dateObj(iso); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return ymd(d); }
+    function displayType(c) { if (c.type === "Certificado") return "Certificado"; return Number(c.hours) === 3 ? "Taller" : "Curso"; }
+    function placeLabel(m) {
+      if (m.modality === "Virtual") return "Virtual · Zoom";
+      return `${m.room}${m.building ? ` · ${m.building}` : ""}`;
+    }
+    function roomButton(m) {
+      if (m.modality === "Virtual") return `<span>Virtual · Zoom</span>`;
+      if (m.building !== "Teocalli") return `<span>${esc(m.room)} · ${esc(m.building || "Sede por confirmar")}</span>`;
+      return `<button class="room-link" type="button" data-room="${esc(m.room)}" data-level="${esc(m.level)}" title="Ver en el mapa">${esc(m.room)} · Teocalli</button>`;
+    }
+    function modeTag(c) {
+      const cls = c.modality === "Presencial" ? "t-pres" : c.modality === "Virtual" ? "t-virt" : "t-online";
+      return `<span class="tag ${cls}">${esc(c.modality === "Online (plataforma)" ? "En línea (plataforma)" : c.modality)}</span>`;
+    }
+    function remaining(id) {
+      const c = courseIndex.get(id);
+      if (!c) return 0;
+      const s = state.stats?.byCourse?.[id];
+      return s && typeof s.disponibles === "number" ? Math.max(0, s.disponibles) : c.capacity;
+    }
+    function seatInfo(id) {
+      const n = remaining(id);
+      if (n === 0) return { n, cls: "full", text: "Cupo lleno" };
+      if (n <= 5) return { n, cls: "low", text: `Últimos ${n} lugar${n === 1 ? "" : "es"}` };
+      return { n, cls: "ok", text: `${n} lugares disponibles` };
+    }
+    const seatHtml = (id) => { const s = seatInfo(id); return `<span class="seat ${s.cls}" data-seat="${esc(id)}">${esc(s.text)}</span>`; };
+    const pcHtml = (c) => (c.requiresComputer ? `<span class="pc" title="Lleva tu equipo de cómputo personal">${PC_ICON}Lleva computadora</span>` : "");
+    function bulletsOf(text) {
+      if (Array.isArray(text)) return text;
+      return String(text || "").split(/(?<=\.)\s+(?=[A-ZÁÉÍÓÚÑ¿])|;\s*/).map((s) => s.trim()).filter(Boolean);
+    }
+
+    /* ---------- Inicialización ---------- */
+    function init() {
+      const c = state.catalog;
+      courseIndex = new Map(c.courses.map((x) => [x.id, x]));
+      const axes = [...new Set(c.courses.map((x) => x.axis).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
+      axes.forEach((a, i) => axisColor.set(a, GRADS[i % GRADS.length]));
+      $("#eventDates").textContent = `${longDate(c.event.startDate)} — ${longDate(c.event.endDate)}`;
+      $("#heroSeats").textContent = Number(c.event.totalSeats).toLocaleString("es-MX");
+      $("#axisFilter").innerHTML = `<option value="">Todos los temas</option>` + axes.map((a) => `<option>${esc(a)}</option>`).join("");
+      const facs = [...new Set(c.courses.map((x) => x.facilitator).filter((f) => f && !/plataforma/i.test(f)))].sort((a, b) => a.localeCompare(b, "es"));
+      $("#facilitatorFilter").innerHTML = `<option value="">Todos los facilitadores</option>` + facs.map((f) => `<option>${esc(f)}</option>`).join("");
+      $("#barDates").textContent = `${longDate(c.event.startDate)} — ${longDate(c.event.endDate)}`;
+      buildForm();
+      buildWeeks();
+      renderAgenda();
+      renderCourses();
+      renderMap();
+      renderFaqs();
+      updateSelection();
+      startCountdown();
+      startPhotos();
+      loadLiveStats();
+      loadConfig();
+      setInterval(() => { if (!document.hidden) loadLiveStats(); }, STATS_REFRESH_MS);
+      document.addEventListener("visibilitychange", () => { if (!document.hidden) loadLiveStats(); });
+      setupReveal();
+      applyRegistrationState();
+      setInterval(applyRegistrationState, 30000);
+      bindOther("#division", "#divisionOther");
+      handleUrlParams();
+    }
+
+    function setupReveal() {
+      const items = $$(".reveal:not(.is-in)");
+      if (!("IntersectionObserver" in window)) { items.forEach((el) => el.classList.add("is-in")); return; }
+      const io = new IntersectionObserver((en) => en.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { threshold: 0.1 });
+      items.forEach((el) => io.observe(el));
+    }
+
+    function startCountdown() {
+      const ev = state.catalog.event;
+      const start = new Date(`${ev.startDate}T09:00:00-06:00`), end = new Date(`${ev.endDate}T18:00:00-06:00`);
+      const box = $("#countdown");
+      const tick = () => {
+        const now = new Date();
+        if (now >= end) { box.innerHTML = `<p class="countdown-label">La jornada concluyó · genera aquí tus constancias</p>`; return false; }
+        if (now >= start) { box.innerHTML = `<p class="countdown-label">La jornada está en curso</p>`; return false; }
+        let s = Math.floor((start - now) / 1000);
+        const d = Math.floor(s / 86400); s %= 86400; const h = Math.floor(s / 3600); s %= 3600; const m = Math.floor(s / 60); s %= 60;
+        const u = (n, l) => `<div class="unit"><strong>${String(n).padStart(2, "0")}</strong><small>${l}</small></div>`;
+        box.innerHTML = `<p class="countdown-label">Faltan</p>${u(d, d === 1 ? "día" : "días")}${u(h, "horas")}${u(m, "min")}${u(s, "seg")}`;
+        return true;
+      };
+      if (tick()) setInterval(tick, 1000);
+    }
+
+    function startPhotos() {
+      const imgs = $$("#heroPhotos img");
+      $("#photoDots").innerHTML = imgs.map((_, i) => `<i class="${i === 0 ? "on" : ""}"></i>`).join("");
+      if (reduceMotion || imgs.length < 2) return;
+      let i = 0;
+      setInterval(() => {
+        if (document.hidden) return;
+        imgs[i].classList.remove("is-on");
+        i = (i + 1) % imgs.length;
+        imgs[i].classList.add("is-on");
+        $$("#photoDots i").forEach((d, k) => d.classList.toggle("on", k === i));
+      }, 6500);
+    }
+
+    /* ---------- Agenda semanal compacta ---------- */
+    function allMeetings() {
+      const out = [];
+      state.catalog.courses.forEach((c) => c.meetings.forEach((m, i) => out.push({ ...m, course: c, n: i + 1, total: c.meetings.length })));
+      return out;
+    }
+
+    function buildWeeks() {
+      const meets = allMeetings();
+      const mondays = [...new Set(meets.map((m) => mondayOf(m.date)))].sort();
+      state.weeks = mondays.map((mon) => {
+        const days = [...new Set(meets.filter((m) => mondayOf(m.date) === mon).map((m) => m.date))].sort();
+        return { mon, days };
+      });
+      const today = ymd(new Date());
+      const cur = state.weeks.findIndex((w) => w.days[w.days.length - 1] >= today);
+      state.weekIndex = cur >= 0 ? cur : 0;
+      const label = (w) => { const a = w.days[0], b = w.days[w.days.length - 1]; return a === b ? fmt(a, { day: "numeric", month: "short" }) : `${fmt(a, { day: "numeric" })}–${fmt(b, { day: "numeric", month: "short" })}`; };
+      $("#weekTabs").innerHTML = state.weeks.map((w, i) => `<button class="chip" type="button" data-week="${i}" aria-pressed="${i === state.weekIndex}">Semana ${i + 1}<small>${esc(label(w))}</small></button>`).join("");
+      $("#weekQuick").innerHTML = `<span class="quick-label">Semana</span>` + state.weeks.map((w, i) => `<button class="qchip" type="button" data-f="week" data-v="${i}" aria-pressed="false">Semana ${i + 1}</button>`).join("");
+    }
+
+    function renderAgenda(dir = 0) {
+      const w = state.weeks[state.weekIndex];
+      const grid = $("#weekGrid");
+      if (!w) { grid.innerHTML = `<div class="empty-note">La agenda no está disponible.</div>`; return; }
+      $$("#weekTabs .chip").forEach((c) => c.setAttribute("aria-pressed", String(Number(c.dataset.week) === state.weekIndex)));
+      const meets = allMeetings();
+      const today = ymd(new Date());
+      let total = 0;
+      grid.style.setProperty("--days", w.days.length);
+      grid.innerHTML = w.days.map((iso, k) => {
+        const items = meets.filter((m) => m.date === iso).sort((a, b) => a.start.localeCompare(b.start) || a.course.title.localeCompare(b.course.title, "es"));
+        total += items.length;
+        const body = items.map((m) => {
+          const c = m.course, mine = state.selected.has(c.id), s = seatInfo(c.id), full = s.n === 0 && !mine;
+          return `<article class="slot ${m.modality === "Virtual" ? "is-virtual" : "is-presencial"} ${mine ? "is-mine" : ""}">
+            <span class="slot-time">${esc(range(m))}${m.total > 1 ? `<span class="multi">Sesión ${m.n} de ${m.total}</span>` : ""}</span>
+            <button class="slot-title" type="button" data-detail="${esc(c.id)}">${esc(c.title)}</button>
+            <span class="slot-place">${roomButton(m)}</span>
+            <div class="slot-foot">${seatHtml(c.id)}${pcHtml(c)}<button class="add-btn" type="button" data-toggle="${esc(c.id)}" aria-pressed="${mine}" ${full ? "disabled" : ""}>${mine ? "Inscrito ✓" : full ? "Lleno" : "Inscribirme"}</button></div>
+          </article>`;
+        }).join("");
+        return `<section class="day ${iso === today ? "is-today" : ""}" style="--dg:${DAY_GRADS[k % DAY_GRADS.length]}" aria-label="${esc(fmt(iso, { weekday: "long", day: "numeric", month: "long" }))}">
+          <div class="day-head"><small>${esc(fmt(iso, { weekday: "long" }))}</small><strong>${dateObj(iso).getDate()} de ${esc(fmt(iso, { month: "long" }))}</strong></div><div class="day-body">${body}</div></section>`;
+      }).join("");
+      if (dir && !reduceMotion) { grid.classList.remove("swap"); grid.style.setProperty("--dir", `${dir * 30}px`); void grid.offsetWidth; grid.classList.add("swap"); }
+      $("#agendaCount").textContent = `${total} ${total === 1 ? "sesión" : "sesiones"} esta semana`;
+      const ev = (state.catalog.specialEvents || []).filter((e) => w.days.includes(e.date) || mondayOf(e.date) === w.mon);
+      $("#specialEvents").innerHTML = ev.map((e) => `<div class="event-callout"><span aria-hidden="true">★</span><span><strong>${esc(e.title)}</strong> · ${esc(fmt(e.date, { weekday: "long", day: "numeric", month: "long" }))}${e.time ? ` · ${esc(hhmm(e.time[0]))} h` : ""} · ${esc(e.room || "Teocalli")}</span></div>`).join("");
+    }
+
+    /* ---------- Oferta ---------- */
+    function filtered() {
+      const q = $("#courseSearch").value.trim().toLocaleLowerCase("es-MX");
+      const axis = $("#axisFilter").value, fac = $("#facilitatorFilter").value, f = state.f;
+      return state.catalog.courses.filter((c) => {
+        const text = [c.title, c.axis, c.facilitator, c.pitch, c.objective].join(" ").toLocaleLowerCase("es-MX");
+        const wk = f.week === "" ? true : c.meetings.some((m) => mondayOf(m.date) === state.weeks[Number(f.week)]?.mon);
+        return (!axis || c.axis === axis) && (!fac || c.facilitator === fac) && (!f.mode || c.modality === f.mode) &&
+          (!f.type || displayType(c) === f.type) && (!f.nopc || !c.requiresComputer) && wk && (!q || text.includes(q)) &&
+          (!state.roomFilter || c.meetings.some((m) => m.room === state.roomFilter));
+      });
+    }
+    const filtersActive = () => Boolean(state.roomFilter || $("#courseSearch").value.trim() || $("#axisFilter").value || $("#facilitatorFilter").value || Object.values(state.f).some((v) => v !== ""));
+
+    function renderCourses() {
+      const list = filtered();
+      const vis = list.slice(0, state.visible);
+      $("#courseGrid").innerHTML = vis.length ? vis.map((c, i) => {
+        const mine = state.selected.has(c.id), s = seatInfo(c.id), full = s.n === 0 && !mine;
+        const meets = c.meetings.length ? `<ul class="meetings">${c.meetings.map((m) => `<li><b>${esc(shortDate(m.date))} · ${esc(range(m))}</b><span>${roomButton(m)}</span></li>`).join("")}</ul>` : `<ul class="meetings"><li><b>Autogestivo</b><span>Plataforma UVP Online</span></li></ul>`;
+        return `<article class="course-card glare" data-tilt style="--i:${i % 9};--g:${axisColor.get(c.axis) || GRADS[0]}">
+          <div class="course-band"><span class="axis">${esc(c.axis || "")}</span><h3><button type="button" data-detail="${esc(c.id)}">${esc(c.title)}</button></h3></div>
+          <div class="course-body">
+            <div class="course-tags">${modeTag(c)}${c.hours ? `<span class="duration"><b>${esc(c.hours)}</b> ${Number(c.hours) === 1 ? "hora" : "horas"}</span>` : ""}${seatHtml(c.id)}${pcHtml(c)}</div>
+            ${c.facilitator ? `<p class="course-fac"><strong>Facilita:</strong> ${esc(c.facilitator)}</p>` : ""}
+            <p class="course-pitch">${esc(c.pitch || c.objective || "")}</p>
+            ${meets}
+            ${c.meetings.length > 1 ? `<p class="hint" style="margin:0">Curso de ${c.meetings.length} sesiones: una sola inscripción, asiste a todas.</p>` : ""}
+            <div class="course-actions"><button class="enroll" type="button" data-toggle="${esc(c.id)}" aria-pressed="${mine}" ${full ? "disabled" : ""}>${mine ? "Inscrito ✓ (quitar)" : full ? "Cupo lleno" : "Inscribirme a este curso"}</button><button class="detail-btn" type="button" data-detail="${esc(c.id)}">Ficha</button></div>
+          </div></article>`;
+      }).join("") : `<div class="empty-note">No hay cursos con esos filtros. Prueba con otra búsqueda.</div>`;
+      $("#catalogCount").innerHTML = filtersActive() ? `${list.length} ${list.length === 1 ? "curso coincide" : "cursos coinciden"}${state.roomFilter ? ` · en ${esc(state.roomFilter)}` : ""} <button type="button" id="clearFilters">Limpiar filtros</button>` : `${list.length} cursos en la jornada`;
+      $("#loadMore").hidden = vis.length >= list.length;
+    }
+
+    function refreshSeatViews() {
+      renderAgenda();
+      $$("#courseGrid [data-toggle]").forEach((b) => {
+        const id = b.dataset.toggle, mine = state.selected.has(id), s = seatInfo(id), full = s.n === 0 && !mine;
+        b.setAttribute("aria-pressed", String(mine)); b.disabled = full;
+        b.textContent = mine ? "Inscrito ✓ (quitar)" : full ? "Cupo lleno" : "Inscribirme a este curso";
+      });
+      $$("[data-seat]").forEach((el) => { const s = seatInfo(el.dataset.seat); el.className = `seat ${s.cls}`; el.textContent = s.text; });
+    }
+
+    /* ---------- Ficha del curso (ventana emergente) ---------- */
+    function openCourse(id) {
+      const c = courseIndex.get(id);
+      if (!c) return;
+      $("#courseHero").style.setProperty("--g", axisColor.get(c.axis) || GRADS[0]);
+      $("#courseAxis").textContent = c.axis || "";
+      $("#courseTitle").textContent = c.title;
+      $("#courseFac").textContent = c.facilitator ? `Facilita: ${c.facilitator}` : "";
+      const mine = state.selected.has(c.id), s = seatInfo(c.id), full = s.n === 0 && !mine;
+      const sec = (t, arr) => arr && arr.length ? `<div class="detail-section"><h4>${t}</h4><ul class="bullets">${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : "";
+      $("#courseBody").innerHTML = `<div class="course-tags">${modeTag(c)}<span class="duration"><b>${esc(c.hours || "—")}</b> horas · ${esc(displayType(c))}</span>${seatHtml(c.id)}${pcHtml(c)}</div>
+        <div class="detail-section"><h4>Fechas y lugar</h4><ul class="bullets">${c.meetings.length ? c.meetings.map((m) => `<li><strong>${esc(fmt(m.date, { weekday: "long", day: "numeric", month: "long" }))}</strong>, de ${esc(range(m))} · ${roomButton(m)}</li>`).join("") : "<li>Autogestivo en la plataforma UVP Online</li>"}</ul>${c.meetings.length > 1 ? `<p class="hint">Una sola inscripción con un solo cupo: asiste a todas las sesiones.</p>` : ""}</div>
+        ${sec("Objetivo", bulletsOf(c.objective))}${sec("Temas", c.content)}${sec("Acreditación", c.accreditation)}${sec("Observaciones", c.notes)}
+        ${c.requiresComputer ? `<div class="room-note"><strong>Requisito:</strong> lleva tu equipo de cómputo personal.</div>` : ""}
+        <div class="dialog-actions"><button class="button button-light" type="button" data-close>Cerrar</button><button class="button button-primary" type="button" data-toggle="${esc(c.id)}" aria-pressed="${mine}" ${full ? "disabled" : ""}>${mine ? "Quitar de mi selección" : full ? "Cupo lleno" : "Inscribirme a este curso"}</button></div>`;
+      $("#courseBody [data-close]").addEventListener("click", () => $("#courseDialog").close());
+      if (!$("#courseDialog").open) $("#courseDialog").showModal();
+    }
+
+    /* ---------- Mapa Teocalli ---------- */
+    function renderMap() {
+      const levels = state.catalog.teocalli;
+      $("#mapOverlay").innerHTML = `<defs><linearGradient id="floorGlow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="rgba(246,198,70,.55)"/><stop offset=".5" stop-color="rgba(242,123,53,.42)"/><stop offset="1" stop-color="rgba(196,29,101,.5)"/></linearGradient></defs>` +
+        levels.map((l) => { const [y, h] = FLOOR_BANDS[l.id]; return `<g class="floor" data-level="${l.id}" tabindex="0" role="button" aria-label="${esc(`${l.name}, ${l.sub}`)}"><rect x="100" y="${y}" width="605" height="${h}" rx="8"/><text x="120" y="${y + h / 2 + 8}">${esc(l.name)}</text></g>`; }).join("");
+      $("#levelButtons").innerHTML = [...levels].reverse().map((l) => `<button type="button" data-level="${l.id}" aria-pressed="false">${esc(l.name)}<small>${esc(l.sub.replace(" · Elevador", ""))}</small></button>`).join("");
+      selectLevel(state.level);
+    }
+
+    function selectLevel(id, highlight = "") {
+      state.level = id;
+      $$("#mapOverlay .floor").forEach((g) => g.classList.toggle("is-active", g.dataset.level === id));
+      $$("#levelButtons button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.level === id)));
+      const l = state.catalog.teocalli.find((x) => x.id === id);
+      // Solo aulas y espacios físicos de cada nivel (sin nombres de cursos)
+      const spaces = l.spaces.map((sp) => `<li class="space ${sp === highlight ? "is-hit" : ""}" data-space="${esc(sp)}"><span class="space-name">${esc(sp)}</span>${id === "n0" ? `<div class="none">Acceso por elevador</div>` : ""}</li>`).join("");
+      const panel = $("#levelPanel");
+      panel.innerHTML = `<span class="kicker">${esc(l.sub)}</span><h3>${esc(l.name)}</h3><p>${id === "n0" ? "Planta baja con estacionamiento y elevador a todos los pisos." : "Aulas y espacios disponibles en este nivel."}</p><ul class="space-list">${spaces}</ul>${id === "n0" ? "" : `<div class="room-note">Algunas sesiones se imparten en salas de cómputo del edificio Kukulcán; el lugar exacto aparece en la ficha de cada curso.</div>`}`;
+      if (!reduceMotion) { panel.classList.remove("swap"); void panel.offsetWidth; panel.classList.add("swap"); }
+      if (highlight) setTimeout(() => panel.querySelector(".is-hit")?.scrollIntoView({ behavior: "smooth", block: "nearest" }), 450);
+    }
+
+    function goToRoom(room, level) {
+      if ($("#courseDialog").open) $("#courseDialog").close();
+      if (!level) { showToast("Ese espacio no está en el edificio Teocalli."); return; }
+      $("#teocalli").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
+      setTimeout(() => selectLevel(level, room), reduceMotion ? 0 : 500);
+    }
+
+    function renderFaqs() {
+      const body = (f) => String(f.answer || "").split(/\n/).filter(Boolean).map((l) => `<p>${esc(l).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</p>`).join("") +
+        (f.link && /^https:\/\//.test(f.link.url) ? `<a class="button button-primary button-sm faq-link" href="${esc(f.link.url)}" target="_blank" rel="noopener">${esc(f.link.label)} ↗</a>` : "");
+      $("#faqList").innerHTML = state.catalog.faqs.map((f, i) => `<details class="reveal" style="--d:${i % 4}"><summary>${esc(f.question)}</summary>${body(f)}</details>`).join("");
+    }
+
+    /* ---------- Selección sincronizada ---------- */
+    function conflictWith(id) {
+      const c = courseIndex.get(id);
+      for (const other of state.selected) {
+        if (other === id) continue;
+        const o = courseIndex.get(other);
+        for (const a of c.meetings) for (const b of o.meetings) {
+          if (a.date === b.date && mins(a.start) < mins(b.end) && mins(b.start) < mins(a.end)) return o;
+        }
+      }
+      return null;
+    }
+
+    function toggleCourse(id, on) {
+      if (on) {
+        if (registrationClosed()) { showToast("Las inscripciones cerraron el 11 de diciembre a las 23:59 h."); return false; }
+        if (remaining(id) === 0) { showToast("Ese curso ya no tiene lugares disponibles."); return false; }
+        const clash = conflictWith(id);
+        if (clash) { showToast(`Se traslapa con «${clash.title}», que ya elegiste.`); return false; }
+        state.selected.add(id);
+        showToast(`Agregado: ${courseIndex.get(id).title}`);
+      } else state.selected.delete(id);
+      updateSelection();
+      refreshSeatViews();
+      if ($("#courseDialog").open) openCourse(id);
+      return true;
+    }
+
+    function updateSelection() {
+      const ids = [...state.selected];
+      $("#selectionCount").textContent = `${ids.length} ${ids.length === 1 ? "curso seleccionado" : "cursos seleccionados"}`;
+      $("#selectionHint").textContent = ids.length >= MIN_COURSES ? "Ya cumples el mínimo. Continúa con tus datos." : `Te ${MIN_COURSES - ids.length === 1 ? "falta 1 curso" : `faltan ${MIN_COURSES - ids.length} cursos`} para el mínimo de tres.`;
+      $$("#selectionMeter i").forEach((el, i) => el.classList.toggle("on", i < ids.length));
+      updateStrip();
+      $("#selectedList").innerHTML = ids.length ? ids.map((id) => {
+        const c = courseIndex.get(id);
+        const when = c.meetings.map((m) => `${shortDate(m.date)} ${hhmm(m.start)}`).join(" · ") || "Autogestivo";
+        return `<div class="selected-row"><div><strong>${esc(c.title)}</strong><span>${esc(when)} · ${esc(c.modality)}</span></div><button class="remove-selection" type="button" data-remove="${esc(id)}">Quitar</button></div>`;
+      }).join("") : `<span class="hint">Aún no eliges cursos. Agrégalos desde la agenda o la oferta académica.</span>`;
+    }
+    let regVisible = false;
+    function updateStrip() { $("#selectionStrip").classList.toggle("is-away", state.selected.size === 0 || regVisible); }
+
+    /* ---------- Formulario ---------- */
+    function seg(container, name, values, labelFn = (v) => v) {
+      $(container).innerHTML = values.map((v) => `<label><input type="radio" name="${name}" value="${esc(v)}"><span>${esc(labelFn(v))}</span></label>`).join("");
+    }
+    function buildForm() {
+      const o = state.catalog.options;
+      seg("#campus", "campus", o.campuses);
+      $("#division").innerHTML = `<option value="">Selecciona tu división</option>` + o.divisions.map((d) => `<option>${esc(d)}</option>`).join("");
+      seg("#personType", "personType", o.personTypes);
+      seg("#experience", "experience", o.experience);
+      seg("#postgradLevel", "postgradLevel", o.postgraduateLevels);
+      $("#academicLevels").innerHTML = o.academicLevels.map((l) => `<label class="check"><input type="checkbox" name="academicLevel" value="${esc(l)}"><span>${esc(l)}</span></label>`).join("");
+      $("#undergrad").innerHTML = o.undergraduatePrograms.map((p) => `<label class="check"><input type="checkbox" value="${esc(p)}"><span>${esc(p)}</span></label>`).join("");
+    }
+    /* «Otro» abre un recuadro de texto libre para especificar la respuesta. */
+    function bindOther(selectSel, inputSel) {
+      const sel = $(selectSel), inp = $(inputSel);
+      const sync = () => { const on = sel.value === "Otro"; inp.hidden = !on; if (on) inp.focus({ preventScroll: true }); else inp.value = ""; };
+      sel.addEventListener("change", sync);
+    }
+    const divisionValue = () => ($("#division").value === "Otro" && $("#divisionOther").value.trim() ? `Otro: ${$("#divisionOther").value.trim()}` : $("#division").value);
+    const radio = (name) => document.querySelector(`input[name="${name}"]:checked`)?.value || "";
+    const levels = () => $$('input[name="academicLevel"]:checked').map((i) => i.value);
+
+    function updateLevels(changed) {
+      const boxes = $$('input[name="academicLevel"]');
+      if (changed?.value === "No imparto clase" && changed.checked) boxes.forEach((b) => { if (b !== changed) b.checked = false; });
+      else if (changed?.checked) boxes.forEach((b) => { if (b.value === "No imparto clase") b.checked = false; });
+      const l = levels();
+      $("#undergradField").hidden = !l.includes("Licenciatura");
+      $("#postgradField").hidden = !l.includes("Posgrado");
+      updatePostgrad();
+    }
+    function updatePostgrad() {
+      const o = state.catalog.options, lvl = radio("postgradLevel");
+      let list = [];
+      if (lvl === "Maestría") list = o.masters; else if (lvl === "Doctorado") list = o.doctorates; else if (lvl) list = [...o.masters, ...o.doctorates];
+      const cur = new Set($$("#postgrad input:checked").map((i) => i.value));
+      $("#postgrad").innerHTML = list.map((p) => `<label class="check"><input type="checkbox" value="${esc(p)}" ${cur.has(p) ? "checked" : ""}><span>${esc(p)}</span></label>`).join("");
+      $("#postgrad").hidden = !list.length;
+    }
+
+    function setFormStatus(msg, kind = "") { const s = $("#formStatus"); s.textContent = msg; s.className = `form-status ${kind}`; }
+    function invalid(el, msg) {
+      el.setAttribute("aria-invalid", "true");
+      el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+      el.focus?.({ preventScroll: true });
+      setFormStatus(msg, "error");
+      return false;
+    }
+    function validate() {
+      $$("#registrationForm [aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
+      if ($("#fullName").value.trim().split(/\s+/).length < 2) return invalid($("#fullName"), "Escribe tu nombre completo (nombre y apellidos).");
+      if (!EMAIL_RE.test($("#email").value.trim())) return invalid($("#email"), "Escribe un correo electrónico válido (por ejemplo, nombre@dominio.com).");
+      if (!radio("campus")) return invalid($("#campus"), "Elige tu plantel.");
+      if (!$("#division").value) return invalid($("#division"), "Elige tu división.");
+      if ($("#division").value === "Otro" && !$("#divisionOther").value.trim()) return invalid($("#divisionOther"), "Escribe tu división, área o departamento.");
+      if (!radio("personType")) return invalid($("#personType"), "Indica cómo te identificas.");
+      if (!levels().length) return invalid($("#academicLevels"), "Elige al menos un nivel, o «No imparto clase».");
+      if (levels().includes("Posgrado") && !radio("postgradLevel")) return invalid($("#postgradLevel"), "Indica si impartes en maestría, doctorado o ambos.");
+      if (!radio("experience")) return invalid($("#experience"), "Elige tus años de trabajo en UVP.");
+      if (!$("#matricula").value.trim()) return invalid($("#matricula"), "Escribe tu matrícula docente o administrativa.");
+      if (state.selected.size < MIN_COURSES) return invalid($("#selectedList"), `Elige al menos ${MIN_COURSES} cursos antes de confirmar.`);
+      if (!$("#privacyConsent").checked) return invalid($("#privacyConsent"), "Acepta el aviso de uso de datos para continuar.");
+      return true;
+    }
+
+    /* Cierre automático: el 11 de diciembre a las 23:59 h nadie puede inscribirse, aunque haya lugares. El servidor lo vuelve a comprobar. */
+    function registrationClosed() {
+      const t = state.catalog?.event?.registrationClose;
+      return state.serverClosed === true || Boolean(t && Date.now() > new Date(t).getTime());
+    }
+    function applyRegistrationState() {
+      const closed = registrationClosed();
+      $("#regClosed").hidden = !closed;
+      $("#registrationForm").hidden = closed || !$("#regSuccess").hidden;
+      const cb = $("#closeBadge");
+      cb.classList.toggle("is-closed", closed);
+      $("#closeBadgeText").textContent = closed ? "Inscripciones cerradas" : `Inscripciones hasta el ${new Intl.DateTimeFormat("es-MX", { day: "numeric", month: "long", timeZone: "America/Mexico_City" }).format(new Date(state.catalog.event.registrationClose))} · 23:59 h`;
+      $$("[data-toggle]").forEach((b) => { if (closed) b.disabled = true; });
+      if (closed) { state.selected.clear(); $("#selectionStrip").classList.add("is-away"); }
+    }
+
+    function submitRegistration(e) {
+      e.preventDefault();
+      if (registrationClosed()) { applyRegistrationState(); showToast("Las inscripciones ya cerraron."); return; }
+      if (!validate()) return;
+      if (!apiReady()) { setFormStatus("El formulario aún no está conectado.", "error"); return; }
+      setFormStatus("");
+      $("#noticeDialog").showModal();
+    }
+
+    function confirmRegistration() {
+      $("#noticeDialog").close();
+      const programs = [...$$("#undergrad input:checked"), ...$$("#postgrad input:checked")].map((i) => i.value);
+      const payload = {
+        requestId: uid(), fullName: $("#fullName").value.trim(), email: $("#email").value.trim(), matricula: $("#matricula").value.trim(),
+        campus: radio("campus"), division: divisionValue(), personType: radio("personType"), academicLevel: levels().join(" | "),
+        postgraduateLevel: radio("postgradLevel") || "No aplica", programs, experience: radio("experience"),
+        courses: [...state.selected], website: $("#website").value, privacyConsent: $("#privacyConsent").checked
+      };
+      const btn = $("#submitButton");
+      btn.disabled = true; btn.firstElementChild.textContent = "Enviando inscripción…";
+      setFormStatus("Enviando tu inscripción de forma segura…", "pending");
+      sendToScript(payload, 40000, (r) => {
+        btn.disabled = false; btn.firstElementChild.textContent = "Confirmar mi inscripción";
+        if (r.stats) applyStats(r.stats);
+        if (r.ok) { showSuccess(payload.courses, r.message); state.selected.clear(); updateSelection(); refreshSeatViews(); }
+        else { (r.full || []).forEach((id) => state.selected.delete(id)); updateSelection(); refreshSeatViews(); setFormStatus(r.message || "No fue posible guardar la inscripción.", "error"); }
+      }, () => {
+        btn.disabled = false; btn.firstElementChild.textContent = "Reintentar inscripción";
+        setFormStatus("No recibimos confirmación del servidor. Revisa tu conexión y vuelve a intentarlo: si ya se había guardado, no se duplicará.", "error");
+        loadLiveStats();
+      });
+    }
+
+    /* ---------- Calendario (.ics y Google Calendar) ---------- */
+    const utc = (date, time) => new Date(`${date}T${time}:00-06:00`).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    function gcalLink(c, m) {
+      const p = new URLSearchParams({ action: "TEMPLATE", text: `${c.title} · Jornada UVP`, dates: `${utc(m.date, m.start)}/${utc(m.date, m.end)}`, location: placeLabel(m), details: "Jornada de Formación y Superación Docente UVP. La liga de Zoom llega a tu correo institucional." });
+      return `https://calendar.google.com/calendar/render?${p}`;
+    }
+    function downloadIcs(ids) {
+      const esc2 = (s) => String(s).replace(/[\\;,]/g, (x) => "\\" + x).replace(/\n/g, "\\n");
+      const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+      const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//UVP//Jornada//ES", "CALSCALE:GREGORIAN"];
+      ids.forEach((id) => { const c = courseIndex.get(id); c.meetings.forEach((m, i) => lines.push("BEGIN:VEVENT", `UID:${id}-${m.date}-${i}@jornada.uvp.mx`, `DTSTAMP:${stamp}`, `DTSTART:${utc(m.date, m.start)}`, `DTEND:${utc(m.date, m.end)}`, `SUMMARY:${esc2(c.title)}`, `LOCATION:${esc2(placeLabel(m))}`, "DESCRIPTION:Jornada de Formación y Superación Docente UVP", "BEGIN:VALARM", "TRIGGER:-PT30M", "ACTION:DISPLAY", "DESCRIPTION:Recordatorio", "END:VALARM", "END:VEVENT")); });
+      lines.push("END:VCALENDAR");
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/calendar" })), download: "jornada-uvp.ics" });
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+    function calendarList(ids) {
+      return `<ul class="cal-list">${ids.map((id) => { const c = courseIndex.get(id); return c.meetings.map((m) => `<li><span><strong>${esc(c.title)}</strong><br>${esc(shortDate(m.date))} · ${esc(range(m))} · ${esc(placeLabel(m))}</span><a href="${esc(gcalLink(c, m))}" target="_blank" rel="noopener">Google Calendar ↗</a></li>`).join(""); }).join("")}</ul>`;
+    }
+
+    function showSuccess(ids, message) {
+      $("#registrationForm").hidden = true;
+      const box = $("#regSuccess");
+      box.hidden = false;
+      box.innerHTML = `<div class="success-panel"><div class="check-circle"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3>Inscripción confirmada</h3><p>${esc(message)}</p>${calendarList(ids)}
+        <div class="dialog-actions" style="justify-content:center"><button class="button button-plum" type="button" id="icsBtn">Agregar todo a mi calendario (.ics)</button><button class="button button-light" type="button" id="againBtn">Modificar mi inscripción</button></div></div>`;
+      $("#icsBtn").addEventListener("click", () => downloadIcs(ids));
+      $("#againBtn").addEventListener("click", () => { ids.forEach((id) => state.selected.add(id)); updateSelection(); refreshSeatViews(); box.hidden = true; $("#registrationForm").hidden = false; setFormStatus("Ajusta tus cursos y vuelve a confirmar: se actualizará tu misma inscripción.", "pending"); });
+      $("#regCard").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    }
+
+    /* ---------- Comunicación con Apps Script ---------- */
+    function sendToScript(payload, timeoutMs, onResult, onTimeout) {
+      payload.origin = location.origin;
+      const timer = setTimeout(() => { pending.delete(payload.requestId); onTimeout(); }, timeoutMs);
+      pending.set(payload.requestId, { onResult, timer });
+      const form = $("#apiForm");
+      const input = Object.assign(document.createElement("input"), { type: "hidden", name: "payload", value: JSON.stringify(payload) });
+      form.replaceChildren(input); form.action = API_URL; form.submit();
+    }
+    window.addEventListener("message", (event) => {
+      const host = (() => { try { return new URL(event.origin).hostname; } catch { return ""; } })();
+      if (!(host === "script.google.com" || host.endsWith(".googleusercontent.com"))) return;
+      const r = event.data;
+      if (!r || !r.requestId || !/^uvp-(registration|constancia|agenda)-result$/.test(r.type || "")) return;
+      const item = pending.get(r.requestId);
+      if (!item) return;
+      clearTimeout(item.timer); pending.delete(r.requestId); item.onResult(r);
+    });
+    function jsonp(params, onData, onError) {
+      const cb = `uvpCb_${Date.now()}_${Math.floor(Math.random() * 1e5)}`;
+      const s = document.createElement("script");
+      const t = setTimeout(() => { clean(); onError(); }, 15000);
+      function clean() { delete window[cb]; s.remove(); clearTimeout(t); }
+      window[cb] = (d) => { clean(); onData(d); };
+      s.onerror = () => { clean(); onError(); };
+      s.src = `${API_URL}?${new URLSearchParams({ ...params, callback: cb, t: Date.now() })}`;
+      document.body.appendChild(s);
+    }
+
+    function animateNumber(el, to) {
+      const from = Number(el.dataset.value || 0);
+      el.dataset.value = to;
+      if (from && from !== to) { el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump"); }
+      if (reduceMotion || from === to) { el.textContent = to.toLocaleString("es-MX"); return; }
+      const t0 = performance.now(), dur = from ? 700 : 1400;
+      const step = (t) => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 4); el.textContent = Math.round(from + (to - from) * e).toLocaleString("es-MX"); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    }
+    function applyStats(r) {
+      if (state.stats?.actualizado && r.actualizado && r.actualizado < state.stats.actualizado) return;   // una respuesta atrasada no pisa la cifra más reciente
+      state.stats = r;
+      const total = Number(r.totalInscritos || 0), seats = Number(r.cuposDisponibles || 0), cap = Number(r.cuposProgramados || 0) || 1;
+      ["#registeredCount", "#heroInscritos"].forEach((s) => animateNumber($(s), total));
+      ["#seatsAvailable", "#heroSeats"].forEach((s) => animateNumber($(s), seats));
+      $("#heroMeter").style.setProperty("--w", `${Math.round(((cap - seats) / cap) * 100)}%`);
+      $("#heroFoot").textContent = `${Math.round(((cap - seats) / cap) * 100)}% de los ${cap.toLocaleString("es-MX")} lugares ya están ocupados.`;
+      $("#connectionState").textContent = "Actualizado en vivo"; $("#connectionState").classList.add("is-on"); $("#seatsCaption").classList.add("is-on");
+      refreshSeatViews();
+    }
+    function loadLiveStats() {
+      if (!apiReady()) return;
+      jsonp({ action: "stats" }, (r) => { if (r && r.ok && r.byCourse) applyStats(r); else $("#connectionState").textContent = "Contador en actualización"; },
+        () => { $("#connectionState").textContent = "Reintentando conexión…"; $("#connectionState").classList.remove("is-on"); });
+    }
+    function loadConfig() {
+      if (!apiReady()) return;
+      jsonp({ action: "config" }, (r) => {
+        if (!r || !r.ok) return;
+        state.config = r;
+        state.certOpen = Boolean(r.constancias);
+        if (r.inscripciones === false) state.serverClosed = true;
+        if (r.descargaDesde) $("#dlDate").textContent = new Intl.DateTimeFormat("es-MX", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Mexico_City" }).format(new Date(r.descargaDesde));
+        ["#constancias", "#navCert", "#footerVerifyWrap"].forEach((s) => { $(s).hidden = !state.certOpen; });
+        if (state.certOpen) setupReveal();
+        applyRegistrationState();
+      }, () => {});
+    }
+
+    /* ---------- Mi agenda ---------- */
+    function agendaRequest(reenviar) {
+      const email = $("#agEmail").value.trim(), mat = $("#agMat").value.trim();
+      const st = $("#agStatus");
+      if (!EMAIL_RE.test(email) || !mat) { st.textContent = "Escribe tu correo electrónico y tu matrícula."; st.className = "form-status error"; return; }
+      st.textContent = reenviar ? "Reenviando tu agenda…" : "Buscando tu inscripción…"; st.className = "form-status pending";
+      sendToScript({ kind: "miAgenda", requestId: uid(), email, matricula: mat, reenviar }, 30000, (r) => {
+        if (!r.ok) { st.textContent = r.message; st.className = "form-status error"; return; }
+        st.textContent = r.reenviado ? "Listo: te enviamos tu agenda con las ligas de Zoom a tu correo." : ""; st.className = "form-status success";
+        const ids = r.cursos.filter((id) => courseIndex.has(id));
+        const overlaps = [];
+        ids.forEach((a, i) => ids.slice(i + 1).forEach((b) => { courseIndex.get(a).meetings.forEach((x) => courseIndex.get(b).meetings.forEach((y) => { if (x.date === y.date && mins(x.start) < mins(y.end) && mins(y.start) < mins(x.end)) overlaps.push(`${courseIndex.get(a).title} / ${courseIndex.get(b).title}`); })); }));
+        $("#agendaResult").innerHTML = `<p style="margin:16px 0 0"><strong>${esc(r.nombre)}</strong>, tienes ${ids.length} ${ids.length === 1 ? "curso" : "cursos"}.</p>
+          ${overlaps.length ? `<div class="verify-bad" style="margin-top:10px">Traslapes detectados: ${esc(overlaps.join("; "))}. Escribe a coordinación.</div>` : `<div class="verify-ok" style="margin-top:10px;padding:10px 14px">Sin traslapes de horario.</div>`}
+          <ul class="agenda-list">${ids.map((id) => { const c = courseIndex.get(id); return `<li><strong>${esc(c.title)}</strong>${c.meetings.map((m) => `<span>${esc(fmt(m.date, { weekday: "long", day: "numeric", month: "long" }))} · ${esc(range(m))} · ${esc(placeLabel(m))}</span>`).join("")}</li>`; }).join("")}</ul>
+          <div class="dialog-actions"><button class="button button-light" type="button" id="agIcs">Agregar a mi calendario</button><button class="button button-primary" type="button" id="agResend">Reenviar a mi correo (con ligas de Zoom)</button></div>`;
+        $("#agIcs").addEventListener("click", () => downloadIcs(ids));
+        $("#agResend").addEventListener("click", () => agendaRequest(true));
+      }, () => { st.textContent = "No recibimos respuesta. Intenta de nuevo."; st.className = "form-status error"; });
+    }
+
+/* ---------- Formulario de asistencia y constancias ---------- */
+    const LIKERT5 = ["Totalmente de acuerdo", "De acuerdo", "Ni de acuerdo ni en desacuerdo", "En desacuerdo", "Totalmente en desacuerdo"];
+    const SCALES = [
+      { name: "r1", label: "¿Cuál consideras que es tu nivel de aprendizaje alcanzado?", ends: ["1 = Muy bajo", "5 = Muy alto"] },
+      { name: "r2", label: "Expertiz del facilitador", ends: ["1 = Muy bajo", "5 = Excelente"] },
+      { name: "r3", label: "Aplicabilidad en tu práctica educativa", ends: ["1 = Nada aplicable", "5 = Totalmente aplicable"] }
+    ];
+    const LIKERTS = [{ name: "r4", label: "El tutor proporcionó comentarios útiles" }, { name: "r5", label: "El curso cumplió con mis expectativas" }];
+    let divisionOther = null;
+
+    function asistStatus(msg, kind = "") { const s = $("#aStatus"); s.textContent = msg; s.className = `form-status ${kind}`; }
+    const plain = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const comboLabel = (c) => `${c.title}${c.meetings[0] ? ` · ${fmt(c.meetings[0].date, { day: "numeric", month: "short" })}` : ""}`;
+    function setAsistCourse(id) {
+      const c = courseIndex.get(id);
+      $("#aCourse").value = c ? c.id : "";
+      $("#aCourseText").value = c ? comboLabel(c) : "";
+      $("#aCourse").removeAttribute("aria-invalid"); $("#aCourseText").removeAttribute("aria-invalid");
+      showAsistCourse();
+    }
+    function buildCourseCombo() {
+      const text = $("#aCourseText"), list = $("#aCourseList");
+      let items = [], active = -1;
+      const close = () => { list.hidden = true; text.setAttribute("aria-expanded", "false"); active = -1; };
+      const choose = (id) => { setAsistCourse(id); close(); };
+      function render() {
+        const q = plain(text.value).trim().split(/\s+/).filter(Boolean);
+        const all = [...state.catalog.courses].sort((a, b) => a.title.localeCompare(b.title, "es"));
+        const hit = all.filter((c) => { const hay = plain(`${c.title} ${c.id} ${c.axis || ""}`); return q.every((w) => hay.includes(w)); });
+        items = hit; active = hit.length === 1 ? 0 : -1;
+        list.innerHTML = hit.length ? hit.map((c, i) => `<li role="option" id="aco${i}" data-id="${esc(c.id)}" aria-selected="${i === active}">${esc(c.title)}<small>${esc(c.axis || "")}${c.meetings[0] ? ` · ${esc(fmt(c.meetings[0].date, { day: "numeric", month: "short" }))}` : ""}</small></li>`).join("")
+          : `<li class="none">No encontramos ese curso. Prueba con otra palabra.</li>`;
+        list.hidden = false; text.setAttribute("aria-expanded", "true");
+      }
+      const move = (d) => {
+        if (list.hidden) render();
+        if (!items.length) return;
+        active = (active + d + items.length) % items.length;
+        $$("#aCourseList [role=option]").forEach((li, i) => { li.setAttribute("aria-selected", String(i === active)); if (i === active) { li.scrollIntoView({ block: "nearest" }); text.setAttribute("aria-activedescendant", li.id); } });
+      };
+      text.addEventListener("focus", () => { text.select(); render(); });
+      text.addEventListener("input", () => { $("#aCourse").value = ""; showAsistCourse(); render(); });
+      text.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown") { e.preventDefault(); move(1); }
+        else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+        else if (e.key === "Enter") { if (!list.hidden && items[active]) { e.preventDefault(); choose(items[active].id); } else if (!list.hidden) e.preventDefault(); }
+        else if (e.key === "Escape") { if (!list.hidden) { e.stopPropagation(); close(); } }
+      });
+      list.addEventListener("mousedown", (e) => { const li = e.target.closest("[data-id]"); if (li) { e.preventDefault(); choose(li.dataset.id); } });
+      text.addEventListener("blur", () => { setTimeout(() => { close(); const id = $("#aCourse").value; if (id) setAsistCourse(id); }, 120); });
+    }
+    function showAsistCourse() {
+      const c = courseIndex.get($("#aCourse").value), box = $("#aCourseInfo");
+      box.hidden = !c;
+      if (c) box.innerHTML = `<span><b>Horas:</b> ${esc(c.hours || "—")} · <b>Tipo:</b> ${esc(displayType(c))}</span><span><b>Impartición:</b> ${esc(c.meetings.map((m) => longDate(m.date)).join(", ") || "Autogestivo")}</span>`;
+    }
+    function buildAsist() {
+      const o = state.catalog.options;
+      $("#aCampus").innerHTML = o.campuses.map((v) => `<label><input type="radio" name="aCampus" value="${esc(v)}"><span>${esc(v)}</span></label>`).join("");
+      $("#aDivision").innerHTML = `<option value="">Selecciona tu división, área o departamento</option>` + o.divisions.map((d) => `<option>${esc(d)}</option>`).join("");
+      buildCourseCombo();
+      $("#aScales").innerHTML = SCALES.map((q) => `<fieldset class="field full likert"><legend>${esc(q.label)} <span class="req">*</span></legend><div class="scale">${[1, 2, 3, 4, 5].map((n) => `<label><input type="radio" name="${q.name}" value="${n}"><span>${n}</span></label>`).join("")}</div><div class="scale-ends"><span>${esc(q.ends[0])}</span><span>${esc(q.ends[1])}</span></div></fieldset>`).join("") +
+        LIKERTS.map((q) => `<fieldset class="field full likert likert5"><legend>${esc(q.label)} <span class="req">*</span></legend><div class="seg">${LIKERT5.map((v) => `<label><input type="radio" name="${q.name}" value="${esc(v)}"><span>${esc(v)}</span></label>`).join("")}</div></fieldset>`).join("");
+      const sel = $("#aDivision"), inp = $("#aDivisionOther");
+      sel.addEventListener("change", () => { const on = sel.value === "Otro"; inp.hidden = !on; if (on) inp.focus({ preventScroll: true }); else inp.value = ""; });
+    }
+    function openAsist(code = "") {
+      if (!$("#aCampus").children.length) buildAsist();
+      $("#asistForm").reset(); $("#aDivisionOther").hidden = true; asistStatus(""); setAsistCourse("");
+      $$("#asistForm [aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
+      $("#asistView").hidden = false; $("#asistView").scrollTop = 0;
+      document.body.style.overflow = "hidden";
+      if (code) {
+        $("#aCode").value = code;
+        jsonp({ action: "codigo", codigo: code }, (r) => { if (r && r.ok) setAsistCourse(r.cursoId); }, () => {});
+      }
+      setTimeout(() => $("#aName").focus({ preventScroll: true }), 50);
+    }
+    function closeAsist() { $("#asistView").hidden = true; document.body.style.overflow = ""; }
+    function asistInvalid(el, msg) {
+      el.setAttribute("aria-invalid", "true");
+      el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+      el.focus?.({ preventScroll: true });
+      asistStatus(msg, "error");
+      return false;
+    }
+    function asistSubmit(e) {
+      e.preventDefault();
+      if ($("#aWebsite").value) return;
+      $$("#asistForm [aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
+      const v = (id) => $(id).value.trim(), code = v("#aCode").toUpperCase().replace(/\s+/g, "");
+      const divOk = $("#aDivision").value === "Otro" ? `Otro: ${v("#aDivisionOther")}` : $("#aDivision").value;
+      if (v("#aName").split(/\s+/).length < 2) return asistInvalid($("#aName"), "Escribe tu nombre completo (nombre y apellidos).");
+      if (!EMAIL_RE.test(v("#aEmail"))) return asistInvalid($("#aEmail"), "Escribe un correo electrónico válido: ahí llegará tu código.");
+      if (!v("#aMat")) return asistInvalid($("#aMat"), "Escribe tu clave administrativa.");
+      if (!code) return asistInvalid($("#aCode"), "Escribe el código del QR que se compartió al cierre del curso.");
+      if (!$("#aCourse").value) return asistInvalid($("#aCourseText"), "Elige tu curso o taller de la lista que aparece al escribir.");
+      if (!radio("aCampus")) return asistInvalid($("#aCampus"), "Elige tu plantel.");
+      if (!$("#aDivision").value) return asistInvalid($("#aDivision"), "Elige tu división, área o departamento.");
+      if ($("#aDivision").value === "Otro" && !v("#aDivisionOther")) return asistInvalid($("#aDivisionOther"), "Escribe tu división, área o departamento.");
+      for (const q of [...SCALES, ...LIKERTS]) if (!radio(q.name)) return asistInvalid(document.querySelector(`input[name="${q.name}"]`).closest("fieldset"), `Responde: «${q.label}».`);
+      if (!v("#aLearn")) return asistInvalid($("#aLearn"), "Cuéntanos qué aprendizaje clave te llevas o cómo lo aplicarás.");
+      if (!v("#aWish")) return asistInvalid($("#aWish"), "Cuéntanos qué otros cursos o talleres te gustaría recibir.");
+      if (!apiReady()) { asistStatus("El formulario aún no está conectado.", "error"); return; }
+      const payload = { kind: "constancia", requestId: uid(), nombre: v("#aName"), correo: v("#aEmail"), matricula: v("#aMat"), cursoId: $("#aCourse").value, codigo: code,
+        plantel: radio("aCampus"), division: divOk, r1: radio("r1"), r2: radio("r2"), r3: radio("r3"), r4: radio("r4"), r5: radio("r5"),
+        aprendizaje: v("#aLearn"), sugeridos: v("#aWish"), website: "" };
+      const btn = $("#aSubmit");
+      btn.disabled = true; btn.firstElementChild.textContent = "Enviando…";
+      asistStatus("Enviando tu formulario de forma segura…", "pending");
+      const reset = (label) => { btn.disabled = false; btn.firstElementChild.textContent = label; };
+      sendToScript(payload, 45000, (r) => {
+        reset("Enviar formulario");
+        if (!r.ok) { asistStatus(r.message || "No fue posible registrar tu asistencia.", "error"); return; }
+        asistStatus(r.duplicado ? r.message : "", r.duplicado ? "pending" : "");
+        if (r.duplicado) return;
+        showAsistDone(r, payload.correo);
+      }, () => { reset("Reintentar envío"); asistStatus("No recibimos confirmación del servidor. Intenta de nuevo: si ya se había guardado, no se duplicará.", "error"); });
+    }
+    function showAsistDone(r, correo) {
+      const when = state.config?.descargaDesde || `${state.catalog.event.certificateDownload}T00:00:00-06:00`;
+      const fecha = new Intl.DateTimeFormat("es-MX", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Mexico_City" }).format(new Date(when));
+      $("#asistDoneMsg").innerHTML = `Se enviará al correo electrónico registrado (<strong>${esc(correo)}</strong>) un código para descargar tu constancia ${r.descargaAbierta ? "" : `el <span class="dl-date">${esc(fecha)}</span>`}, seguido del comprobante digital con todas tus respuestas.`;
+      $("#asistDoneFolio").textContent = r.folio || "";
+      $("#asistDoneBox").innerHTML = r.correoEnviado === false ? `<strong>No pudimos enviar el correo.</strong> Guarda tu folio y escribe a coord.formaciondocente@uvp.mx.` : `Si no lo ves en unos minutos, revisa la carpeta de spam. Con tu matrícula y ese código descargarás tu constancia en esta misma página.`;
+      $("#asistDone").showModal();
+      $("#asistForm").reset(); $("#aDivisionOther").hidden = true; showAsistCourse();
+    }
+
+    function redownload(e, reenviar = false) {
+      e?.preventDefault();
+      const mat = $("#rMat").value.trim(), st = $("#redlStatus");
+      const code = $("#rCode").value.trim().toUpperCase().replace(/\s+/g, "");
+      if (!mat) { st.textContent = "Escribe tu clave administrativa."; st.className = "form-status error"; return; }
+      if (reenviar) { if (!EMAIL_RE.test($("#rMail").value.trim())) { st.textContent = "Escribe el correo con el que registraste tu asistencia."; st.className = "form-status error"; return; } }
+      else if (!code) { st.textContent = "Escribe el código de descarga que recibiste por correo."; st.className = "form-status error"; return; }
+      st.textContent = reenviar ? "Reenviando tu código…" : "Verificando…"; st.className = "form-status pending";
+      sendToScript({ kind: "redescarga", requestId: uid(), matricula: mat, codigo: code, reenviar, correo: $("#rMail").value.trim() }, 30000, async (r) => {
+        if (!r.ok) { st.textContent = r.message; st.className = `form-status ${r.pendiente ? "pending" : "error"}`; return; }
+        if (r.reenviado) { st.textContent = r.message; st.className = "form-status success"; return; }
+        st.textContent = "Generando el PDF…";
+        try { await downloadCertificate(r.constancia); st.textContent = `Descarga completada. Folio ${r.constancia.folio}.`; st.className = "form-status success"; }
+        catch (err) { console.error(err); st.textContent = "No fue posible generar el archivo. Intenta de nuevo."; st.className = "form-status error"; }
+      }, () => { st.textContent = "No recibimos respuesta. Intenta de nuevo."; st.className = "form-status error"; });
+    }
+
+        const loaded = {};
+    function loadScript(src) {
+      if (!loaded[src]) loaded[src] = new Promise((ok, no) => { const t = Object.assign(document.createElement("script"), { src, onload: ok, onerror: () => { delete loaded[src]; no(new Error(src)); } }); document.head.appendChild(t); });
+      return loaded[src];
+    }
+    async function downloadCertificate(d) {
+      await Promise.all([loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"), loadScript("https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js")]);
+      await loadScript("constancias/generador.js");
+      const G = window.GeneradorConstancia;
+      // Roboto (tipografía de los datos variables); si no carga, el generador usa Helvetica con la misma distribución
+      let fuentes = null;
+      try {
+        await loadScript("https://unpkg.com/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js").catch(() => loadScript("https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"));
+        const get = (f) => fetch(`assets/fonts/${f}`).then((r) => { if (!r.ok) throw new Error(f); return r.arrayBuffer(); });
+        const [light, medium, bold] = await Promise.all([get("Roboto-Light.ttf"), get("Roboto-Medium.ttf"), get("Roboto-Bold.ttf")]);
+        fuentes = { light, medium, bold };
+      } catch (err) { console.warn("Tipografía Roboto no disponible; se usará Helvetica", err); }
+      const file = G.elegirPlantilla(d);
+      const bytes = await fetch(`constancias/${file}`).then((r) => { if (!r.ok) throw new Error("Plantilla no disponible"); return r.arrayBuffer(); });
+      const verificarUrl = `${location.origin}${location.pathname.replace(/index\.html$/, "")}?verificar=${encodeURIComponent(d.folio)}`;
+      const pdf = await G.generarConstancia({ ...d, verificarUrl }, bytes, fuentes);
+      const slug = d.nombre.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_|_$/g, "");
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([pdf], { type: "application/pdf" })), download: `Constancia_${slug || "UVP"}_${d.cursoId || ""}.pdf` });
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    }
+
+    function verifyFolio(e) {
+      e?.preventDefault();
+      const folio = $("#verifyFolio").value.trim().toUpperCase(), out = $("#verifyResult");
+      if (!folio) { out.innerHTML = `<p class="form-status error">Escribe el folio.</p>`; return; }
+      out.innerHTML = `<p class="form-status pending">Verificando…</p>`;
+      jsonp({ action: "verificar", folio }, (r) => {
+        out.innerHTML = r && r.ok && r.valida
+          ? `<div class="verify-ok"><strong>Constancia auténtica</strong><br>Emitida a <strong>${esc(r.nombre)}</strong> por «${esc(r.curso)}» (${esc(r.horas)} h). Folio ${esc(r.folio)}.</div>`
+          : `<div class="verify-bad">${esc(r?.message || "No existe una constancia vigente con ese folio.")}</div>`;
+      }, () => { out.innerHTML = `<p class="form-status error">No fue posible verificar en este momento.</p>`; });
+    }
+    function openVerify(folio = "") { $("#verifyForm").reset(); $("#verifyResult").innerHTML = ""; if (folio) $("#verifyFolio").value = folio; $("#verifyDialog").showModal(); if (folio) verifyFolio(); }
+
+    /* QR del curso: ?constancia=CODIGO · verificación: ?verificar=FOLIO */
+    function handleUrlParams() {
+      const p = new URLSearchParams(location.search);
+      const code = (p.get("constancia") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12);
+      const folio = (p.get("verificar") || "").toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 40);
+      if (code) openAsist(code);
+      if (folio) openVerify(folio);
+    }
+
+    /* ---------- Efectos ---------- */
+    function setupEffects() {
+      const bar = $("#progress"), top = $("#topbar"), toTop = $("#toTop");
+      let ticking = false;
+      const onScroll = () => {
+        const h = document.documentElement;
+        bar.style.setProperty("--p", (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)).toFixed(4));
+        top.classList.toggle("is-scrolled", h.scrollTop > 20);
+        toTop.classList.toggle("is-on", h.scrollTop > 900);
+        ticking = false;
+      };
+      window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+      onScroll();
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver((en) => en.forEach((e) => { regVisible = e.isIntersecting; updateStrip(); }), { threshold: 0.05 }).observe($("#inscripcion"));
+        const links = $$("[data-spy]");
+        const spy = new IntersectionObserver((en) => en.forEach((e) => { if (!e.isIntersecting) return; const id = ["agenda", "oferta"].includes(e.target.id) ? "elige" : e.target.id; links.forEach((a) => a.classList.toggle("is-current", a.dataset.spy === id)); }), { rootMargin: "-45% 0px -50% 0px" });
+        ["elige", "agenda", "oferta", "teocalli", "preguntas", "constancias", "inscripcion"].forEach((id) => spy.observe(document.getElementById(id)));
+      }
+      if (!finePointer || reduceMotion) return;
+      let cur = null;
+      document.addEventListener("pointermove", (e) => {
+        const el = e.target.closest?.("[data-tilt]");
+        if (cur && cur !== el) { cur.style.transform = ""; cur = null; }
+        if (!el) return;
+        cur = el;
+        const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        el.style.transform = `perspective(900px) rotateX(${(0.5 - y) * 4}deg) rotateY(${(x - 0.5) * 4}deg) translateY(-4px)`;
+        el.style.setProperty("--mx", `${x * 100}%`); el.style.setProperty("--my", `${y * 100}%`);
+      }, { passive: true });
+      const stage = $("#mapStage"), fig = $("#mapFigure");
+      stage.addEventListener("pointermove", (e) => { const r = stage.getBoundingClientRect(); fig.style.setProperty("--ry", `${((e.clientX - r.left) / r.width - 0.5) * 14}deg`); fig.style.setProperty("--rx", `${(0.5 - (e.clientY - r.top) / r.height) * 8}deg`); });
+      stage.addEventListener("pointerleave", () => { fig.style.setProperty("--ry", "0deg"); fig.style.setProperty("--rx", "0deg"); });
+    }
+
+    /* ---------- Eventos ---------- */
+    document.addEventListener("click", (e) => {
+      const det = e.target.closest("[data-detail]");
+      if (det) { openCourse(det.dataset.detail); return; }
+      const tog = e.target.closest("[data-toggle]");
+      if (tog) { toggleCourse(tog.dataset.toggle, tog.getAttribute("aria-pressed") !== "true"); return; }
+      const room = e.target.closest("[data-room]");
+      if (room) { goToRoom(room.dataset.room, room.dataset.level); return; }
+      const rm = e.target.closest("[data-remove]");
+      if (rm) { toggleCourse(rm.dataset.remove, false); return; }
+      const cp = e.target.closest("[data-copy]");
+      if (cp) { navigator.clipboard?.writeText(cp.dataset.copy).then(() => showToast(`Copiado: ${cp.dataset.copy}`), () => showToast(cp.dataset.copy)); return; }
+      const close = e.target.closest("[data-close]");
+      if (close) { close.closest("dialog")?.close(); return; }
+      if (!e.target.closest(".fab-zone")) { $("#helpPop").hidden = true; $("#helpBtn").setAttribute("aria-expanded", "false"); }
+    });
+    $$("dialog").forEach((d) => d.addEventListener("click", (e) => { if (e.target === d) d.close(); }));
+    $("#menuToggle").addEventListener("click", () => { const o = $("#menuToggle").getAttribute("aria-expanded") !== "true"; $("#menuToggle").setAttribute("aria-expanded", String(o)); $("#navLinks").classList.toggle("is-open", o); });
+    $("#navLinks").addEventListener("click", (e) => { if (e.target.closest("a")) { $("#navLinks").classList.remove("is-open"); $("#menuToggle").setAttribute("aria-expanded", "false"); } });
+    $("#weekTabs").addEventListener("click", (e) => { const c = e.target.closest("[data-week]"); if (!c) return; const n = Number(c.dataset.week); const dir = Math.sign(n - state.weekIndex); state.weekIndex = n; renderAgenda(dir); });
+    $$(".filters").forEach((box) => box.addEventListener("click", (e) => {
+      const q = e.target.closest(".qchip");
+      if (!q) return;
+      const f = q.dataset.f, v = q.dataset.v, on = state.f[f] === v;
+      state.f[f] = on ? "" : v;
+      $$(`.qchip[data-f="${f}"]`).forEach((b) => b.setAttribute("aria-pressed", String(!on && b === q)));
+      state.visible = 9; renderCourses();
+    }));
+    ["#courseSearch", "#axisFilter", "#facilitatorFilter"].forEach((s) => { const el = $(s); el.addEventListener(el.tagName === "SELECT" ? "change" : "input", () => { state.visible = 9; clearTimeout(el._t); el._t = setTimeout(renderCourses, el.tagName === "SELECT" ? 0 : 160); }); });
+    $("#catalogCount").addEventListener("click", (e) => { if (e.target.id !== "clearFilters") return; state.roomFilter = ""; Object.keys(state.f).forEach((k) => { state.f[k] = ""; }); $$(".qchip").forEach((b) => b.setAttribute("aria-pressed", "false")); ["#courseSearch", "#axisFilter", "#facilitatorFilter"].forEach((s) => { $(s).value = ""; }); renderCourses(); });
+    $("#loadMore").addEventListener("click", () => { state.visible += 9; renderCourses(); });
+    $("#mapOverlay").addEventListener("click", (e) => { const g = e.target.closest("[data-level]"); if (g) selectLevel(g.dataset.level); });
+    $("#mapOverlay").addEventListener("keydown", (e) => { const g = e.target.closest("[data-level]"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); selectLevel(g.dataset.level); } });
+    $("#levelButtons").addEventListener("click", (e) => { const b = e.target.closest("[data-level]"); if (b) selectLevel(b.dataset.level); });
+    $("#academicLevels").addEventListener("change", (e) => updateLevels(e.target));
+    $("#postgradLevel").addEventListener("change", updatePostgrad);
+    $("#undergradFilter").addEventListener("input", () => { const q = $("#undergradFilter").value.trim().toLocaleLowerCase("es-MX"); $$("#undergrad .check").forEach((el) => { el.hidden = q && !el.textContent.toLocaleLowerCase("es-MX").includes(q); }); });
+    $("#registrationForm").addEventListener("input", (e) => e.target.removeAttribute?.("aria-invalid"));
+    $("#registrationForm").addEventListener("change", (e) => e.target.closest("[aria-invalid]")?.removeAttribute("aria-invalid"));
+    $("#registrationForm").addEventListener("submit", submitRegistration);
+    $("#noticeConfirm").addEventListener("click", confirmRegistration);
+    $("#openAgendaLookup").addEventListener("click", () => { $("#agendaForm").reset(); $("#agendaResult").innerHTML = ""; $("#agStatus").textContent = ""; $("#agendaDialog").showModal(); });
+    $("#agendaForm").addEventListener("submit", (e) => { e.preventDefault(); agendaRequest(false); });
+    ["#navAsist", "#heroAsist", "#openAsist2"].forEach((s) => $(s).addEventListener("click", () => { $("#navLinks").classList.remove("is-open"); openAsist(); }));
+    $("#asistBack").addEventListener("click", closeAsist);
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#asistView").hidden && !document.querySelector("dialog[open]")) closeAsist(); });
+    $("#asistForm").addEventListener("submit", asistSubmit);
+    $("#asistForm").addEventListener("input", (e) => e.target.removeAttribute?.("aria-invalid"));
+    $("#asistForm").addEventListener("change", (e) => e.target.closest("[aria-invalid]")?.removeAttribute("aria-invalid"));
+    $("#asistDoneOk").addEventListener("click", () => { $("#asistDone").close(); closeAsist(); window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }); });
+    $("#openRedownload").addEventListener("click", () => { $("#redlForm").reset(); $("#rMail").value = ""; $("#redlStatus").textContent = ""; $("#redlDialog").showModal(); });
+    $("#redlForm").addEventListener("submit", redownload);
+    $("#rResend").addEventListener("click", () => redownload(null, true));
+    $("#openVerify").addEventListener("click", () => openVerify());
+    $("#footerVerify").addEventListener("click", () => openVerify());
+    $("#verifyForm").addEventListener("submit", verifyFolio);
+    $("#helpBtn").addEventListener("click", () => { const p = $("#helpPop"); p.hidden = !p.hidden; $("#helpBtn").setAttribute("aria-expanded", String(!p.hidden)); });
+    $("#toTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }));
+
+    setupEffects();
+    fetch("catalog.json", { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error(`catálogo ${r.status}`); return r.json(); })
+      .then((c) => { state.catalog = c; init(); })
+      .catch((err) => { console.error(err); $("#courseGrid").innerHTML = `<div class="empty-note">No se pudo cargar el catálogo. Verifica que catalog.json esté publicado junto con index.html.</div>`; });
+  </script>
+</body>
+</html>

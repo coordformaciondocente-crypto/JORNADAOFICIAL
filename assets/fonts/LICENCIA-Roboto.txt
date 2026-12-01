@@ -1,0 +1,3 @@
+Roboto (Light, Medium, Bold)
+Copyright Google LLC. Licenciada bajo Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Se usa para escribir los datos variables de las constancias en PDF.
